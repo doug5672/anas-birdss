@@ -1,0 +1,9002 @@
+[
+ {
+  "name": "Canada Goose",
+  "sci": "Branta canadensis",
+  "size": "goose",
+  "colors": [
+   "brown",
+   "black",
+   "white"
+  ],
+  "habitat": [
+   "water",
+   "field",
+   "city"
+  ],
+  "behavior": [
+   "swimming",
+   "ground"
+  ],
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "photo": "https://static.inaturalist.org/photos/181719420/medium.jpg",
+  "credit": "(c) Dimitris Salas, all rights reserved, uploaded by Dimitris Salas",
+  "family": "Waterfowl"
+ },
+ {
+  "name": "Brant",
+  "sci": "Branta bernicla",
+  "size": "goose",
+  "colors": [
+   "black",
+   "gray",
+   "white"
+  ],
+  "habitat": [
+   "shore",
+   "water"
+  ],
+  "behavior": [
+   "swimming",
+   "ground"
+  ],
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   10,
+   11,
+   12
+  ],
+  "photo": "https://static.inaturalist.org/photos/197982544/medium.jpeg",
+  "credit": "(c) Dimitris Salas, all rights reserved, uploaded by Dimitris Salas",
+  "family": "Waterfowl"
+ },
+ {
+  "name": "Cackling Goose",
+  "sci": "Branta hutchinsii",
+  "size": "goose",
+  "colors": [
+   "brown",
+   "black",
+   "white"
+  ],
+  "habitat": [
+   "field",
+   "water"
+  ],
+  "behavior": [
+   "ground",
+   "swimming"
+  ],
+  "months": [
+   1,
+   2,
+   3,
+   10,
+   11,
+   12
+  ],
+  "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/2713284/medium.jpg",
+  "credit": "(c) Bridget Spencer, some rights reserved (CC BY-NC), uploaded by Bridget Spencer",
+  "family": "Waterfowl"
+ },
+ {
+  "name": "Snow Goose",
+  "sci": "Anser caerulescens",
+  "size": "goose",
+  "colors": [
+   "white",
+   "black",
+   "pink"
+  ],
+  "habitat": [
+   "field",
+   "marsh",
+   "water"
+  ],
+  "behavior": [
+   "ground",
+   "swimming"
+  ],
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   10,
+   11,
+   12
+  ],
+  "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/467051457/medium.jpg",
+  "credit": "(c) Miguel A Mejias, PhD., some rights reserved (CC BY-NC), uploaded by Miguel A Mejias, PhD.",
+  "family": "Waterfowl"
+ },
+ {
+  "name": "Mute Swan",
+  "sci": "Cygnus olor",
+  "size": "goose",
+  "colors": [
+   "white",
+   "orange",
+   "black"
+  ],
+  "habitat": [
+   "water",
+   "marsh"
+  ],
+  "behavior": [
+   "swimming"
+  ],
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "photo": "https://static.inaturalist.org/photos/264781420/medium.jpg",
+  "credit": "(c) Mark Sikking, all rights reserved, uploaded by Mark Sikking",
+  "family": "Waterfowl"
+ },
+ {
+  "name": "Trumpeter Swan",
+  "sci": "Cygnus buccinator",
+  "size": "goose",
+  "colors": [
+   "white",
+   "black"
+  ],
+  "habitat": [
+   "water",
+   "marsh"
+  ],
+  "behavior": [
+   "swimming"
+  ],
+  "months": [
+   1,
+   2,
+   3,
+   10,
+   11,
+   12
+  ],
+  "photo": "https://static.inaturalist.org/photos/261862450/medium.jpg",
+  "credit": "(c) Declan Troy, all rights reserved, uploaded by Declan Troy",
+  "family": "Waterfowl"
+ },
+ {
+  "name": "Tundra Swan",
+  "sci": "Cygnus columbianus",
+  "size": "goose",
+  "colors": [
+   "white",
+   "black",
+   "yellow"
+  ],
+  "habitat": [
+   "water",
+   "field"
+  ],
+  "behavior": [
+   "swimming",
+   "ground"
+  ],
+  "months": [
+   1,
+   2,
+   3,
+   11,
+   12
+  ],
+  "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/183205026/medium.jpeg",
+  "credit": "no rights reserved, uploaded by Andy Wilson",
+  "family": "Waterfowl"
+ },
+ {
+  "name": "Wood Duck",
+  "sci": "Aix sponsa",
+  "size": "crow",
+  "colors": [
+   "brown",
+   "green",
+   "blue",
+   "white",
+   "red"
+  ],
+  "habitat": [
+   "water",
+   "woods",
+   "marsh"
+  ],
+  "behavior": [
+   "swimming",
+   "perching"
+  ],
+  "months": [
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11
+  ],
+  "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/171626985/medium.jpg",
+  "credit": "(c) Kent Ross, some rights reserved (CC BY-NC), uploaded by Kent Ross",
+  "family": "Waterfowl"
+ },
+ {
+  "name": "Gadwall",
+  "sci": "Mareca strepera",
+  "size": "crow",
+  "colors": [
+   "gray",
+   "brown",
+   "white",
+   "black"
+  ],
+  "habitat": [
+   "water",
+   "marsh"
+  ],
+  "behavior": [
+   "swimming"
+  ],
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   9,
+   10,
+   11,
+   12
+  ],
+  "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/175540266/medium.jpg",
+  "credit": "(c) Craig Chaddock, some rights reserved (CC BY-NC), uploaded by Craig Chaddock",
+  "family": "Waterfowl"
+ },
+ {
+  "name": "American Wigeon",
+  "sci": "Mareca americana",
+  "size": "crow",
+  "colors": [
+   "brown",
+   "white",
+   "green",
+   "gray"
+  ],
+  "habitat": [
+   "water",
+   "marsh",
+   "field"
+  ],
+  "behavior": [
+   "swimming",
+   "ground"
+  ],
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   9,
+   10,
+   11,
+   12
+  ],
+  "photo": "https://static.inaturalist.org/photos/39823348/medium.jpg",
+  "credit": "(c) mattbuckingham, all rights reserved, uploaded by mattbuckingham",
+  "family": "Waterfowl"
+ },
+ {
+  "name": "Mallard",
+  "sci": "Anas platyrhynchos",
+  "size": "crow",
+  "colors": [
+   "green",
+   "brown",
+   "gray",
+   "yellow",
+   "blue"
+  ],
+  "habitat": [
+   "water",
+   "marsh",
+   "city",
+   "field"
+  ],
+  "behavior": [
+   "swimming",
+   "ground"
+  ],
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/95268822/medium.jpg",
+  "credit": "(c) anonymous, some rights reserved (CC BY-SA)",
+  "family": "Waterfowl",
+  "lookalikes": [
+   "American Black Duck"
+  ]
+ },
+ {
+  "name": "American Black Duck",
+  "sci": "Anas rubripes",
+  "size": "crow",
+  "colors": [
+   "brown",
+   "black",
+   "blue",
+   "yellow"
+  ],
+  "habitat": [
+   "water",
+   "marsh",
+   "shore"
+  ],
+  "behavior": [
+   "swimming",
+   "ground"
+  ],
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/259590215/medium.jpg",
+  "credit": "(c) Paul Hotson, some rights reserved (CC BY-NC), uploaded by Paul Hotson",
+  "family": "Waterfowl",
+  "lookalikes": [
+   "Mallard"
+  ]
+ },
+ {
+  "name": "Blue-winged Teal",
+  "sci": "Spatula discors",
+  "size": "robin",
+  "colors": [
+   "brown",
+   "blue",
+   "white",
+   "green"
+  ],
+  "habitat": [
+   "marsh",
+   "water"
+  ],
+  "behavior": [
+   "swimming"
+  ],
+  "months": [
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/286292345/medium.jpeg",
+  "credit": "(c) Ed O'Connor, some rights reserved (CC BY-NC), uploaded by Ed O'Connor",
+  "family": "Waterfowl"
+ },
+ {
+  "name": "Green-winged Teal",
+  "sci": "Anas crecca",
+  "size": "robin",
+  "colors": [
+   "brown",
+   "gray",
+   "green",
+   "white"
+  ],
+  "habitat": [
+   "marsh",
+   "water"
+  ],
+  "behavior": [
+   "swimming"
+  ],
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   9,
+   10,
+   11,
+   12
+  ],
+  "photo": "https://static.inaturalist.org/photos/112626129/medium.jpg",
+  "credit": "(c) Juan Miguel Artigas Azas, all rights reserved, uploaded by Juan Miguel Artigas Azas",
+  "family": "Waterfowl"
+ },
+ {
+  "name": "Northern Pintail",
+  "sci": "Anas acuta",
+  "size": "crow",
+  "colors": [
+   "brown",
+   "white",
+   "gray",
+   "blue"
+  ],
+  "habitat": [
+   "water",
+   "marsh",
+   "field"
+  ],
+  "behavior": [
+   "swimming",
+   "ground"
+  ],
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   9,
+   10,
+   11,
+   12
+  ],
+  "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/353707196/medium.jpg",
+  "credit": "(c) Matt Felperin, some rights reserved (CC BY), uploaded by Matt Felperin",
+  "family": "Waterfowl"
+ },
+ {
+  "name": "Northern Shoveler",
+  "sci": "Spatula clypeata",
+  "size": "crow",
+  "colors": [
+   "green",
+   "white",
+   "brown",
+   "blue"
+  ],
+  "habitat": [
+   "marsh",
+   "water"
+  ],
+  "behavior": [
+   "swimming"
+  ],
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   9,
+   10,
+   11,
+   12
+  ],
+  "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/336986640/medium.jpg",
+  "credit": "(c) silvertop41, some rights reserved (CC BY-NC)",
+  "family": "Waterfowl"
+ },
+ {
+  "name": "Canvasback",
+  "sci": "Aythya valisineria",
+  "size": "crow",
+  "colors": [
+   "brown",
+   "black",
+   "gray",
+   "white"
+  ],
+  "habitat": [
+   "water"
+  ],
+  "behavior": [
+   "swimming"
+  ],
+  "months": [
+   1,
+   2,
+   3,
+   11,
+   12
+  ],
+  "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/1549/medium.jpg",
+  "credit": "(c) Jerry Oldenettel, some rights reserved (CC BY-NC-SA)",
+  "family": "Waterfowl"
+ },
+ {
+  "name": "Redhead",
+  "sci": "Aythya americana",
+  "size": "crow",
+  "colors": [
+   "red",
+   "brown",
+   "gray",
+   "black"
+  ],
+  "habitat": [
+   "water",
+   "marsh"
+  ],
+  "behavior": [
+   "swimming"
+  ],
+  "months": [
+   1,
+   2,
+   3,
+   10,
+   11,
+   12
+  ],
+  "photo": "https://static.inaturalist.org/photos/31458727/medium.jpg",
+  "credit": "(c) elizlooks, all rights reserved",
+  "family": "Waterfowl"
+ },
+ {
+  "name": "Ring-necked Duck",
+  "sci": "Aythya collaris",
+  "size": "crow",
+  "colors": [
+   "black",
+   "gray",
+   "white",
+   "brown"
+  ],
+  "habitat": [
+   "water",
+   "marsh"
+  ],
+  "behavior": [
+   "swimming"
+  ],
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   10,
+   11,
+   12
+  ],
+  "photo": "https://static.inaturalist.org/photos/19393073/medium.jpg",
+  "credit": "(c) mattbuckingham, all rights reserved, uploaded by mattbuckingham",
+  "family": "Waterfowl"
+ },
+ {
+  "name": "Greater Scaup",
+  "sci": "Aythya marila",
+  "size": "crow",
+  "colors": [
+   "black",
+   "white",
+   "gray",
+   "blue"
+  ],
+  "habitat": [
+   "water",
+   "shore"
+  ],
+  "behavior": [
+   "swimming"
+  ],
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   10,
+   11,
+   12
+  ],
+  "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/96033692/medium.jpg",
+  "credit": "(c) Анна Голубева, some rights reserved (CC BY-NC-ND), uploaded by Анна Голубева",
+  "family": "Waterfowl",
+  "lookalikes": [
+   "Lesser Scaup"
+  ]
+ },
+ {
+  "name": "Lesser Scaup",
+  "sci": "Aythya affinis",
+  "size": "crow",
+  "colors": [
+   "black",
+   "white",
+   "gray",
+   "purple"
+  ],
+  "habitat": [
+   "water"
+  ],
+  "behavior": [
+   "swimming"
+  ],
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   10,
+   11,
+   12
+  ],
+  "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/251848544/medium.jpg",
+  "credit": "(c) Matt Felperin, some rights reserved (CC BY), uploaded by Matt Felperin",
+  "family": "Waterfowl",
+  "lookalikes": [
+   "Greater Scaup"
+  ]
+ },
+ {
+  "name": "Common Eider",
+  "sci": "Somateria mollissima",
+  "size": "goose",
+  "colors": [
+   "white",
+   "black",
+   "green",
+   "pink"
+  ],
+  "habitat": [
+   "shore",
+   "water"
+  ],
+  "behavior": [
+   "swimming"
+  ],
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   10,
+   11,
+   12
+  ],
+  "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/101350509/medium.jpeg",
+  "credit": "(c) Christoph Moning, some rights reserved (CC BY), uploaded by Christoph Moning",
+  "family": "Waterfowl"
+ },
+ {
+  "name": "Harlequin Duck",
+  "sci": "Histrionicus histrionicus",
+  "size": "robin",
+  "colors": [
+   "blue",
+   "gray",
+   "white",
+   "brown"
+  ],
+  "habitat": [
+   "shore",
+   "water"
+  ],
+  "behavior": [
+   "swimming"
+  ],
+  "months": [
+   1,
+   2,
+   3,
+   11,
+   12
+  ],
+  "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/172955323/medium.jpg",
+  "credit": "(c) Антон Виноградов, some rights reserved (CC BY-NC), uploaded by Антон Виноградов",
+  "family": "Waterfowl"
+ },
+ {
+  "name": "Surf Scoter",
+  "sci": "Melanitta perspicillata",
+  "size": "crow",
+  "colors": [
+   "black",
+   "white",
+   "orange"
+  ],
+  "habitat": [
+   "water",
+   "shore"
+  ],
+  "behavior": [
+   "swimming"
+  ],
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   10,
+   11,
+   12
+  ],
+  "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/483977076/medium.jpg",
+  "credit": "(c) Jonathan Irons, some rights reserved (CC BY-NC), uploaded by Jonathan Irons",
+  "family": "Waterfowl"
+ },
+ {
+  "name": "White-winged Scoter",
+  "sci": "Melanitta deglandi",
+  "size": "crow",
+  "colors": [
+   "black",
+   "white"
+  ],
+  "habitat": [
+   "water",
+   "shore"
+  ],
+  "behavior": [
+   "swimming"
+  ],
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   10,
+   11,
+   12
+  ],
+  "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/185020454/medium.jpg",
+  "credit": "(c) Steven McGrath, some rights reserved (CC BY-NC), uploaded by Steven McGrath",
+  "family": "Waterfowl"
+ },
+ {
+  "name": "Black Scoter",
+  "sci": "Melanitta americana",
+  "size": "crow",
+  "colors": [
+   "black",
+   "orange"
+  ],
+  "habitat": [
+   "water",
+   "shore"
+  ],
+  "behavior": [
+   "swimming"
+  ],
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   10,
+   11,
+   12
+  ],
+  "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/29388209/medium.jpg",
+  "credit": "(c) Greg Lasley, some rights reserved (CC BY-NC), uploaded by Greg Lasley",
+  "family": "Waterfowl"
+ },
+ {
+  "name": "Long-tailed Duck",
+  "sci": "Clangula hyemalis",
+  "size": "crow",
+  "colors": [
+   "white",
+   "brown",
+   "black",
+   "pink"
+  ],
+  "habitat": [
+   "water",
+   "shore"
+  ],
+  "behavior": [
+   "swimming"
+  ],
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   11,
+   12
+  ],
+  "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/179651221/medium.jpeg",
+  "credit": "(c) Rails and roadtrips, some rights reserved (CC BY-NC), uploaded by Rails and roadtrips",
+  "family": "Waterfowl"
+ },
+ {
+  "name": "Bufflehead",
+  "sci": "Bucephala albeola",
+  "size": "robin",
+  "colors": [
+   "white",
+   "black",
+   "green",
+   "purple"
+  ],
+  "habitat": [
+   "water"
+  ],
+  "behavior": [
+   "swimming"
+  ],
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   10,
+   11,
+   12
+  ],
+  "photo": "https://static.inaturalist.org/photos/159782700/medium.jpg",
+  "credit": "(c) ivanparr, all rights reserved, uploaded by ivanparr",
+  "family": "Waterfowl"
+ },
+ {
+  "name": "Common Goldeneye",
+  "sci": "Bucephala clangula",
+  "size": "crow",
+  "colors": [
+   "black",
+   "white",
+   "green",
+   "yellow"
+  ],
+  "habitat": [
+   "water"
+  ],
+  "behavior": [
+   "swimming"
+  ],
+  "months": [
+   1,
+   2,
+   3,
+   11,
+   12
+  ],
+  "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/248120204/medium.jpg",
+  "credit": "(c) brian stahls, some rights reserved (CC BY-NC), uploaded by brian stahls",
+  "family": "Waterfowl"
+ },
+ {
+  "name": "Hooded Merganser",
+  "sci": "Lophodytes cucullatus",
+  "size": "robin",
+  "colors": [
+   "brown",
+   "white",
+   "black"
+  ],
+  "habitat": [
+   "water",
+   "marsh",
+   "woods"
+  ],
+  "behavior": [
+   "swimming"
+  ],
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   10,
+   11,
+   12
+  ],
+  "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/338791340/medium.jpg",
+  "credit": "(c) Jason Stovin, some rights reserved (CC BY-NC), uploaded by Jason Stovin",
+  "family": "Waterfowl"
+ },
+ {
+  "name": "Common Merganser",
+  "sci": "Mergus merganser",
+  "size": "goose",
+  "colors": [
+   "white",
+   "green",
+   "brown",
+   "gray"
+  ],
+  "habitat": [
+   "water"
+  ],
+  "behavior": [
+   "swimming"
+  ],
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   11,
+   12
+  ],
+  "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/476073271/medium.jpg",
+  "credit": "(c) Manuel Raab, some rights reserved (CC BY-NC), uploaded by Manuel Raab",
+  "family": "Waterfowl"
+ },
+ {
+  "name": "Red-breasted Merganser",
+  "sci": "Mergus serrator",
+  "size": "crow",
+  "colors": [
+   "green",
+   "brown",
+   "gray",
+   "white",
+   "red"
+  ],
+  "habitat": [
+   "water",
+   "shore"
+  ],
+  "behavior": [
+   "swimming"
+  ],
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   10,
+   11,
+   12
+  ],
+  "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/30683519/medium.jpg",
+  "credit": "(c) Robin Gwen Agarwal, some rights reserved (CC BY-NC), uploaded by Robin Gwen Agarwal",
+  "family": "Waterfowl"
+ },
+ {
+  "name": "Ruddy Duck",
+  "sci": "Oxyura jamaicensis",
+  "size": "robin",
+  "colors": [
+   "brown",
+   "white",
+   "blue",
+   "black"
+  ],
+  "habitat": [
+   "water",
+   "marsh"
+  ],
+  "behavior": [
+   "swimming"
+  ],
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   10,
+   11,
+   12
+  ],
+  "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/399154969/medium.jpg",
+  "credit": "(c) Chris Fisher, some rights reserved (CC BY-NC), uploaded by Chris Fisher",
+  "family": "Waterfowl"
+ },
+ {
+  "name": "Wild Turkey",
+  "sci": "Meleagris gallopavo",
+  "size": "goose",
+  "colors": [
+   "brown",
+   "black",
+   "red",
+   "blue"
+  ],
+  "habitat": [
+   "woods",
+   "field"
+  ],
+  "behavior": [
+   "ground"
+  ],
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/31353610/medium.jpg",
+  "credit": "(c) Matt K, some rights reserved (CC BY-NC), uploaded by Matt K",
+  "family": "Game Birds"
+ },
+ {
+  "name": "Ruffed Grouse",
+  "sci": "Bonasa umbellus",
+  "size": "crow",
+  "colors": [
+   "brown",
+   "gray",
+   "black",
+   "white"
+  ],
+  "habitat": [
+   "woods"
+  ],
+  "behavior": [
+   "ground"
+  ],
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "photo": "https://static.inaturalist.org/photos/440496544/medium.jpg",
+  "credit": "(c) Mason Corden, all rights reserved, uploaded by Mason Corden",
+  "family": "Game Birds"
+ },
+ {
+  "name": "Ring-necked Pheasant",
+  "sci": "Phasianus colchicus",
+  "size": "goose",
+  "colors": [
+   "brown",
+   "green",
+   "red",
+   "white",
+   "gray"
+  ],
+  "habitat": [
+   "field"
+  ],
+  "behavior": [
+   "ground"
+  ],
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/176733796/medium.jpg",
+  "credit": "(c) Frank Lin, some rights reserved (CC BY-NC), uploaded by Frank Lin",
+  "family": "Game Birds"
+ },
+ {
+  "name": "Northern Bobwhite",
+  "sci": "Colinus virginianus",
+  "size": "robin",
+  "colors": [
+   "brown",
+   "white",
+   "black"
+  ],
+  "habitat": [
+   "field"
+  ],
+  "behavior": [
+   "ground"
+  ],
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/188718574/medium.jpg",
+  "credit": "(c) Andrej Chudý, some rights reserved (CC BY-NC-SA)",
+  "family": "Game Birds"
+ },
+ {
+  "name": "Pied-billed Grebe",
+  "sci": "Podilymbus podiceps",
+  "size": "robin",
+  "colors": [
+   "brown",
+   "gray",
+   "white",
+   "black"
+  ],
+  "habitat": [
+   "water",
+   "marsh"
+  ],
+  "behavior": [
+   "swimming"
+  ],
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   9,
+   10,
+   11,
+   12
+  ],
+  "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/117828251/medium.jpg",
+  "credit": "(c) Ad Konings, some rights reserved (CC BY-NC), uploaded by Ad Konings",
+  "family": "Grebes"
+ },
+ {
+  "name": "Horned Grebe",
+  "sci": "Podiceps auritus",
+  "size": "robin",
+  "colors": [
+   "black",
+   "white",
+   "gray",
+   "red"
+  ],
+  "habitat": [
+   "water",
+   "shore"
+  ],
+  "behavior": [
+   "swimming"
+  ],
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   10,
+   11,
+   12
+  ],
+  "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/69570446/medium.jpg",
+  "credit": "(c) Paul Cools, some rights reserved (CC BY-NC), uploaded by Paul Cools",
+  "family": "Grebes"
+ },
+ {
+  "name": "Red-necked Grebe",
+  "sci": "Podiceps grisegena",
+  "size": "crow",
+  "colors": [
+   "gray",
+   "white",
+   "red",
+   "brown"
+  ],
+  "habitat": [
+   "water",
+   "shore"
+  ],
+  "behavior": [
+   "swimming"
+  ],
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   11,
+   12
+  ],
+  "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/653469754/medium.jpg",
+  "credit": "(c) Erik Eckstein, some rights reserved (CC BY-NC), uploaded by Erik Eckstein",
+  "family": "Grebes"
+ },
+ {
+  "name": "Common Loon",
+  "sci": "Gavia immer",
+  "size": "goose",
+  "colors": [
+   "black",
+   "white",
+   "gray"
+  ],
+  "habitat": [
+   "water"
+  ],
+  "behavior": [
+   "swimming"
+  ],
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   10,
+   11,
+   12
+  ],
+  "photo": "https://static.inaturalist.org/photos/304321551/medium.jpg",
+  "credit": "(c) Michael Brozek, all rights reserved, uploaded by Michael Brozek",
+  "family": "Loons",
+  "lookalikes": [
+   "Red-throated Loon"
+  ]
+ },
+ {
+  "name": "Red-throated Loon",
+  "sci": "Gavia stellata",
+  "size": "crow",
+  "colors": [
+   "gray",
+   "white",
+   "red"
+  ],
+  "habitat": [
+   "water",
+   "shore"
+  ],
+  "behavior": [
+   "swimming"
+  ],
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   11,
+   12
+  ],
+  "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/403741335/medium.jpg",
+  "credit": "(c) Erik Eckstein, some rights reserved (CC BY-NC), uploaded by Erik Eckstein",
+  "family": "Loons",
+  "lookalikes": [
+   "Common Loon"
+  ]
+ },
+ {
+  "name": "Double-crested Cormorant",
+  "sci": "Nannopterum auritum",
+  "size": "goose",
+  "colors": [
+   "black",
+   "orange"
+  ],
+  "habitat": [
+   "water",
+   "shore"
+  ],
+  "behavior": [
+   "swimming",
+   "perching"
+  ],
+  "months": [
+   1,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/182713821/medium.jpg",
+  "credit": "(c) José Antonio Linage Espinosa, some rights reserved (CC BY-NC), uploaded by José Antonio Linage Espinosa",
+  "family": "Cormorants"
+ },
+ {
+  "name": "Great Cormorant",
+  "sci": "Phalacrocorax carbo",
+  "size": "goose",
+  "colors": [
+   "black",
+   "white",
+   "yellow"
+  ],
+  "habitat": [
+   "shore",
+   "water"
+  ],
+  "behavior": [
+   "swimming",
+   "perching"
+  ],
+  "months": [
+   1,
+   2,
+   3,
+   11,
+   12
+  ],
+  "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/141367445/medium.jpg",
+  "credit": "(c) Дмитрий Осипов, some rights reserved (CC BY-NC), uploaded by Дмитрий Осипов",
+  "family": "Cormorants"
+ },
+ {
+  "name": "Northern Gannet",
+  "sci": "Morus bassanus",
+  "size": "goose",
+  "colors": [
+   "white",
+   "black",
+   "yellow"
+  ],
+  "habitat": [
+   "shore",
+   "water",
+   "sky"
+  ],
+  "behavior": [
+   "soaring",
+   "swimming"
+  ],
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   11,
+   12
+  ],
+  "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/8811/medium.jpg",
+  "credit": "(c) PÃ©tur Gauti Valgeirsson, some rights reserved (CC BY-NC-SA)",
+  "family": "Gannets"
+ },
+ {
+  "name": "American Bittern",
+  "sci": "Botaurus lentiginosus",
+  "size": "crow",
+  "colors": [
+   "brown",
+   "white",
+   "black"
+  ],
+  "habitat": [
+   "marsh"
+  ],
+  "behavior": [
+   "wading",
+   "ground"
+  ],
+  "months": [
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "photo": "https://static.inaturalist.org/photos/490720708/medium.jpg",
+  "credit": "(c) samzhang, all rights reserved",
+  "family": "Herons & Egrets"
+ },
+ {
+  "name": "Least Bittern",
+  "sci": "Ixobrychus exilis",
+  "size": "robin",
+  "colors": [
+   "brown",
+   "black",
+   "white"
+  ],
+  "habitat": [
+   "marsh"
+  ],
+  "behavior": [
+   "wading",
+   "climbing"
+  ],
+  "months": [
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/645999198/medium.jpg",
+  "credit": "(c) Oldqingwa, some rights reserved (CC BY-NC-ND), uploaded by Oldqingwa",
+  "family": "Herons & Egrets"
+ },
+ {
+  "name": "Great Blue Heron",
+  "sci": "Ardea herodias",
+  "size": "goose",
+  "colors": [
+   "gray",
+   "blue",
+   "white",
+   "black"
+  ],
+  "habitat": [
+   "water",
+   "marsh",
+   "shore"
+  ],
+  "behavior": [
+   "wading"
+  ],
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/65060931/medium.jpg",
+  "credit": "(c) Dan Roach, some rights reserved (CC BY-NC), uploaded by Dan Roach",
+  "family": "Herons & Egrets"
+ },
+ {
+  "name": "Great Egret",
+  "sci": "Ardea alba",
+  "size": "goose",
+  "colors": [
+   "white",
+   "yellow",
+   "black"
+  ],
+  "habitat": [
+   "marsh",
+   "water",
+   "shore"
+  ],
+  "behavior": [
+   "wading"
+  ],
+  "months": [
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11
+  ],
+  "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/56653891/medium.jpg",
+  "credit": "(c) daverowe, some rights reserved (CC BY-NC)",
+  "family": "Herons & Egrets",
+  "lookalikes": [
+   "Snowy Egret"
+  ]
+ },
+ {
+  "name": "Snowy Egret",
+  "sci": "Egretta thula",
+  "size": "crow",
+  "colors": [
+   "white",
+   "yellow",
+   "black"
+  ],
+  "habitat": [
+   "marsh",
+   "shore",
+   "water"
+  ],
+  "behavior": [
+   "wading"
+  ],
+  "months": [
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "photo": "https://static.inaturalist.org/photos/107527504/medium.jpeg",
+  "credit": "(c) Juan Miguel Artigas Azas, all rights reserved, uploaded by Juan Miguel Artigas Azas",
+  "family": "Herons & Egrets",
+  "lookalikes": [
+   "Great Egret"
+  ]
+ },
+ {
+  "name": "Little Blue Heron",
+  "sci": "Egretta caerulea",
+  "size": "crow",
+  "colors": [
+   "blue",
+   "purple",
+   "gray",
+   "white"
+  ],
+  "habitat": [
+   "marsh",
+   "shore"
+  ],
+  "behavior": [
+   "wading"
+  ],
+  "months": [
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/106796895/medium.jpg",
+  "credit": "(c) MARMAR, some rights reserved (CC BY-NC), uploaded by MARMAR",
+  "family": "Herons & Egrets"
+ },
+ {
+  "name": "Tricolored Heron",
+  "sci": "Egretta tricolor",
+  "size": "crow",
+  "colors": [
+   "blue",
+   "gray",
+   "white",
+   "purple"
+  ],
+  "habitat": [
+   "marsh",
+   "shore"
+  ],
+  "behavior": [
+   "wading"
+  ],
+  "months": [
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/149734404/medium.jpeg",
+  "credit": "(c) Pete Followill, some rights reserved (CC BY-NC), uploaded by Pete Followill",
+  "family": "Herons & Egrets"
+ },
+ {
+  "name": "Cattle Egret",
+  "sci": "Bubulcus ibis",
+  "size": "crow",
+  "colors": [
+   "white",
+   "orange",
+   "yellow"
+  ],
+  "habitat": [
+   "field",
+   "marsh"
+  ],
+  "behavior": [
+   "ground",
+   "wading"
+  ],
+  "months": [
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/278764160/medium.jpg",
+  "credit": "(c) Алексей Сизов, some rights reserved (CC BY-NC), uploaded by Алексей Сизов",
+  "family": "Herons & Egrets"
+ },
+ {
+  "name": "Green Heron",
+  "sci": "Butorides virescens",
+  "size": "robin",
+  "colors": [
+   "green",
+   "brown",
+   "white",
+   "gray"
+  ],
+  "habitat": [
+   "marsh",
+   "water",
+   "woods"
+  ],
+  "behavior": [
+   "wading",
+   "perching"
+  ],
+  "months": [
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/175041644/medium.jpeg",
+  "credit": "(c) Tom Kennedy, some rights reserved (CC BY), uploaded by Tom Kennedy",
+  "family": "Herons & Egrets"
+ },
+ {
+  "name": "Black-crowned Night Heron",
+  "sci": "Nycticorax nycticorax",
+  "size": "crow",
+  "colors": [
+   "black",
+   "gray",
+   "white",
+   "red"
+  ],
+  "habitat": [
+   "marsh",
+   "water",
+   "shore"
+  ],
+  "behavior": [
+   "wading",
+   "perching"
+  ],
+  "months": [
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11
+  ],
+  "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/49357930/medium.jpg",
+  "credit": "no rights reserved, uploaded by Kyle Nessen",
+  "family": "Herons & Egrets"
+ },
+ {
+  "name": "Yellow-crowned Night Heron",
+  "sci": "Nyctanassa violacea",
+  "size": "crow",
+  "colors": [
+   "gray",
+   "black",
+   "white",
+   "yellow"
+  ],
+  "habitat": [
+   "marsh",
+   "shore",
+   "woods"
+  ],
+  "behavior": [
+   "wading",
+   "perching"
+  ],
+  "months": [
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "photo": "https://static.inaturalist.org/photos/208281514/medium.jpeg",
+  "credit": "(c) Dimitris Salas, all rights reserved, uploaded by Dimitris Salas",
+  "family": "Herons & Egrets"
+ },
+ {
+  "name": "Glossy Ibis",
+  "sci": "Plegadis falcinellus",
+  "size": "crow",
+  "colors": [
+   "brown",
+   "purple",
+   "green",
+   "black"
+  ],
+  "habitat": [
+   "marsh",
+   "field"
+  ],
+  "behavior": [
+   "wading",
+   "ground"
+  ],
+  "months": [
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/247976267/medium.jpg",
+  "credit": "(c) Marc Henrion, some rights reserved (CC BY-NC), uploaded by Marc Henrion",
+  "family": "Ibises"
+ },
+ {
+  "name": "Sandhill Crane",
+  "sci": "Antigone canadensis",
+  "size": "goose",
+  "colors": [
+   "gray",
+   "red",
+   "brown"
+  ],
+  "habitat": [
+   "marsh",
+   "field"
+  ],
+  "behavior": [
+   "wading",
+   "ground"
+  ],
+  "months": [
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11
+  ],
+  "photo": "https://static.inaturalist.org/photos/269274277/medium.jpg",
+  "credit": "(c) samzhang, all rights reserved",
+  "family": "Cranes"
+ },
+ {
+  "name": "Black Vulture",
+  "sci": "Coragyps atratus",
+  "size": "goose",
+  "colors": [
+   "black",
+   "gray"
+  ],
+  "habitat": [
+   "sky",
+   "field",
+   "city"
+  ],
+  "behavior": [
+   "soaring",
+   "ground"
+  ],
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/176419188/medium.jpg",
+  "credit": "(c) eduardovieira17, some rights reserved (CC BY-NC), uploaded by eduardovieira17",
+  "family": "Vultures"
+ },
+ {
+  "name": "Turkey Vulture",
+  "sci": "Cathartes aura",
+  "size": "goose",
+  "colors": [
+   "brown",
+   "black",
+   "red"
+  ],
+  "habitat": [
+   "sky",
+   "field",
+   "woods"
+  ],
+  "behavior": [
+   "soaring"
+  ],
+  "months": [
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11
+  ],
+  "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/52277010/medium.jpg",
+  "credit": "(c) Seig, some rights reserved (CC BY), uploaded by Seig",
+  "family": "Vultures"
+ },
+ {
+  "name": "Osprey",
+  "sci": "Pandion haliaetus",
+  "size": "goose",
+  "colors": [
+   "brown",
+   "white",
+   "black"
+  ],
+  "habitat": [
+   "water",
+   "shore",
+   "sky"
+  ],
+  "behavior": [
+   "soaring",
+   "perching"
+  ],
+  "months": [
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11
+  ],
+  "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/6903515/medium.jpg",
+  "credit": "(c) Greg Lasley, some rights reserved (CC BY-NC), uploaded by Greg Lasley",
+  "family": "Hawks & Eagles"
+ },
+ {
+  "name": "Bald Eagle",
+  "sci": "Haliaeetus leucocephalus",
+  "size": "goose",
+  "colors": [
+   "brown",
+   "white",
+   "yellow"
+  ],
+  "habitat": [
+   "water",
+   "woods",
+   "sky"
+  ],
+  "behavior": [
+   "soaring",
+   "perching"
+  ],
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/28935620/medium.jpg",
+  "credit": "(c) Joe Zigmont, some rights reserved (CC BY-NC), uploaded by Joe Zigmont",
+  "family": "Hawks & Eagles"
+ },
+ {
+  "name": "Golden Eagle",
+  "sci": "Aquila chrysaetos",
+  "size": "goose",
+  "colors": [
+   "brown",
+   "gray",
+   "yellow"
+  ],
+  "habitat": [
+   "sky",
+   "field",
+   "woods"
+  ],
+  "behavior": [
+   "soaring"
+  ],
+  "months": [
+   1,
+   2,
+   11,
+   12
+  ],
+  "photo": "https://static.inaturalist.org/photos/168362446/medium.jpg",
+  "credit": "(c) Carlos N. G. Bocos, all rights reserved, uploaded by Carlos N. G. Bocos",
+  "family": "Hawks & Eagles"
+ },
+ {
+  "name": "Northern Harrier",
+  "sci": "Circus hudsonius",
+  "size": "crow",
+  "colors": [
+   "gray",
+   "brown",
+   "white"
+  ],
+  "habitat": [
+   "field",
+   "marsh"
+  ],
+  "behavior": [
+   "soaring",
+   "ground"
+  ],
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   9,
+   10,
+   11,
+   12
+  ],
+  "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/114355770/medium.jpg",
+  "credit": "(c) Cin-Ty Lee, some rights reserved (CC BY-NC), uploaded by Cin-Ty Lee",
+  "family": "Hawks & Eagles"
+ },
+ {
+  "name": "Sharp-shinned Hawk",
+  "sci": "Accipiter striatus",
+  "size": "robin",
+  "colors": [
+   "gray",
+   "white",
+   "brown",
+   "red"
+  ],
+  "habitat": [
+   "woods",
+   "feeder",
+   "sky"
+  ],
+  "behavior": [
+   "perching",
+   "soaring"
+  ],
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/112860673/medium.jpeg",
+  "credit": "(c) Troy B, some rights reserved (CC BY), uploaded by Troy B",
+  "family": "Hawks & Eagles",
+  "lookalikes": [
+   "Cooper's Hawk"
+  ]
+ },
+ {
+  "name": "Cooper's Hawk",
+  "sci": "Accipiter cooperii",
+  "size": "crow",
+  "colors": [
+   "gray",
+   "white",
+   "brown",
+   "red"
+  ],
+  "habitat": [
+   "woods",
+   "feeder",
+   "city"
+  ],
+  "behavior": [
+   "perching"
+  ],
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/170370008/medium.jpg",
+  "credit": "(c) Abby Sesselberg, some rights reserved (CC BY-NC), uploaded by Abby Sesselberg",
+  "family": "Hawks & Eagles",
+  "lookalikes": [
+   "Sharp-shinned Hawk"
+  ]
+ },
+ {
+  "name": "Northern Goshawk",
+  "sci": "Astur atricapillus",
+  "size": "crow",
+  "colors": [
+   "gray",
+   "white",
+   "black"
+  ],
+  "habitat": [
+   "woods"
+  ],
+  "behavior": [
+   "perching",
+   "soaring"
+  ],
+  "months": [
+   1,
+   2,
+   3,
+   10,
+   11,
+   12
+  ],
+  "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/12651287/medium.jpeg",
+  "credit": "(c) psweet, some rights reserved (CC BY-SA), uploaded by psweet",
+  "family": "Hawks & Eagles"
+ },
+ {
+  "name": "Red-shouldered Hawk",
+  "sci": "Buteo lineatus",
+  "size": "crow",
+  "colors": [
+   "brown",
+   "red",
+   "white",
+   "black"
+  ],
+  "habitat": [
+   "woods",
+   "marsh"
+  ],
+  "behavior": [
+   "perching",
+   "soaring"
+  ],
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/185927970/medium.jpg",
+  "credit": "(c) spinomaly, some rights reserved (CC BY-NC)",
+  "family": "Hawks & Eagles"
+ },
+ {
+  "name": "Broad-winged Hawk",
+  "sci": "Buteo platypterus",
+  "size": "crow",
+  "colors": [
+   "brown",
+   "white",
+   "black"
+  ],
+  "habitat": [
+   "woods",
+   "sky"
+  ],
+  "behavior": [
+   "soaring",
+   "perching"
+  ],
+  "months": [
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/112152791/medium.jpg",
+  "credit": "(c) Andy Pearce 🕊, some rights reserved (CC BY-NC), uploaded by Andy Pearce 🕊",
+  "family": "Hawks & Eagles"
+ },
+ {
+  "name": "Red-tailed Hawk",
+  "sci": "Buteo jamaicensis",
+  "size": "crow",
+  "colors": [
+   "brown",
+   "white",
+   "red"
+  ],
+  "habitat": [
+   "field",
+   "sky",
+   "city",
+   "woods"
+  ],
+  "behavior": [
+   "soaring",
+   "perching"
+  ],
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/101327658/medium.jpg",
+  "credit": "(c) Craig K. Hunt, some rights reserved (CC BY-NC), uploaded by Craig K. Hunt",
+  "family": "Hawks & Eagles"
+ },
+ {
+  "name": "Rough-legged Hawk",
+  "sci": "Buteo lagopus",
+  "size": "crow",
+  "colors": [
+   "brown",
+   "white",
+   "black"
+  ],
+  "habitat": [
+   "field",
+   "marsh",
+   "sky"
+  ],
+  "behavior": [
+   "soaring",
+   "hovering",
+   "perching"
+  ],
+  "months": [
+   1,
+   2,
+   3,
+   11,
+   12
+  ],
+  "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/347229914/medium.jpg",
+  "credit": "(c) Lisa Saffell, some rights reserved (CC BY-NC-ND), uploaded by Lisa Saffell",
+  "family": "Hawks & Eagles"
+ },
+ {
+  "name": "American Kestrel",
+  "sci": "Falco sparverius",
+  "size": "robin",
+  "colors": [
+   "brown",
+   "blue",
+   "gray",
+   "white"
+  ],
+  "habitat": [
+   "field",
+   "city"
+  ],
+  "behavior": [
+   "perching",
+   "hovering"
+  ],
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "photo": "https://static.inaturalist.org/photos/174574440/medium.jpg",
+  "credit": "(c) Vincent O'Brien, all rights reserved, uploaded by Vincent O'Brien",
+  "family": "Falcons"
+ },
+ {
+  "name": "Merlin",
+  "sci": "Falco columbarius",
+  "size": "robin",
+  "colors": [
+   "gray",
+   "brown",
+   "white"
+  ],
+  "habitat": [
+   "shore",
+   "field",
+   "city"
+  ],
+  "behavior": [
+   "perching",
+   "soaring"
+  ],
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   9,
+   10,
+   11,
+   12
+  ],
+  "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/625447408/medium.jpg",
+  "credit": "(c) Jef-B, some rights reserved (CC BY-NC), uploaded by Jef-B",
+  "family": "Falcons"
+ },
+ {
+  "name": "Peregrine Falcon",
+  "sci": "Falco peregrinus",
+  "size": "crow",
+  "colors": [
+   "gray",
+   "white",
+   "black",
+   "yellow"
+  ],
+  "habitat": [
+   "city",
+   "shore",
+   "sky"
+  ],
+  "behavior": [
+   "soaring",
+   "perching"
+  ],
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/188188183/medium.jpg",
+  "credit": "(c) nautiboy, some rights reserved (CC BY-NC)",
+  "family": "Falcons"
+ },
+ {
+  "name": "Virginia Rail",
+  "sci": "Rallus limicola",
+  "size": "robin",
+  "colors": [
+   "brown",
+   "gray",
+   "white",
+   "red"
+  ],
+  "habitat": [
+   "marsh"
+  ],
+  "behavior": [
+   "ground",
+   "wading"
+  ],
+  "months": [
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11
+  ],
+  "photo": "https://static.inaturalist.org/photos/490855041/medium.jpg",
+  "credit": "(c) Roderick Hornby, all rights reserved, uploaded by Roderick Hornby",
+  "family": "Rails & Coots"
+ },
+ {
+  "name": "Sora",
+  "sci": "Porzana carolina",
+  "size": "robin",
+  "colors": [
+   "brown",
+   "gray",
+   "yellow",
+   "black"
+  ],
+  "habitat": [
+   "marsh"
+  ],
+  "behavior": [
+   "ground",
+   "wading"
+  ],
+  "months": [
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "photo": "https://static.inaturalist.org/photos/520666/medium.jpg",
+  "credit": "(c) BJ Stacey, all rights reserved",
+  "family": "Rails & Coots"
+ },
+ {
+  "name": "Clapper Rail",
+  "sci": "Rallus crepitans",
+  "size": "crow",
+  "colors": [
+   "brown",
+   "gray",
+   "white"
+  ],
+  "habitat": [
+   "marsh",
+   "shore"
+  ],
+  "behavior": [
+   "ground",
+   "wading"
+  ],
+  "months": [
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11
+  ],
+  "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/71687795/medium.jpg",
+  "credit": "(c) Ty Smith, some rights reserved (CC BY-NC), uploaded by Ty Smith",
+  "family": "Rails & Coots"
+ },
+ {
+  "name": "Common Gallinule",
+  "sci": "Gallinula galeata",
+  "size": "robin",
+  "colors": [
+   "black",
+   "gray",
+   "red",
+   "yellow"
+  ],
+  "habitat": [
+   "marsh",
+   "water"
+  ],
+  "behavior": [
+   "swimming",
+   "ground"
+  ],
+  "months": [
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/30905992/medium.jpg",
+  "credit": "(c) uzun, some rights reserved (CC BY-NC), uploaded by uzun",
+  "family": "Rails & Coots"
+ },
+ {
+  "name": "American Coot",
+  "sci": "Fulica americana",
+  "size": "crow",
+  "colors": [
+   "black",
+   "gray",
+   "white",
+   "red"
+  ],
+  "habitat": [
+   "water",
+   "marsh"
+  ],
+  "behavior": [
+   "swimming",
+   "ground"
+  ],
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   10,
+   11,
+   12
+  ],
+  "photo": "https://static.inaturalist.org/photos/113612953/medium.jpeg",
+  "credit": "(c) arachphotobia, all rights reserved, uploaded by arachphotobia",
+  "family": "Rails & Coots"
+ },
+ {
+  "name": "Black-bellied Plover",
+  "sci": "Pluvialis squatarola",
+  "size": "robin",
+  "colors": [
+   "gray",
+   "white",
+   "black"
+  ],
+  "habitat": [
+   "shore",
+   "field"
+  ],
+  "behavior": [
+   "ground",
+   "wading"
+  ],
+  "months": [
+   5,
+   6,
+   8,
+   9,
+   10,
+   11
+  ],
+  "photo": "https://static.inaturalist.org/photos/10603462/medium.jpg",
+  "credit": "(c) TroyEcol, all rights reserved, uploaded by TroyEcol",
+  "family": "Shorebirds"
+ },
+ {
+  "name": "American Golden-Plover",
+  "sci": "Pluvialis dominica",
+  "size": "robin",
+  "colors": [
+   "brown",
+   "black",
+   "white",
+   "yellow"
+  ],
+  "habitat": [
+   "field",
+   "shore"
+  ],
+  "behavior": [
+   "ground"
+  ],
+  "months": [
+   9,
+   10
+  ],
+  "photo": "https://static.inaturalist.org/photos/88797908/medium.jpg",
+  "credit": "(c) Don-Jean Leandri-Breton, all rights reserved, uploaded by Don-Jean Leandri-Breton",
+  "family": "Shorebirds"
+ },
+ {
+  "name": "Semipalmated Plover",
+  "sci": "Charadrius semipalmatus",
+  "size": "sparrow",
+  "colors": [
+   "brown",
+   "white",
+   "black",
+   "orange"
+  ],
+  "habitat": [
+   "shore"
+  ],
+  "behavior": [
+   "ground"
+  ],
+  "months": [
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/19719958/medium.jpg",
+  "credit": "(c) Donna Pomeroy, some rights reserved (CC BY-NC), uploaded by Donna Pomeroy",
+  "family": "Shorebirds"
+ },
+ {
+  "name": "Piping Plover",
+  "sci": "Charadrius melodus",
+  "size": "sparrow",
+  "colors": [
+   "gray",
+   "white",
+   "black",
+   "orange"
+  ],
+  "habitat": [
+   "shore"
+  ],
+  "behavior": [
+   "ground"
+  ],
+  "months": [
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "photo": "https://static.inaturalist.org/photos/127904173/medium.jpeg",
+  "credit": "(c) Simon Tolzmann, all rights reserved, uploaded by Simon Tolzmann",
+  "family": "Shorebirds"
+ },
+ {
+  "name": "Killdeer",
+  "sci": "Charadrius vociferus",
+  "size": "robin",
+  "colors": [
+   "brown",
+   "white",
+   "black",
+   "red"
+  ],
+  "habitat": [
+   "field",
+   "city",
+   "shore"
+  ],
+  "behavior": [
+   "ground"
+  ],
+  "months": [
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11
+  ],
+  "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/15053771/medium.jpg",
+  "credit": "(c) world_lineage, some rights reserved (CC BY-NC), uploaded by world_lineage",
+  "family": "Shorebirds"
+ },
+ {
+  "name": "American Oystercatcher",
+  "sci": "Haematopus palliatus",
+  "size": "crow",
+  "colors": [
+   "black",
+   "brown",
+   "white",
+   "red",
+   "orange"
+  ],
+  "habitat": [
+   "shore"
+  ],
+  "behavior": [
+   "ground",
+   "wading"
+  ],
+  "months": [
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11
+  ],
+  "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/159938212/medium.jpg",
+  "credit": "(c) Carlos Moura, some rights reserved (CC BY-NC), uploaded by Carlos Moura",
+  "family": "Shorebirds"
+ },
+ {
+  "name": "Spotted Sandpiper",
+  "sci": "Actitis macularius",
+  "size": "sparrow",
+  "colors": [
+   "brown",
+   "white",
+   "black"
+  ],
+  "habitat": [
+   "shore",
+   "water"
+  ],
+  "behavior": [
+   "ground",
+   "wading"
+  ],
+  "months": [
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/46532647/medium.jpg",
+  "credit": "(c) Jason Headley, some rights reserved (CC BY-NC), uploaded by Jason Headley",
+  "family": "Shorebirds"
+ },
+ {
+  "name": "Solitary Sandpiper",
+  "sci": "Tringa solitaria",
+  "size": "sparrow",
+  "colors": [
+   "brown",
+   "white",
+   "green"
+  ],
+  "habitat": [
+   "marsh",
+   "water",
+   "woods"
+  ],
+  "behavior": [
+   "wading",
+   "ground"
+  ],
+  "months": [
+   5,
+   7,
+   8,
+   9
+  ],
+  "photo": "https://static.inaturalist.org/photos/101768794/medium.jpeg",
+  "credit": "(c) Juan Miguel Artigas Azas, all rights reserved, uploaded by Juan Miguel Artigas Azas",
+  "family": "Shorebirds"
+ },
+ {
+  "name": "Greater Yellowlegs",
+  "sci": "Tringa melanoleuca",
+  "size": "robin",
+  "colors": [
+   "gray",
+   "brown",
+   "white",
+   "yellow"
+  ],
+  "habitat": [
+   "marsh",
+   "shore"
+  ],
+  "behavior": [
+   "wading"
+  ],
+  "months": [
+   4,
+   5,
+   7,
+   8,
+   9,
+   10,
+   11
+  ],
+  "photo": "https://static.inaturalist.org/photos/312548110/medium.jpg",
+  "credit": "(c) Javier Chiavone, all rights reserved, uploaded by Javier Chiavone",
+  "family": "Shorebirds",
+  "lookalikes": [
+   "Lesser Yellowlegs"
+  ]
+ },
+ {
+  "name": "Lesser Yellowlegs",
+  "sci": "Tringa flavipes",
+  "size": "robin",
+  "colors": [
+   "brown",
+   "gray",
+   "white",
+   "yellow"
+  ],
+  "habitat": [
+   "marsh",
+   "shore"
+  ],
+  "behavior": [
+   "wading"
+  ],
+  "months": [
+   4,
+   5,
+   7,
+   8,
+   9,
+   10
+  ],
+  "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/260887463/medium.jpg",
+  "credit": "(c) Jonathan Irons, some rights reserved (CC BY-NC), uploaded by Jonathan Irons",
+  "family": "Shorebirds",
+  "lookalikes": [
+   "Greater Yellowlegs"
+  ]
+ },
+ {
+  "name": "Willet",
+  "sci": "Tringa semipalmata",
+  "size": "robin",
+  "colors": [
+   "gray",
+   "brown",
+   "white",
+   "black"
+  ],
+  "habitat": [
+   "marsh",
+   "shore"
+  ],
+  "behavior": [
+   "wading",
+   "ground"
+  ],
+  "months": [
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/168931162/medium.jpeg",
+  "credit": "(c) Bridget Spencer, some rights reserved (CC BY-NC), uploaded by Bridget Spencer",
+  "family": "Shorebirds"
+ },
+ {
+  "name": "Upland Sandpiper",
+  "sci": "Bartramia longicauda",
+  "size": "robin",
+  "colors": [
+   "brown",
+   "white",
+   "yellow"
+  ],
+  "habitat": [
+   "field"
+  ],
+  "behavior": [
+   "ground",
+   "perching"
+  ],
+  "months": [
+   5,
+   6,
+   7,
+   8
+  ],
+  "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/8236031/medium.jpg",
+  "credit": "(c) Markus  Lilje, some rights reserved (CC BY-NC-ND), uploaded by Markus  Lilje",
+  "family": "Shorebirds"
+ },
+ {
+  "name": "Whimbrel",
+  "sci": "Numenius phaeopus",
+  "size": "crow",
+  "colors": [
+   "brown",
+   "white",
+   "gray"
+  ],
+  "habitat": [
+   "shore",
+   "marsh"
+  ],
+  "behavior": [
+   "wading",
+   "ground"
+  ],
+  "months": [
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/588065881/medium.jpg",
+  "credit": "(c) Pierre Dalous, some rights reserved (CC BY-SA)",
+  "family": "Shorebirds"
+ },
+ {
+  "name": "Hudsonian Godwit",
+  "sci": "Limosa haemastica",
+  "size": "crow",
+  "colors": [
+   "brown",
+   "red",
+   "white",
+   "black"
+  ],
+  "habitat": [
+   "shore",
+   "marsh"
+  ],
+  "behavior": [
+   "wading"
+  ],
+  "months": [
+   8,
+   9,
+   10
+  ],
+  "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/32324974/medium.jpg",
+  "credit": "(c) Gustavo Masuzzo, some rights reserved (CC BY)",
+  "family": "Shorebirds"
+ },
+ {
+  "name": "Ruddy Turnstone",
+  "sci": "Arenaria interpres",
+  "size": "robin",
+  "colors": [
+   "brown",
+   "orange",
+   "black",
+   "white"
+  ],
+  "habitat": [
+   "shore"
+  ],
+  "behavior": [
+   "ground"
+  ],
+  "months": [
+   5,
+   6,
+   8,
+   9,
+   10
+  ],
+  "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/771146321/medium.jpg",
+  "credit": "(c) John Turner Cambridge, some rights reserved (CC BY-NC), uploaded by John Turner Cambridge",
+  "family": "Shorebirds"
+ },
+ {
+  "name": "Red Knot",
+  "sci": "Calidris canutus",
+  "size": "robin",
+  "colors": [
+   "red",
+   "brown",
+   "gray",
+   "white"
+  ],
+  "habitat": [
+   "shore"
+  ],
+  "behavior": [
+   "wading",
+   "ground"
+  ],
+  "months": [
+   5,
+   6,
+   8,
+   9,
+   10
+  ],
+  "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/198196733/medium.jpeg",
+  "credit": "(c) Miguel A Mejias, PhD., some rights reserved (CC BY-NC), uploaded by Miguel A Mejias, PhD.",
+  "family": "Shorebirds"
+ },
+ {
+  "name": "Sanderling",
+  "sci": "Calidris alba",
+  "size": "sparrow",
+  "colors": [
+   "white",
+   "gray",
+   "brown",
+   "black"
+  ],
+  "habitat": [
+   "shore"
+  ],
+  "behavior": [
+   "ground",
+   "wading"
+  ],
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/439537891/medium.jpeg",
+  "credit": "(c) Ivani Martínez, some rights reserved (CC BY-NC), uploaded by Ivani Martínez",
+  "family": "Shorebirds"
+ },
+ {
+  "name": "Dunlin",
+  "sci": "Calidris alpina",
+  "size": "sparrow",
+  "colors": [
+   "brown",
+   "black",
+   "white",
+   "gray"
+  ],
+  "habitat": [
+   "shore",
+   "marsh"
+  ],
+  "behavior": [
+   "wading",
+   "ground"
+  ],
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   10,
+   11,
+   12
+  ],
+  "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/65881975/medium.jpg",
+  "credit": "(c) Paul Reeves, some rights reserved (CC BY-NC-SA), uploaded by Paul Reeves",
+  "family": "Shorebirds"
+ },
+ {
+  "name": "Purple Sandpiper",
+  "sci": "Calidris maritima",
+  "size": "sparrow",
+  "colors": [
+   "gray",
+   "purple",
+   "white",
+   "yellow"
+  ],
+  "habitat": [
+   "shore"
+  ],
+  "behavior": [
+   "ground"
+  ],
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   11,
+   12
+  ],
+  "photo": "https://static.inaturalist.org/photos/457108856/medium.jpg",
+  "credit": "(c) Kyle Blaney, all rights reserved, uploaded by Kyle Blaney",
+  "family": "Shorebirds"
+ },
+ {
+  "name": "Least Sandpiper",
+  "sci": "Calidris minutilla",
+  "size": "sparrow",
+  "colors": [
+   "brown",
+   "white",
+   "yellow"
+  ],
+  "habitat": [
+   "marsh",
+   "shore"
+  ],
+  "behavior": [
+   "wading",
+   "ground"
+  ],
+  "months": [
+   5,
+   7,
+   8,
+   9,
+   10
+  ],
+  "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/230314/medium.jpg",
+  "credit": "(c) Greg Lasley, some rights reserved (CC BY-NC), uploaded by Greg Lasley",
+  "family": "Shorebirds"
+ },
+ {
+  "name": "White-rumped Sandpiper",
+  "sci": "Calidris fuscicollis",
+  "size": "sparrow",
+  "colors": [
+   "brown",
+   "gray",
+   "white"
+  ],
+  "habitat": [
+   "shore",
+   "marsh"
+  ],
+  "behavior": [
+   "wading",
+   "ground"
+  ],
+  "months": [
+   5,
+   6,
+   8,
+   9,
+   10
+  ],
+  "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/137964615/medium.jpeg",
+  "credit": "(c) Hannah Floyd, some rights reserved (CC BY-NC), uploaded by Hannah Floyd",
+  "family": "Shorebirds"
+ },
+ {
+  "name": "Pectoral Sandpiper",
+  "sci": "Calidris melanotos",
+  "size": "sparrow",
+  "colors": [
+   "brown",
+   "white",
+   "yellow"
+  ],
+  "habitat": [
+   "marsh",
+   "field",
+   "shore"
+  ],
+  "behavior": [
+   "ground",
+   "wading"
+  ],
+  "months": [
+   4,
+   5,
+   7,
+   8,
+   9,
+   10
+  ],
+  "photo": "https://static.inaturalist.org/photos/611117681/medium.jpg",
+  "credit": "(c) Tom_Reichner, all rights reserved, uploaded by Tom_Reichner",
+  "family": "Shorebirds"
+ },
+ {
+  "name": "Semipalmated Sandpiper",
+  "sci": "Calidris pusilla",
+  "size": "sparrow",
+  "colors": [
+   "brown",
+   "gray",
+   "white",
+   "black"
+  ],
+  "habitat": [
+   "shore",
+   "marsh"
+  ],
+  "behavior": [
+   "wading",
+   "ground"
+  ],
+  "months": [
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/320602640/medium.jpg",
+  "credit": "(c) brian stahls, some rights reserved (CC BY-NC), uploaded by brian stahls",
+  "family": "Shorebirds",
+  "lookalikes": [
+   "Western Sandpiper",
+   "Least Sandpiper"
+  ]
+ },
+ {
+  "name": "Western Sandpiper",
+  "sci": "Calidris mauri",
+  "size": "sparrow",
+  "colors": [
+   "brown",
+   "red",
+   "white",
+   "gray"
+  ],
+  "habitat": [
+   "shore",
+   "marsh"
+  ],
+  "behavior": [
+   "wading",
+   "ground"
+  ],
+  "months": [
+   8,
+   9,
+   10
+  ],
+  "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/3256542/medium.jpg",
+  "credit": "(c) Greg Lasley, some rights reserved (CC BY-NC), uploaded by Greg Lasley",
+  "family": "Shorebirds"
+ },
+ {
+  "name": "Short-billed Dowitcher",
+  "sci": "Limnodromus griseus",
+  "size": "robin",
+  "colors": [
+   "brown",
+   "red",
+   "white"
+  ],
+  "habitat": [
+   "marsh",
+   "shore"
+  ],
+  "behavior": [
+   "wading"
+  ],
+  "months": [
+   5,
+   7,
+   8,
+   9,
+   10
+  ],
+  "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/596808446/medium.jpg",
+  "credit": "(c) Pedro Nicolau, some rights reserved (CC BY-NC), uploaded by Pedro Nicolau",
+  "family": "Shorebirds",
+  "lookalikes": [
+   "Long-billed Dowitcher"
+  ]
+ },
+ {
+  "name": "Long-billed Dowitcher",
+  "sci": "Limnodromus scolopaceus",
+  "size": "robin",
+  "colors": [
+   "brown",
+   "red",
+   "white"
+  ],
+  "habitat": [
+   "marsh",
+   "shore"
+  ],
+  "behavior": [
+   "wading"
+  ],
+  "months": [
+   9,
+   10,
+   11
+  ],
+  "photo": "https://static.inaturalist.org/photos/10823734/medium.jpg",
+  "credit": "(c) TroyEcol, all rights reserved, uploaded by TroyEcol",
+  "family": "Shorebirds",
+  "lookalikes": [
+   "Short-billed Dowitcher"
+  ]
+ },
+ {
+  "name": "Wilson's Snipe",
+  "sci": "Gallinago delicata",
+  "size": "robin",
+  "colors": [
+   "brown",
+   "white",
+   "black"
+  ],
+  "habitat": [
+   "marsh",
+   "field"
+  ],
+  "behavior": [
+   "ground",
+   "wading"
+  ],
+  "months": [
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11
+  ],
+  "photo": "https://static.inaturalist.org/photos/105697371/medium.jpg",
+  "credit": "(c) Juan Miguel Artigas Azas, all rights reserved, uploaded by Juan Miguel Artigas Azas",
+  "family": "Shorebirds"
+ },
+ {
+  "name": "American Woodcock",
+  "sci": "Scolopax minor",
+  "size": "robin",
+  "colors": [
+   "brown",
+   "gray",
+   "black"
+  ],
+  "habitat": [
+   "woods",
+   "field",
+   "marsh"
+  ],
+  "behavior": [
+   "ground"
+  ],
+  "months": [
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11
+  ],
+  "photo": "https://static.inaturalist.org/photos/12565675/medium.jpg",
+  "credit": "(c) Matt Brady, all rights reserved, uploaded by Matt Brady",
+  "family": "Shorebirds"
+ },
+ {
+  "name": "Wilson's Phalarope",
+  "sci": "Phalaropus tricolor",
+  "size": "sparrow",
+  "colors": [
+   "gray",
+   "white",
+   "brown",
+   "black"
+  ],
+  "habitat": [
+   "marsh",
+   "water",
+   "shore"
+  ],
+  "behavior": [
+   "swimming",
+   "wading"
+  ],
+  "months": [
+   8,
+   9
+  ],
+  "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/381136722/medium.jpg",
+  "credit": "(c) Leo Weiskittel, some rights reserved (CC BY-NC), uploaded by Leo Weiskittel",
+  "family": "Shorebirds"
+ },
+ {
+  "name": "Laughing Gull",
+  "sci": "Leucophaeus atricilla",
+  "size": "robin",
+  "colors": [
+   "gray",
+   "white",
+   "black",
+   "red"
+  ],
+  "habitat": [
+   "shore",
+   "water",
+   "city"
+  ],
+  "behavior": [
+   "swimming",
+   "ground",
+   "soaring"
+  ],
+  "months": [
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11
+  ],
+  "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/4196757/medium.jpg",
+  "credit": "(c) José Antonio Linage Espinosa, some rights reserved (CC BY-NC), uploaded by José Antonio Linage Espinosa",
+  "family": "Gulls & Terns"
+ },
+ {
+  "name": "Bonaparte's Gull",
+  "sci": "Chroicocephalus philadelphia",
+  "size": "robin",
+  "colors": [
+   "white",
+   "gray",
+   "black",
+   "red"
+  ],
+  "habitat": [
+   "water",
+   "shore"
+  ],
+  "behavior": [
+   "swimming",
+   "soaring"
+  ],
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   10,
+   11,
+   12
+  ],
+  "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/211016518/medium.jpg",
+  "credit": "(c) Scott O'Donnell, some rights reserved (CC BY-NC), uploaded by Scott O'Donnell",
+  "family": "Gulls & Terns"
+ },
+ {
+  "name": "Ring-billed Gull",
+  "sci": "Larus delawarensis",
+  "size": "crow",
+  "colors": [
+   "white",
+   "gray",
+   "black",
+   "yellow"
+  ],
+  "habitat": [
+   "shore",
+   "city",
+   "water",
+   "field"
+  ],
+  "behavior": [
+   "ground",
+   "swimming",
+   "soaring"
+  ],
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/117303151/medium.jpg",
+  "credit": "(c) Craig K. Hunt, some rights reserved (CC BY-NC), uploaded by Craig K. Hunt",
+  "family": "Gulls & Terns",
+  "lookalikes": [
+   "Herring Gull"
+  ]
+ },
+ {
+  "name": "Herring Gull",
+  "sci": "Larus argentatus",
+  "size": "crow",
+  "colors": [
+   "white",
+   "gray",
+   "black",
+   "pink",
+   "yellow"
+  ],
+  "habitat": [
+   "shore",
+   "city",
+   "water"
+  ],
+  "behavior": [
+   "ground",
+   "swimming",
+   "soaring"
+  ],
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/198439202/medium.jpeg",
+  "credit": "(c) Andrew Thompson, some rights reserved (CC BY-NC), uploaded by Andrew Thompson",
+  "family": "Gulls & Terns",
+  "lookalikes": [
+   "Ring-billed Gull"
+  ]
+ },
+ {
+  "name": "Iceland Gull",
+  "sci": "Larus glaucoides",
+  "size": "crow",
+  "colors": [
+   "white",
+   "gray",
+   "pink"
+  ],
+  "habitat": [
+   "shore",
+   "water"
+  ],
+  "behavior": [
+   "swimming",
+   "ground"
+  ],
+  "months": [
+   1,
+   2,
+   3,
+   12
+  ],
+  "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/111301421/medium.jpg",
+  "credit": "(c) David McCorquodale, some rights reserved (CC BY-NC), uploaded by David McCorquodale",
+  "family": "Gulls & Terns"
+ },
+ {
+  "name": "Lesser Black-backed Gull",
+  "sci": "Larus fuscus",
+  "size": "crow",
+  "colors": [
+   "black",
+   "gray",
+   "white",
+   "yellow"
+  ],
+  "habitat": [
+   "shore",
+   "water"
+  ],
+  "behavior": [
+   "ground",
+   "swimming"
+  ],
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   9,
+   10,
+   11,
+   12
+  ],
+  "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/681433628/medium.jpg",
+  "credit": "(c) Niall Perrins, some rights reserved (CC BY-NC), uploaded by Niall Perrins",
+  "family": "Gulls & Terns"
+ },
+ {
+  "name": "Great Black-backed Gull",
+  "sci": "Larus marinus",
+  "size": "goose",
+  "colors": [
+   "black",
+   "white",
+   "pink",
+   "yellow"
+  ],
+  "habitat": [
+   "shore",
+   "water"
+  ],
+  "behavior": [
+   "ground",
+   "swimming",
+   "soaring"
+  ],
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/179379095/medium.jpeg",
+  "credit": "(c) Alex Shure, some rights reserved (CC BY-NC), uploaded by Alex Shure",
+  "family": "Gulls & Terns"
+ },
+ {
+  "name": "Glaucous Gull",
+  "sci": "Larus hyperboreus",
+  "size": "goose",
+  "colors": [
+   "white",
+   "gray",
+   "pink"
+  ],
+  "habitat": [
+   "shore",
+   "water"
+  ],
+  "behavior": [
+   "swimming",
+   "ground"
+  ],
+  "months": [
+   1,
+   2,
+   3,
+   12
+  ],
+  "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/8050013/medium.jpg",
+  "credit": "(c) Matt Goff, some rights reserved (CC BY-NC-SA), uploaded by Matt Goff",
+  "family": "Gulls & Terns"
+ },
+ {
+  "name": "Least Tern",
+  "sci": "Sternula antillarum",
+  "size": "sparrow",
+  "colors": [
+   "white",
+   "gray",
+   "black",
+   "yellow"
+  ],
+  "habitat": [
+   "shore",
+   "water",
+   "sky"
+  ],
+  "behavior": [
+   "hovering",
+   "ground"
+  ],
+  "months": [
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/3243989/medium.jpg",
+  "credit": "(c) Greg Lasley, some rights reserved (CC BY-NC), uploaded by Greg Lasley",
+  "family": "Gulls & Terns"
+ },
+ {
+  "name": "Caspian Tern",
+  "sci": "Hydroprogne caspia",
+  "size": "crow",
+  "colors": [
+   "white",
+   "gray",
+   "black",
+   "red"
+  ],
+  "habitat": [
+   "shore",
+   "water",
+   "sky"
+  ],
+  "behavior": [
+   "hovering",
+   "ground"
+  ],
+  "months": [
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/486575200/medium.jpg",
+  "credit": "(c) Jef-B, some rights reserved (CC BY-NC), uploaded by Jef-B",
+  "family": "Gulls & Terns"
+ },
+ {
+  "name": "Black Tern",
+  "sci": "Chlidonias niger",
+  "size": "sparrow",
+  "colors": [
+   "black",
+   "gray",
+   "white"
+  ],
+  "habitat": [
+   "marsh",
+   "water",
+   "sky"
+  ],
+  "behavior": [
+   "hovering"
+  ],
+  "months": [
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/3789202/medium.jpeg",
+  "credit": "(c) David Yeany, some rights reserved (CC BY-NC), uploaded by David Yeany",
+  "family": "Gulls & Terns"
+ },
+ {
+  "name": "Common Tern",
+  "sci": "Sterna hirundo",
+  "size": "robin",
+  "colors": [
+   "white",
+   "gray",
+   "black",
+   "red"
+  ],
+  "habitat": [
+   "shore",
+   "water",
+   "sky"
+  ],
+  "behavior": [
+   "hovering",
+   "ground"
+  ],
+  "months": [
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/144056225/medium.jpg",
+  "credit": "(c) Kentish Plumber, some rights reserved (CC BY-NC-ND)",
+  "family": "Gulls & Terns",
+  "lookalikes": [
+   "Forster's Tern"
+  ]
+ },
+ {
+  "name": "Forster's Tern",
+  "sci": "Sterna forsteri",
+  "size": "robin",
+  "colors": [
+   "white",
+   "gray",
+   "black",
+   "orange"
+  ],
+  "habitat": [
+   "marsh",
+   "shore",
+   "water"
+  ],
+  "behavior": [
+   "hovering",
+   "ground"
+  ],
+  "months": [
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11
+  ],
+  "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/35605055/medium.jpg",
+  "credit": "(c) Bert Filemyr, some rights reserved (CC BY-NC), uploaded by Bert Filemyr",
+  "family": "Gulls & Terns",
+  "lookalikes": [
+   "Common Tern"
+  ]
+ },
+ {
+  "name": "Roseate Tern",
+  "sci": "Sterna dougallii",
+  "size": "robin",
+  "colors": [
+   "white",
+   "gray",
+   "black",
+   "pink",
+   "red"
+  ],
+  "habitat": [
+   "shore",
+   "water"
+  ],
+  "behavior": [
+   "hovering",
+   "ground"
+  ],
+  "months": [
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "photo": "https://static.inaturalist.org/photos/130596028/medium.jpg",
+  "credit": "(c) samzhang, all rights reserved",
+  "family": "Gulls & Terns"
+ },
+ {
+  "name": "Royal Tern",
+  "sci": "Thalasseus maximus",
+  "size": "crow",
+  "colors": [
+   "white",
+   "gray",
+   "black",
+   "orange"
+  ],
+  "habitat": [
+   "shore",
+   "water"
+  ],
+  "behavior": [
+   "hovering",
+   "ground"
+  ],
+  "months": [
+   7,
+   8,
+   9,
+   10,
+   11
+  ],
+  "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/61880166/medium.jpg",
+  "credit": "(c) Omar Del Toro, some rights reserved (CC BY-NC), uploaded by Omar Del Toro",
+  "family": "Gulls & Terns"
+ },
+ {
+  "name": "Black Skimmer",
+  "sci": "Rynchops niger",
+  "size": "crow",
+  "colors": [
+   "black",
+   "white",
+   "red",
+   "orange"
+  ],
+  "habitat": [
+   "shore",
+   "water",
+   "sky"
+  ],
+  "behavior": [
+   "ground",
+   "soaring"
+  ],
+  "months": [
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/227666105/medium.jpg",
+  "credit": "(c) Scott, some rights reserved (CC BY-NC), uploaded by Scott",
+  "family": "Gulls & Terns"
+ },
+ {
+  "name": "Razorbill",
+  "sci": "Alca torda",
+  "size": "crow",
+  "colors": [
+   "black",
+   "white"
+  ],
+  "habitat": [
+   "water",
+   "shore"
+  ],
+  "behavior": [
+   "swimming"
+  ],
+  "months": [
+   1,
+   2,
+   3,
+   11,
+   12
+  ],
+  "photo": "https://static.inaturalist.org/photos/572432142/medium.jpg",
+  "credit": "(c) Mark Price, all rights reserved, uploaded by Mark Price",
+  "family": "Alcids"
+ },
+ {
+  "name": "Black Guillemot",
+  "sci": "Cepphus grylle",
+  "size": "robin",
+  "colors": [
+   "black",
+   "white",
+   "red"
+  ],
+  "habitat": [
+   "shore",
+   "water"
+  ],
+  "behavior": [
+   "swimming"
+  ],
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/195013918/medium.jpeg",
+  "credit": "(c) Christoph Moning, some rights reserved (CC BY), uploaded by Christoph Moning",
+  "family": "Alcids"
+ },
+ {
+  "name": "Atlantic Puffin",
+  "sci": "Fratercula arctica",
+  "size": "robin",
+  "colors": [
+   "black",
+   "white",
+   "orange",
+   "red"
+  ],
+  "habitat": [
+   "water",
+   "shore"
+  ],
+  "behavior": [
+   "swimming"
+  ],
+  "months": [
+   5,
+   6,
+   7,
+   8
+  ],
+  "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/63139388/medium.jpg",
+  "credit": "(c) Paul Steeves, some rights reserved (CC BY-NC), uploaded by Paul Steeves",
+  "family": "Alcids"
+ },
+ {
+  "name": "Rock Pigeon",
+  "sci": "Columba livia",
+  "size": "robin",
+  "colors": [
+   "gray",
+   "blue",
+   "purple",
+   "green",
+   "black"
+  ],
+  "habitat": [
+   "city"
+  ],
+  "behavior": [
+   "ground",
+   "perching"
+  ],
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/466776975/medium.jpg",
+  "credit": "(c) Birds of Gilgit-Baltistan, some rights reserved (CC BY-SA)",
+  "family": "Doves"
+ },
+ {
+  "name": "Mourning Dove",
+  "sci": "Zenaida macroura",
+  "size": "robin",
+  "colors": [
+   "brown",
+   "gray",
+   "pink",
+   "black"
+  ],
+  "habitat": [
+   "feeder",
+   "field",
+   "city",
+   "woods"
+  ],
+  "behavior": [
+   "ground",
+   "perching"
+  ],
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/14015355/medium.jpg",
+  "credit": "(c) Donna Pomeroy, some rights reserved (CC BY-NC), uploaded by Donna Pomeroy",
+  "family": "Doves"
+ },
+ {
+  "name": "Yellow-billed Cuckoo",
+  "sci": "Coccyzus americanus",
+  "size": "robin",
+  "colors": [
+   "brown",
+   "white",
+   "yellow",
+   "black"
+  ],
+  "habitat": [
+   "woods"
+  ],
+  "behavior": [
+   "perching"
+  ],
+  "months": [
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/12581532/medium.jpg",
+  "credit": "(c) Ashley Tubbs, some rights reserved (CC BY-ND)",
+  "family": "Cuckoos"
+ },
+ {
+  "name": "Black-billed Cuckoo",
+  "sci": "Coccyzus erythropthalmus",
+  "size": "robin",
+  "colors": [
+   "brown",
+   "white",
+   "red",
+   "black"
+  ],
+  "habitat": [
+   "woods"
+  ],
+  "behavior": [
+   "perching"
+  ],
+  "months": [
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/45689937/medium.jpg",
+  "credit": "(c) Terry Sohl, some rights reserved (CC BY-NC), uploaded by Terry Sohl",
+  "family": "Cuckoos"
+ },
+ {
+  "name": "Barn Owl",
+  "sci": "Tyto alba",
+  "size": "crow",
+  "colors": [
+   "white",
+   "brown",
+   "gray"
+  ],
+  "habitat": [
+   "field",
+   "marsh"
+  ],
+  "behavior": [
+   "perching",
+   "soaring"
+  ],
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/165796940/medium.jpg",
+  "credit": "(c) john.purvis, some rights reserved (CC BY)",
+  "family": "Owls"
+ },
+ {
+  "name": "Eastern Screech-Owl",
+  "sci": "Megascops asio",
+  "size": "robin",
+  "colors": [
+   "brown",
+   "gray",
+   "white"
+  ],
+  "habitat": [
+   "woods",
+   "city"
+  ],
+  "behavior": [
+   "perching"
+  ],
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/5651/medium.jpg",
+  "credit": "(c) Michael Hodge, some rights reserved (CC BY-NC-SA)",
+  "family": "Owls"
+ },
+ {
+  "name": "Great Horned Owl",
+  "sci": "Bubo virginianus",
+  "size": "crow",
+  "colors": [
+   "brown",
+   "gray",
+   "white",
+   "yellow"
+  ],
+  "habitat": [
+   "woods",
+   "field",
+   "city"
+  ],
+  "behavior": [
+   "perching"
+  ],
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/14549085/medium.jpg",
+  "credit": "(c) Paul G. Johnson, some rights reserved (CC BY-NC-SA), uploaded by Paul G. Johnson",
+  "family": "Owls"
+ },
+ {
+  "name": "Snowy Owl",
+  "sci": "Bubo scandiacus",
+  "size": "goose",
+  "colors": [
+   "white",
+   "black",
+   "yellow"
+  ],
+  "habitat": [
+   "shore",
+   "field"
+  ],
+  "behavior": [
+   "ground",
+   "perching"
+  ],
+  "months": [
+   1,
+   2,
+   3,
+   11,
+   12
+  ],
+  "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/150549757/medium.jpg",
+  "credit": "(c) Patrick Randall, some rights reserved (CC BY-NC-SA)",
+  "family": "Owls"
+ },
+ {
+  "name": "Barred Owl",
+  "sci": "Strix varia",
+  "size": "crow",
+  "colors": [
+   "brown",
+   "white",
+   "gray",
+   "black"
+  ],
+  "habitat": [
+   "woods",
+   "marsh"
+  ],
+  "behavior": [
+   "perching"
+  ],
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/359094470/medium.jpg",
+  "credit": "(c) David Yeager, some rights reserved (CC BY-NC), uploaded by David Yeager",
+  "family": "Owls"
+ },
+ {
+  "name": "Long-eared Owl",
+  "sci": "Asio otus",
+  "size": "crow",
+  "colors": [
+   "brown",
+   "orange",
+   "white",
+   "black"
+  ],
+  "habitat": [
+   "woods",
+   "field"
+  ],
+  "behavior": [
+   "perching"
+  ],
+  "months": [
+   1,
+   2,
+   3,
+   11,
+   12
+  ],
+  "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/133553640/medium.jpg",
+  "credit": "(c) caroline legg, some rights reserved (CC BY)",
+  "family": "Owls"
+ },
+ {
+  "name": "Short-eared Owl",
+  "sci": "Asio flammeus",
+  "size": "crow",
+  "colors": [
+   "brown",
+   "white",
+   "yellow",
+   "black"
+  ],
+  "habitat": [
+   "field",
+   "marsh",
+   "shore"
+  ],
+  "behavior": [
+   "soaring",
+   "ground"
+  ],
+  "months": [
+   1,
+   2,
+   3,
+   11,
+   12
+  ],
+  "photo": "https://static.inaturalist.org/photos/30378889/medium.jpg",
+  "credit": "(c) S.G.R., all rights reserved, uploaded by S.G.R.",
+  "family": "Owls"
+ },
+ {
+  "name": "Northern Saw-whet Owl",
+  "sci": "Aegolius acadicus",
+  "size": "sparrow",
+  "colors": [
+   "brown",
+   "white",
+   "yellow"
+  ],
+  "habitat": [
+   "woods"
+  ],
+  "behavior": [
+   "perching"
+  ],
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   10,
+   11,
+   12
+  ],
+  "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/28927383/medium.jpg",
+  "credit": "(c) kevinwallace, some rights reserved (CC BY-NC), uploaded by kevinwallace",
+  "family": "Owls"
+ },
+ {
+  "name": "Common Nighthawk",
+  "sci": "Chordeiles minor",
+  "size": "robin",
+  "colors": [
+   "brown",
+   "gray",
+   "white",
+   "black"
+  ],
+  "habitat": [
+   "sky",
+   "city",
+   "field"
+  ],
+  "behavior": [
+   "soaring"
+  ],
+  "months": [
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/279194539/medium.jpg",
+  "credit": "(c) Mike Stewart, some rights reserved (CC BY-NC), uploaded by Mike Stewart",
+  "family": "Nightjars"
+ },
+ {
+  "name": "Eastern Whip-poor-will",
+  "sci": "Antrostomus vociferus",
+  "size": "robin",
+  "colors": [
+   "brown",
+   "gray",
+   "black"
+  ],
+  "habitat": [
+   "woods",
+   "field"
+  ],
+  "behavior": [
+   "ground",
+   "perching"
+  ],
+  "months": [
+   5,
+   6,
+   7,
+   8
+  ],
+  "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/1843192/medium.jpg",
+  "credit": "(c) Paul Cools, some rights reserved (CC BY-NC), uploaded by Paul Cools",
+  "family": "Nightjars"
+ },
+ {
+  "name": "Chimney Swift",
+  "sci": "Chaetura pelagica",
+  "size": "sparrow",
+  "colors": [
+   "brown",
+   "gray",
+   "black"
+  ],
+  "habitat": [
+   "sky",
+   "city"
+  ],
+  "behavior": [
+   "soaring"
+  ],
+  "months": [
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/383206018/medium.jpeg",
+  "credit": "(c) biomule, some rights reserved (CC BY-NC)",
+  "family": "Swifts"
+ },
+ {
+  "name": "Ruby-throated Hummingbird",
+  "sci": "Archilochus colubris",
+  "size": "sparrow",
+  "colors": [
+   "green",
+   "white",
+   "red",
+   "black"
+  ],
+  "habitat": [
+   "feeder",
+   "woods",
+   "field"
+  ],
+  "behavior": [
+   "hovering",
+   "perching"
+  ],
+  "months": [
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/221352761/medium.jpg",
+  "credit": "(c) Kent Ross, some rights reserved (CC BY-NC), uploaded by Kent Ross",
+  "family": "Hummingbirds"
+ },
+ {
+  "name": "Belted Kingfisher",
+  "sci": "Megaceryle alcyon",
+  "size": "robin",
+  "colors": [
+   "blue",
+   "gray",
+   "white",
+   "red"
+  ],
+  "habitat": [
+   "water",
+   "shore"
+  ],
+  "behavior": [
+   "perching",
+   "hovering"
+  ],
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/244248986/medium.jpg",
+  "credit": "(c) Dave Roberts, some rights reserved (CC BY-NC), uploaded by Dave Roberts",
+  "family": "Kingfishers"
+ },
+ {
+  "name": "Red-headed Woodpecker",
+  "sci": "Melanerpes erythrocephalus",
+  "size": "robin",
+  "colors": [
+   "red",
+   "black",
+   "white"
+  ],
+  "habitat": [
+   "woods",
+   "field"
+  ],
+  "behavior": [
+   "climbing",
+   "perching"
+  ],
+  "months": [
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/232699/medium.jpg",
+  "credit": "(c) Greg Lasley, some rights reserved (CC BY-NC), uploaded by Greg Lasley",
+  "family": "Woodpeckers"
+ },
+ {
+  "name": "Red-bellied Woodpecker",
+  "sci": "Melanerpes carolinus",
+  "size": "robin",
+  "colors": [
+   "red",
+   "gray",
+   "black",
+   "white"
+  ],
+  "habitat": [
+   "woods",
+   "feeder",
+   "city"
+  ],
+  "behavior": [
+   "climbing",
+   "perching"
+  ],
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "photo": "https://static.inaturalist.org/photos/383227697/medium.jpeg",
+  "credit": "(c) Juan Miguel Artigas Azas, all rights reserved, uploaded by Juan Miguel Artigas Azas",
+  "family": "Woodpeckers"
+ },
+ {
+  "name": "Yellow-bellied Sapsucker",
+  "sci": "Sphyrapicus varius",
+  "size": "robin",
+  "colors": [
+   "black",
+   "white",
+   "red",
+   "yellow"
+  ],
+  "habitat": [
+   "woods"
+  ],
+  "behavior": [
+   "climbing",
+   "perching"
+  ],
+  "months": [
+   4,
+   5,
+   9,
+   10,
+   11
+  ],
+  "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/294094189/medium.jpeg",
+  "credit": "(c) scaup, some rights reserved (CC BY)",
+  "family": "Woodpeckers"
+ },
+ {
+  "name": "Downy Woodpecker",
+  "sci": "Dryobates pubescens",
+  "size": "sparrow",
+  "colors": [
+   "black",
+   "white",
+   "red"
+  ],
+  "habitat": [
+   "woods",
+   "feeder",
+   "city"
+  ],
+  "behavior": [
+   "climbing",
+   "perching"
+  ],
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "photo": "https://static.inaturalist.org/photos/25544008/medium.jpeg",
+  "credit": "(c) César Andrés Castillo, all rights reserved, uploaded by César Andrés Castillo",
+  "family": "Woodpeckers",
+  "lookalikes": [
+   "Hairy Woodpecker"
+  ]
+ },
+ {
+  "name": "Hairy Woodpecker",
+  "sci": "Dryobates villosus",
+  "size": "robin",
+  "colors": [
+   "black",
+   "white",
+   "red"
+  ],
+  "habitat": [
+   "woods",
+   "feeder"
+  ],
+  "behavior": [
+   "climbing",
+   "perching"
+  ],
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/1275/medium.jpg",
+  "credit": "(c) Gavan Watson, some rights reserved (CC BY-NC-SA)",
+  "family": "Woodpeckers",
+  "lookalikes": [
+   "Downy Woodpecker"
+  ]
+ },
+ {
+  "name": "Northern Flicker",
+  "sci": "Colaptes auratus",
+  "size": "robin",
+  "colors": [
+   "brown",
+   "gray",
+   "black",
+   "yellow",
+   "red"
+  ],
+  "habitat": [
+   "woods",
+   "field"
+  ],
+  "behavior": [
+   "ground",
+   "climbing",
+   "perching"
+  ],
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/123812445/medium.jpg",
+  "credit": "(c) Kala Murphy King, some rights reserved (CC BY-NC-ND), uploaded by Kala Murphy King",
+  "family": "Woodpeckers"
+ },
+ {
+  "name": "Pileated Woodpecker",
+  "sci": "Dryocopus pileatus",
+  "size": "crow",
+  "colors": [
+   "black",
+   "white",
+   "red"
+  ],
+  "habitat": [
+   "woods"
+  ],
+  "behavior": [
+   "climbing",
+   "perching"
+  ],
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/168915535/medium.jpg",
+  "credit": "(c) Joshlaymon, some rights reserved (CC BY-SA)",
+  "family": "Woodpeckers"
+ },
+ {
+  "name": "Black-backed Woodpecker",
+  "sci": "Picoides arcticus",
+  "size": "robin",
+  "colors": [
+   "black",
+   "white",
+   "yellow"
+  ],
+  "habitat": [
+   "woods"
+  ],
+  "behavior": [
+   "climbing",
+   "perching"
+  ],
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/175249050/medium.jpeg",
+  "credit": "(c) edporopat, some rights reserved (CC BY-NC), uploaded by edporopat",
+  "family": "Woodpeckers"
+ },
+ {
+  "name": "Olive-sided Flycatcher",
+  "sci": "Contopus cooperi",
+  "size": "sparrow",
+  "colors": [
+   "brown",
+   "gray",
+   "white"
+  ],
+  "habitat": [
+   "woods"
+  ],
+  "behavior": [
+   "perching"
+  ],
+  "months": [
+   5,
+   6,
+   8,
+   9
+  ],
+  "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/503929142/medium.jpg",
+  "credit": "(c) Ad Konings, some rights reserved (CC BY-NC), uploaded by Ad Konings",
+  "family": "Flycatchers"
+ },
+ {
+  "name": "Eastern Wood-Pewee",
+  "sci": "Contopus virens",
+  "size": "sparrow",
+  "colors": [
+   "brown",
+   "gray",
+   "white",
+   "yellow"
+  ],
+  "habitat": [
+   "woods"
+  ],
+  "behavior": [
+   "perching"
+  ],
+  "months": [
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/10889773/medium.jpeg",
+  "credit": "(c) Jeff Skrentny, some rights reserved (CC BY-NC), uploaded by Jeff Skrentny",
+  "family": "Flycatchers"
+ },
+ {
+  "name": "Yellow-bellied Flycatcher",
+  "sci": "Empidonax flaviventris",
+  "size": "sparrow",
+  "colors": [
+   "green",
+   "yellow",
+   "white",
+   "black"
+  ],
+  "habitat": [
+   "woods",
+   "marsh"
+  ],
+  "behavior": [
+   "perching"
+  ],
+  "months": [
+   5,
+   6,
+   8,
+   9
+  ],
+  "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/341470336/medium.jpeg",
+  "credit": "no rights reserved, uploaded by Russ Namitz",
+  "family": "Flycatchers"
+ },
+ {
+  "name": "Acadian Flycatcher",
+  "sci": "Empidonax virescens",
+  "size": "sparrow",
+  "colors": [
+   "green",
+   "white",
+   "yellow"
+  ],
+  "habitat": [
+   "woods"
+  ],
+  "behavior": [
+   "perching"
+  ],
+  "months": [
+   5,
+   6,
+   7,
+   8
+  ],
+  "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/68962108/medium.jpeg",
+  "credit": "(c) Luis Trinchan, some rights reserved (CC BY-NC), uploaded by Luis Trinchan",
+  "family": "Flycatchers"
+ },
+ {
+  "name": "Alder Flycatcher",
+  "sci": "Empidonax alnorum",
+  "size": "sparrow",
+  "colors": [
+   "green",
+   "gray",
+   "white"
+  ],
+  "habitat": [
+   "marsh",
+   "woods",
+   "field"
+  ],
+  "behavior": [
+   "perching"
+  ],
+  "months": [
+   5,
+   6,
+   7,
+   8
+  ],
+  "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/14906697/medium.jpg",
+  "credit": "(c) Mark Dennis, some rights reserved (CC BY-NC), uploaded by Mark Dennis",
+  "family": "Flycatchers",
+  "lookalikes": [
+   "Willow Flycatcher"
+  ]
+ },
+ {
+  "name": "Willow Flycatcher",
+  "sci": "Empidonax traillii",
+  "size": "sparrow",
+  "colors": [
+   "brown",
+   "gray",
+   "white"
+  ],
+  "habitat": [
+   "marsh",
+   "field"
+  ],
+  "behavior": [
+   "perching"
+  ],
+  "months": [
+   5,
+   6,
+   7,
+   8
+  ],
+  "photo": "https://static.inaturalist.org/photos/490730785/medium.jpg",
+  "credit": "(c) samzhang, all rights reserved",
+  "family": "Flycatchers",
+  "lookalikes": [
+   "Alder Flycatcher"
+  ]
+ },
+ {
+  "name": "Least Flycatcher",
+  "sci": "Empidonax minimus",
+  "size": "sparrow",
+  "colors": [
+   "gray",
+   "white",
+   "yellow",
+   "black"
+  ],
+  "habitat": [
+   "woods"
+  ],
+  "behavior": [
+   "perching"
+  ],
+  "months": [
+   5,
+   6,
+   7,
+   8
+  ],
+  "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/16897318/medium.jpg",
+  "credit": "(c) User:Mdf, some rights reserved (CC BY-SA)",
+  "family": "Flycatchers"
+ },
+ {
+  "name": "Eastern Phoebe",
+  "sci": "Sayornis phoebe",
+  "size": "sparrow",
+  "colors": [
+   "brown",
+   "gray",
+   "white",
+   "black"
+  ],
+  "habitat": [
+   "woods",
+   "water",
+   "city"
+  ],
+  "behavior": [
+   "perching"
+  ],
+  "months": [
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11
+  ],
+  "photo": "https://static.inaturalist.org/photos/171693341/medium.jpg",
+  "credit": "(c) j_albright, all rights reserved",
+  "family": "Flycatchers"
+ },
+ {
+  "name": "Great Crested Flycatcher",
+  "sci": "Myiarchus crinitus",
+  "size": "robin",
+  "colors": [
+   "brown",
+   "yellow",
+   "gray",
+   "red"
+  ],
+  "habitat": [
+   "woods"
+  ],
+  "behavior": [
+   "perching"
+  ],
+  "months": [
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/202717991/medium.jpeg",
+  "credit": "no rights reserved, uploaded by Chrissy McClarren and Andy Reago",
+  "family": "Flycatchers"
+ },
+ {
+  "name": "Eastern Kingbird",
+  "sci": "Tyrannus tyrannus",
+  "size": "robin",
+  "colors": [
+   "black",
+   "gray",
+   "white"
+  ],
+  "habitat": [
+   "field",
+   "marsh",
+   "woods"
+  ],
+  "behavior": [
+   "perching"
+  ],
+  "months": [
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "photo": "https://static.inaturalist.org/photos/518522154/medium.jpg",
+  "credit": "(c) Jake Scott, all rights reserved, uploaded by Jake Scott",
+  "family": "Flycatchers"
+ },
+ {
+  "name": "White-eyed Vireo",
+  "sci": "Vireo griseus",
+  "size": "sparrow",
+  "colors": [
+   "green",
+   "yellow",
+   "white",
+   "gray"
+  ],
+  "habitat": [
+   "woods",
+   "field"
+  ],
+  "behavior": [
+   "perching"
+  ],
+  "months": [
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/30897328/medium.jpg",
+  "credit": "(c) Greg Lasley, some rights reserved (CC BY-NC), uploaded by Greg Lasley",
+  "family": "Vireos"
+ },
+ {
+  "name": "Yellow-throated Vireo",
+  "sci": "Vireo flavifrons",
+  "size": "sparrow",
+  "colors": [
+   "yellow",
+   "green",
+   "gray",
+   "white"
+  ],
+  "habitat": [
+   "woods"
+  ],
+  "behavior": [
+   "perching"
+  ],
+  "months": [
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/287846098/medium.jpeg",
+  "credit": "(c) edporopat, some rights reserved (CC BY-NC), uploaded by edporopat",
+  "family": "Vireos"
+ },
+ {
+  "name": "Blue-headed Vireo",
+  "sci": "Vireo solitarius",
+  "size": "sparrow",
+  "colors": [
+   "blue",
+   "gray",
+   "white",
+   "yellow",
+   "green"
+  ],
+  "habitat": [
+   "woods"
+  ],
+  "behavior": [
+   "perching"
+  ],
+  "months": [
+   4,
+   5,
+   9,
+   10
+  ],
+  "photo": "https://static.inaturalist.org/photos/204012799/medium.jpg",
+  "credit": "(c) Will Bennett, all rights reserved, uploaded by Will Bennett",
+  "family": "Vireos"
+ },
+ {
+  "name": "Warbling Vireo",
+  "sci": "Vireo gilvus",
+  "size": "sparrow",
+  "colors": [
+   "gray",
+   "brown",
+   "white"
+  ],
+  "habitat": [
+   "woods",
+   "water"
+  ],
+  "behavior": [
+   "perching"
+  ],
+  "months": [
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/181478730/medium.jpg",
+  "credit": "(c) Ad Konings, some rights reserved (CC BY-NC), uploaded by Ad Konings",
+  "family": "Vireos"
+ },
+ {
+  "name": "Philadelphia Vireo",
+  "sci": "Vireo philadelphicus",
+  "size": "sparrow",
+  "colors": [
+   "gray",
+   "yellow",
+   "white"
+  ],
+  "habitat": [
+   "woods"
+  ],
+  "behavior": [
+   "perching"
+  ],
+  "months": [
+   5,
+   9
+  ],
+  "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/158198976/medium.jpg",
+  "credit": "(c) vtjohn, some rights reserved (CC BY-NC)",
+  "family": "Vireos"
+ },
+ {
+  "name": "Red-eyed Vireo",
+  "sci": "Vireo olivaceus",
+  "size": "sparrow",
+  "colors": [
+   "green",
+   "gray",
+   "white",
+   "red"
+  ],
+  "habitat": [
+   "woods"
+  ],
+  "behavior": [
+   "perching"
+  ],
+  "months": [
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "photo": "https://static.inaturalist.org/photos/33624391/medium.jpg",
+  "credit": "(c) Kyle Blaney, all rights reserved, uploaded by Kyle Blaney",
+  "family": "Vireos"
+ },
+ {
+  "name": "Blue Jay",
+  "sci": "Cyanocitta cristata",
+  "size": "robin",
+  "colors": [
+   "blue",
+   "white",
+   "black",
+   "gray"
+  ],
+  "habitat": [
+   "woods",
+   "feeder",
+   "city"
+  ],
+  "behavior": [
+   "perching",
+   "ground"
+  ],
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/530721418/medium.jpg",
+  "credit": "(c) Judy Gallagher, some rights reserved (CC BY)",
+  "family": "Jays & Crows"
+ },
+ {
+  "name": "Canada Jay",
+  "sci": "Perisoreus canadensis",
+  "size": "robin",
+  "colors": [
+   "gray",
+   "white",
+   "black"
+  ],
+  "habitat": [
+   "woods"
+  ],
+  "behavior": [
+   "perching"
+  ],
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/444966796/medium.jpg",
+  "credit": "(c) marshallm7, some rights reserved (CC BY-NC)",
+  "family": "Jays & Crows"
+ },
+ {
+  "name": "American Crow",
+  "sci": "Corvus brachyrhynchos",
+  "size": "crow",
+  "colors": [
+   "black",
+   "purple"
+  ],
+  "habitat": [
+   "field",
+   "city",
+   "woods",
+   "feeder"
+  ],
+  "behavior": [
+   "ground",
+   "perching",
+   "soaring"
+  ],
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/24115/medium.jpg",
+  "credit": "(c) Joe McKenna, some rights reserved (CC BY-NC)",
+  "family": "Jays & Crows",
+  "lookalikes": [
+   "Fish Crow"
+  ]
+ },
+ {
+  "name": "Fish Crow",
+  "sci": "Corvus ossifragus",
+  "size": "crow",
+  "colors": [
+   "black"
+  ],
+  "habitat": [
+   "shore",
+   "city",
+   "water"
+  ],
+  "behavior": [
+   "ground",
+   "perching"
+  ],
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/275257665/medium.jpg",
+  "credit": "(c) srdsmkes, some rights reserved (CC BY-NC), uploaded by srdsmkes",
+  "family": "Jays & Crows",
+  "lookalikes": [
+   "American Crow",
+   "Common Raven"
+  ]
+ },
+ {
+  "name": "Common Raven",
+  "sci": "Corvus corax",
+  "size": "goose",
+  "colors": [
+   "black"
+  ],
+  "habitat": [
+   "woods",
+   "sky",
+   "field"
+  ],
+  "behavior": [
+   "soaring",
+   "perching",
+   "ground"
+  ],
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/54389687/medium.jpg",
+  "credit": "(c) arbyreed, some rights reserved (CC BY-NC-SA)",
+  "family": "Jays & Crows"
+ },
+ {
+  "name": "Horned Lark",
+  "sci": "Eremophila alpestris",
+  "size": "sparrow",
+  "colors": [
+   "brown",
+   "yellow",
+   "black",
+   "white"
+  ],
+  "habitat": [
+   "field",
+   "shore"
+  ],
+  "behavior": [
+   "ground"
+  ],
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   10,
+   11,
+   12
+  ],
+  "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/183478476/medium.jpg",
+  "credit": "(c) Pat Farris, some rights reserved (CC BY), uploaded by Pat Farris",
+  "family": "Larks"
+ },
+ {
+  "name": "Purple Martin",
+  "sci": "Progne subis",
+  "size": "robin",
+  "colors": [
+   "purple",
+   "black",
+   "blue"
+  ],
+  "habitat": [
+   "sky",
+   "water",
+   "field"
+  ],
+  "behavior": [
+   "soaring",
+   "perching"
+  ],
+  "months": [
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/4079605/medium.jpg",
+  "credit": "(c) Bill Carrell, some rights reserved (CC BY-NC-ND), uploaded by Bill Carrell",
+  "family": "Swallows"
+ },
+ {
+  "name": "Tree Swallow",
+  "sci": "Tachycineta bicolor",
+  "size": "sparrow",
+  "colors": [
+   "blue",
+   "green",
+   "white"
+  ],
+  "habitat": [
+   "sky",
+   "marsh",
+   "water",
+   "field"
+  ],
+  "behavior": [
+   "soaring",
+   "perching"
+  ],
+  "months": [
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/196885341/medium.jpeg",
+  "credit": "no rights reserved, uploaded by Carter Dorscht",
+  "family": "Swallows"
+ },
+ {
+  "name": "Northern Rough-winged Swallow",
+  "sci": "Stelgidopteryx serripennis",
+  "size": "sparrow",
+  "colors": [
+   "brown",
+   "gray",
+   "white"
+  ],
+  "habitat": [
+   "sky",
+   "water"
+  ],
+  "behavior": [
+   "soaring",
+   "perching"
+  ],
+  "months": [
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/206149012/medium.jpg",
+  "credit": "(c) Jing-Yi Lu, some rights reserved (CC BY-NC), uploaded by Jing-Yi Lu",
+  "family": "Swallows"
+ },
+ {
+  "name": "Bank Swallow",
+  "sci": "Riparia riparia",
+  "size": "sparrow",
+  "colors": [
+   "brown",
+   "white"
+  ],
+  "habitat": [
+   "sky",
+   "water",
+   "field"
+  ],
+  "behavior": [
+   "soaring",
+   "perching"
+  ],
+  "months": [
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/165349740/medium.jpg",
+  "credit": "(c) rupperrt78, some rights reserved (CC BY-NC)",
+  "family": "Swallows"
+ },
+ {
+  "name": "Cliff Swallow",
+  "sci": "Petrochelidon pyrrhonota",
+  "size": "sparrow",
+  "colors": [
+   "brown",
+   "blue",
+   "white",
+   "orange"
+  ],
+  "habitat": [
+   "sky",
+   "field",
+   "city"
+  ],
+  "behavior": [
+   "soaring",
+   "perching"
+  ],
+  "months": [
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/27372454/medium.jpeg",
+  "credit": "(c) Dean Hester, some rights reserved (CC BY), uploaded by Dean Hester",
+  "family": "Swallows"
+ },
+ {
+  "name": "Barn Swallow",
+  "sci": "Hirundo rustica",
+  "size": "sparrow",
+  "colors": [
+   "blue",
+   "orange",
+   "brown",
+   "white"
+  ],
+  "habitat": [
+   "sky",
+   "field",
+   "water"
+  ],
+  "behavior": [
+   "soaring",
+   "perching"
+  ],
+  "months": [
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/122469139/medium.jpg",
+  "credit": "(c) Ad Konings, some rights reserved (CC BY-NC), uploaded by Ad Konings",
+  "family": "Swallows"
+ },
+ {
+  "name": "Black-capped Chickadee",
+  "sci": "Poecile atricapillus",
+  "size": "sparrow",
+  "colors": [
+   "black",
+   "white",
+   "gray"
+  ],
+  "habitat": [
+   "woods",
+   "feeder",
+   "city"
+  ],
+  "behavior": [
+   "perching"
+  ],
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/178279576/medium.jpg",
+  "credit": "(c) Kent Ross, some rights reserved (CC BY-NC), uploaded by Kent Ross",
+  "family": "Chickadees & Titmice",
+  "lookalikes": [
+   "Boreal Chickadee"
+  ]
+ },
+ {
+  "name": "Boreal Chickadee",
+  "sci": "Poecile hudsonicus",
+  "size": "sparrow",
+  "colors": [
+   "brown",
+   "gray",
+   "white",
+   "black"
+  ],
+  "habitat": [
+   "woods"
+  ],
+  "behavior": [
+   "perching"
+  ],
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/14798745/medium.jpg",
+  "credit": "(c) Mark Dennis, some rights reserved (CC BY-NC), uploaded by Mark Dennis",
+  "family": "Chickadees & Titmice"
+ },
+ {
+  "name": "Tufted Titmouse",
+  "sci": "Baeolophus bicolor",
+  "size": "sparrow",
+  "colors": [
+   "gray",
+   "white",
+   "black",
+   "orange"
+  ],
+  "habitat": [
+   "woods",
+   "feeder",
+   "city"
+  ],
+  "behavior": [
+   "perching"
+  ],
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/178382206/medium.jpeg",
+  "credit": "(c) Stephen Taylor, some rights reserved (CC BY-NC), uploaded by Stephen Taylor",
+  "family": "Chickadees & Titmice"
+ },
+ {
+  "name": "Red-breasted Nuthatch",
+  "sci": "Sitta canadensis",
+  "size": "sparrow",
+  "colors": [
+   "blue",
+   "gray",
+   "orange",
+   "white",
+   "black"
+  ],
+  "habitat": [
+   "woods",
+   "feeder"
+  ],
+  "behavior": [
+   "climbing",
+   "perching"
+  ],
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/117331702/medium.jpg",
+  "credit": "(c) Erika Mitchell, some rights reserved (CC BY-NC), uploaded by Erika Mitchell",
+  "family": "Nuthatches",
+  "lookalikes": [
+   "White-breasted Nuthatch"
+  ]
+ },
+ {
+  "name": "White-breasted Nuthatch",
+  "sci": "Sitta carolinensis",
+  "size": "sparrow",
+  "colors": [
+   "gray",
+   "white",
+   "black",
+   "brown"
+  ],
+  "habitat": [
+   "woods",
+   "feeder",
+   "city"
+  ],
+  "behavior": [
+   "climbing",
+   "perching"
+  ],
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "photo": "https://static.inaturalist.org/photos/25544020/medium.jpeg",
+  "credit": "(c) César Andrés Castillo, all rights reserved, uploaded by César Andrés Castillo",
+  "family": "Nuthatches"
+ },
+ {
+  "name": "Brown Creeper",
+  "sci": "Certhia americana",
+  "size": "sparrow",
+  "colors": [
+   "brown",
+   "white",
+   "gray"
+  ],
+  "habitat": [
+   "woods"
+  ],
+  "behavior": [
+   "climbing",
+   "perching"
+  ],
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "photo": "https://static.inaturalist.org/photos/31423761/medium.jpg",
+  "credit": "(c) Cynthia Crawford, all rights reserved, uploaded by Cynthia Crawford",
+  "family": "Creepers"
+ },
+ {
+  "name": "House Wren",
+  "sci": "Troglodytes aedon",
+  "size": "sparrow",
+  "colors": [
+   "brown",
+   "gray",
+   "white"
+  ],
+  "habitat": [
+   "woods",
+   "field",
+   "city"
+  ],
+  "behavior": [
+   "perching",
+   "ground"
+  ],
+  "months": [
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "photo": "https://static.inaturalist.org/photos/103258086/medium.jpeg",
+  "credit": "(c) Juan Miguel Artigas Azas, all rights reserved, uploaded by Juan Miguel Artigas Azas",
+  "family": "Wrens"
+ },
+ {
+  "name": "Winter Wren",
+  "sci": "Troglodytes hiemalis",
+  "size": "sparrow",
+  "colors": [
+   "brown",
+   "gray",
+   "white"
+  ],
+  "habitat": [
+   "woods",
+   "marsh"
+  ],
+  "behavior": [
+   "ground",
+   "perching"
+  ],
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   10,
+   11,
+   12
+  ],
+  "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/466383598/medium.jpg",
+  "credit": "(c) tdloyd, some rights reserved (CC BY-NC)",
+  "family": "Wrens"
+ },
+ {
+  "name": "Sedge Wren",
+  "sci": "Cistothorus stellaris",
+  "size": "sparrow",
+  "colors": [
+   "brown",
+   "white",
+   "black"
+  ],
+  "habitat": [
+   "marsh",
+   "field"
+  ],
+  "behavior": [
+   "perching",
+   "ground"
+  ],
+  "months": [
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/460310461/medium.jpeg",
+  "credit": "(c) Balaji Devarajan, some rights reserved (CC BY-NC), uploaded by Balaji Devarajan",
+  "family": "Wrens"
+ },
+ {
+  "name": "Marsh Wren",
+  "sci": "Cistothorus palustris",
+  "size": "sparrow",
+  "colors": [
+   "brown",
+   "white",
+   "black",
+   "gray"
+  ],
+  "habitat": [
+   "marsh"
+  ],
+  "behavior": [
+   "perching",
+   "climbing"
+  ],
+  "months": [
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "photo": "https://static.inaturalist.org/photos/449997662/medium.jpg",
+  "credit": "(c) Andrew Simon, all rights reserved, uploaded by Andrew Simon",
+  "family": "Wrens"
+ },
+ {
+  "name": "Carolina Wren",
+  "sci": "Thryothorus ludovicianus",
+  "size": "sparrow",
+  "colors": [
+   "brown",
+   "orange",
+   "white"
+  ],
+  "habitat": [
+   "woods",
+   "city",
+   "feeder"
+  ],
+  "behavior": [
+   "perching",
+   "ground"
+  ],
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/461889083/medium.jpg",
+  "credit": "(c) Tom Murray, some rights reserved (CC BY-NC)",
+  "family": "Wrens"
+ },
+ {
+  "name": "Golden-crowned Kinglet",
+  "sci": "Regulus satrapa",
+  "size": "sparrow",
+  "colors": [
+   "green",
+   "gray",
+   "yellow",
+   "orange",
+   "white"
+  ],
+  "habitat": [
+   "woods"
+  ],
+  "behavior": [
+   "perching"
+  ],
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   10,
+   11,
+   12
+  ],
+  "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/59391481/medium.jpg",
+  "credit": "(c) Nick Tepper, some rights reserved (CC BY-NC), uploaded by Nick Tepper",
+  "family": "Kinglets"
+ },
+ {
+  "name": "Ruby-crowned Kinglet",
+  "sci": "Corthylio calendula",
+  "size": "sparrow",
+  "colors": [
+   "green",
+   "gray",
+   "white",
+   "red"
+  ],
+  "habitat": [
+   "woods"
+  ],
+  "behavior": [
+   "perching",
+   "hovering"
+  ],
+  "months": [
+   4,
+   5,
+   9,
+   10,
+   11
+  ],
+  "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/251475181/medium.jpg",
+  "credit": "(c) Ad Konings, some rights reserved (CC BY-NC), uploaded by Ad Konings",
+  "family": "Kinglets"
+ },
+ {
+  "name": "Blue-gray Gnatcatcher",
+  "sci": "Polioptila caerulea",
+  "size": "sparrow",
+  "colors": [
+   "blue",
+   "gray",
+   "white",
+   "black"
+  ],
+  "habitat": [
+   "woods"
+  ],
+  "behavior": [
+   "perching"
+  ],
+  "months": [
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "photo": "https://static.inaturalist.org/photos/269328954/medium.jpeg",
+  "credit": "(c) samzhang, all rights reserved",
+  "family": "Gnatcatchers"
+ },
+ {
+  "name": "Eastern Bluebird",
+  "sci": "Sialia sialis",
+  "size": "sparrow",
+  "colors": [
+   "blue",
+   "orange",
+   "white",
+   "brown"
+  ],
+  "habitat": [
+   "field",
+   "woods",
+   "feeder"
+  ],
+  "behavior": [
+   "perching",
+   "ground"
+  ],
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "photo": "https://static.inaturalist.org/photos/249865544/medium.jpg",
+  "credit": "(c) Michael Gallo, all rights reserved, uploaded by Michael Gallo",
+  "family": "Thrushes"
+ },
+ {
+  "name": "Veery",
+  "sci": "Catharus fuscescens",
+  "size": "robin",
+  "colors": [
+   "brown",
+   "white"
+  ],
+  "habitat": [
+   "woods",
+   "marsh"
+  ],
+  "behavior": [
+   "ground",
+   "perching"
+  ],
+  "months": [
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/169438063/medium.jpeg",
+  "credit": "(c) Jacob Collison, some rights reserved (CC BY-NC), uploaded by Jacob Collison",
+  "family": "Thrushes"
+ },
+ {
+  "name": "Gray-cheeked Thrush",
+  "sci": "Catharus minimus",
+  "size": "robin",
+  "colors": [
+   "brown",
+   "gray",
+   "white"
+  ],
+  "habitat": [
+   "woods"
+  ],
+  "behavior": [
+   "ground",
+   "perching"
+  ],
+  "months": [
+   5,
+   9,
+   10
+  ],
+  "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/212025482/medium.jpg",
+  "credit": "(c) John Rosford, some rights reserved (CC BY), uploaded by John Rosford",
+  "family": "Thrushes"
+ },
+ {
+  "name": "Swainson's Thrush",
+  "sci": "Catharus ustulatus",
+  "size": "robin",
+  "colors": [
+   "brown",
+   "white",
+   "yellow"
+  ],
+  "habitat": [
+   "woods"
+  ],
+  "behavior": [
+   "ground",
+   "perching"
+  ],
+  "months": [
+   5,
+   9,
+   10
+  ],
+  "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/194570525/medium.jpg",
+  "credit": "(c) Jing-Yi Lu, some rights reserved (CC BY-NC), uploaded by Jing-Yi Lu",
+  "family": "Thrushes"
+ },
+ {
+  "name": "Hermit Thrush",
+  "sci": "Catharus guttatus",
+  "size": "robin",
+  "colors": [
+   "brown",
+   "red",
+   "white",
+   "gray"
+  ],
+  "habitat": [
+   "woods"
+  ],
+  "behavior": [
+   "ground",
+   "perching"
+  ],
+  "months": [
+   1,
+   4,
+   5,
+   10,
+   11,
+   12
+  ],
+  "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/55985643/medium.jpg",
+  "credit": "(c) matthew_wills, some rights reserved (CC BY-NC), uploaded by matthew_wills",
+  "family": "Thrushes"
+ },
+ {
+  "name": "Wood Thrush",
+  "sci": "Hylocichla mustelina",
+  "size": "robin",
+  "colors": [
+   "brown",
+   "orange",
+   "white",
+   "black"
+  ],
+  "habitat": [
+   "woods"
+  ],
+  "behavior": [
+   "ground",
+   "perching"
+  ],
+  "months": [
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/67458827/medium.jpeg",
+  "credit": "(c) Anna Hess, some rights reserved (CC BY), uploaded by Anna Hess",
+  "family": "Thrushes"
+ },
+ {
+  "name": "American Robin",
+  "sci": "Turdus migratorius",
+  "size": "robin",
+  "colors": [
+   "gray",
+   "brown",
+   "orange",
+   "white",
+   "black"
+  ],
+  "habitat": [
+   "field",
+   "city",
+   "woods",
+   "feeder"
+  ],
+  "behavior": [
+   "ground",
+   "perching"
+  ],
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/34859026/medium.jpg",
+  "credit": "(c) John D Reynolds, some rights reserved (CC BY-NC), uploaded by John D Reynolds",
+  "family": "Thrushes"
+ },
+ {
+  "name": "Gray Catbird",
+  "sci": "Dumetella carolinensis",
+  "size": "robin",
+  "colors": [
+   "gray",
+   "black",
+   "red"
+  ],
+  "habitat": [
+   "woods",
+   "field",
+   "city"
+  ],
+  "behavior": [
+   "perching",
+   "ground"
+  ],
+  "months": [
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "photo": "https://static.inaturalist.org/photos/16329727/medium.jpg",
+  "credit": "(c) Michael King, all rights reserved, uploaded by Michael King",
+  "family": "Mockingbirds & Thrashers"
+ },
+ {
+  "name": "Brown Thrasher",
+  "sci": "Toxostoma rufum",
+  "size": "robin",
+  "colors": [
+   "brown",
+   "white",
+   "black",
+   "yellow"
+  ],
+  "habitat": [
+   "woods",
+   "field"
+  ],
+  "behavior": [
+   "ground",
+   "perching"
+  ],
+  "months": [
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "photo": "https://static.inaturalist.org/photos/76155158/medium.jpg",
+  "credit": "(c) Tim Buskirk, all rights reserved",
+  "family": "Mockingbirds & Thrashers"
+ },
+ {
+  "name": "Northern Mockingbird",
+  "sci": "Mimus polyglottos",
+  "size": "robin",
+  "colors": [
+   "gray",
+   "white",
+   "black"
+  ],
+  "habitat": [
+   "city",
+   "field",
+   "woods",
+   "feeder"
+  ],
+  "behavior": [
+   "perching",
+   "ground"
+  ],
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/142697277/medium.jpg",
+  "credit": "(c) Kevin Milazzo, some rights reserved (CC BY-NC-SA)",
+  "family": "Mockingbirds & Thrashers"
+ },
+ {
+  "name": "European Starling",
+  "sci": "Sturnus vulgaris",
+  "size": "robin",
+  "colors": [
+   "black",
+   "purple",
+   "green",
+   "yellow",
+   "white"
+  ],
+  "habitat": [
+   "city",
+   "field",
+   "feeder"
+  ],
+  "behavior": [
+   "ground",
+   "perching"
+  ],
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/32152001/medium.jpg",
+  "credit": "(c) Fran Wiesner, some rights reserved (CC BY-NC-ND), uploaded by Fran Wiesner",
+  "family": "Starlings"
+ },
+ {
+  "name": "Cedar Waxwing",
+  "sci": "Bombycilla cedrorum",
+  "size": "sparrow",
+  "colors": [
+   "brown",
+   "gray",
+   "yellow",
+   "red",
+   "black"
+  ],
+  "habitat": [
+   "woods",
+   "field",
+   "city"
+  ],
+  "behavior": [
+   "perching"
+  ],
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/450146514/medium.jpeg",
+  "credit": "(c) Manny Salas, some rights reserved (CC BY-NC), uploaded by Manny Salas",
+  "family": "Waxwings",
+  "lookalikes": [
+   "Bohemian Waxwing"
+  ]
+ },
+ {
+  "name": "Bohemian Waxwing",
+  "sci": "Bombycilla garrulus",
+  "size": "robin",
+  "colors": [
+   "gray",
+   "brown",
+   "yellow",
+   "red",
+   "black",
+   "white"
+  ],
+  "habitat": [
+   "woods",
+   "field"
+  ],
+  "behavior": [
+   "perching"
+  ],
+  "months": [
+   1,
+   2,
+   3,
+   12
+  ],
+  "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/59611753/medium.jpeg",
+  "credit": "(c) Илья Сухов, some rights reserved (CC BY-NC), uploaded by Илья Сухов",
+  "family": "Waxwings",
+  "lookalikes": [
+   "Cedar Waxwing"
+  ]
+ },
+ {
+  "name": "American Pipit",
+  "sci": "Anthus rubescens",
+  "size": "sparrow",
+  "colors": [
+   "brown",
+   "gray",
+   "white"
+  ],
+  "habitat": [
+   "field",
+   "shore"
+  ],
+  "behavior": [
+   "ground"
+  ],
+  "months": [
+   4,
+   10,
+   11
+  ],
+  "photo": "https://static.inaturalist.org/photos/116373736/medium.jpg",
+  "credit": "(c) Mason Maron, all rights reserved, uploaded by Mason Maron",
+  "family": "Pipits"
+ },
+ {
+  "name": "Snow Bunting",
+  "sci": "Plectrophenax nivalis",
+  "size": "sparrow",
+  "colors": [
+   "white",
+   "black",
+   "brown"
+  ],
+  "habitat": [
+   "field",
+   "shore"
+  ],
+  "behavior": [
+   "ground"
+  ],
+  "months": [
+   1,
+   2,
+   3,
+   11,
+   12
+  ],
+  "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/113763306/medium.jpeg",
+  "credit": "(c) Pavel Shukov, some rights reserved (CC BY-NC), uploaded by Pavel Shukov",
+  "family": "Longspurs & Buntings"
+ },
+ {
+  "name": "Lapland Longspur",
+  "sci": "Calcarius lapponicus",
+  "size": "sparrow",
+  "colors": [
+   "brown",
+   "black",
+   "white",
+   "yellow"
+  ],
+  "habitat": [
+   "field",
+   "shore"
+  ],
+  "behavior": [
+   "ground"
+  ],
+  "months": [
+   1,
+   2,
+   3,
+   11,
+   12
+  ],
+  "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/96675637/medium.jpg",
+  "credit": "(c) Анна Голубева, some rights reserved (CC BY-NC-ND), uploaded by Анна Голубева",
+  "family": "Longspurs & Buntings"
+ },
+ {
+  "name": "Ovenbird",
+  "sci": "Seiurus aurocapilla",
+  "size": "sparrow",
+  "colors": [
+   "brown",
+   "white",
+   "black",
+   "orange"
+  ],
+  "habitat": [
+   "woods"
+  ],
+  "behavior": [
+   "ground",
+   "perching"
+  ],
+  "months": [
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "photo": "https://static.inaturalist.org/photos/25928382/medium.jpg",
+  "credit": "(c) J.D. Willson, all rights reserved",
+  "family": "Warblers"
+ },
+ {
+  "name": "Worm-eating Warbler",
+  "sci": "Helmitheros vermivorum",
+  "size": "sparrow",
+  "colors": [
+   "brown",
+   "black",
+   "white"
+  ],
+  "habitat": [
+   "woods"
+  ],
+  "behavior": [
+   "ground",
+   "perching"
+  ],
+  "months": [
+   5,
+   6,
+   7,
+   8
+  ],
+  "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/195806643/medium.jpeg",
+  "credit": "(c) carbenoid, some rights reserved (CC BY), uploaded by carbenoid",
+  "family": "Warblers"
+ },
+ {
+  "name": "Louisiana Waterthrush",
+  "sci": "Parkesia motacilla",
+  "size": "sparrow",
+  "colors": [
+   "brown",
+   "white",
+   "black"
+  ],
+  "habitat": [
+   "woods",
+   "water"
+  ],
+  "behavior": [
+   "ground",
+   "wading"
+  ],
+  "months": [
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "photo": "https://static.inaturalist.org/photos/490724818/medium.jpeg",
+  "credit": "(c) samzhang, all rights reserved",
+  "family": "Warblers",
+  "lookalikes": [
+   "Northern Waterthrush"
+  ]
+ },
+ {
+  "name": "Northern Waterthrush",
+  "sci": "Parkesia noveboracensis",
+  "size": "sparrow",
+  "colors": [
+   "brown",
+   "white",
+   "yellow",
+   "black"
+  ],
+  "habitat": [
+   "marsh",
+   "woods",
+   "water"
+  ],
+  "behavior": [
+   "ground",
+   "wading"
+  ],
+  "months": [
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "photo": "https://static.inaturalist.org/photos/517063895/medium.jpg",
+  "credit": "(c) Paul B Jones, all rights reserved, uploaded by Paul B Jones",
+  "family": "Warblers",
+  "lookalikes": [
+   "Louisiana Waterthrush"
+  ]
+ },
+ {
+  "name": "Golden-winged Warbler",
+  "sci": "Vermivora chrysoptera",
+  "size": "sparrow",
+  "colors": [
+   "gray",
+   "yellow",
+   "black",
+   "white"
+  ],
+  "habitat": [
+   "woods",
+   "field"
+  ],
+  "behavior": [
+   "perching"
+  ],
+  "months": [
+   5,
+   6,
+   7,
+   8
+  ],
+  "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/31029053/medium.jpg",
+  "credit": "(c) Casey Weissburg, some rights reserved (CC BY-NC), uploaded by Casey Weissburg",
+  "family": "Warblers",
+  "lookalikes": [
+   "Blue-winged Warbler"
+  ]
+ },
+ {
+  "name": "Blue-winged Warbler",
+  "sci": "Vermivora cyanoptera",
+  "size": "sparrow",
+  "colors": [
+   "yellow",
+   "blue",
+   "white",
+   "black"
+  ],
+  "habitat": [
+   "field",
+   "woods"
+  ],
+  "behavior": [
+   "perching"
+  ],
+  "months": [
+   5,
+   6,
+   7,
+   8
+  ],
+  "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/10882105/medium.jpg",
+  "credit": "(c) Carl-Adam Wegenschimmel, some rights reserved (CC BY-NC), uploaded by Carl-Adam Wegenschimmel",
+  "family": "Warblers",
+  "lookalikes": [
+   "Golden-winged Warbler"
+  ]
+ },
+ {
+  "name": "Black-and-white Warbler",
+  "sci": "Mniotilta varia",
+  "size": "sparrow",
+  "colors": [
+   "black",
+   "white"
+  ],
+  "habitat": [
+   "woods"
+  ],
+  "behavior": [
+   "climbing",
+   "perching"
+  ],
+  "months": [
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/71502776/medium.jpg",
+  "credit": "(c) Holly Merker, some rights reserved (CC BY-NC), uploaded by Holly Merker",
+  "family": "Warblers"
+ },
+ {
+  "name": "Prothonotary Warbler",
+  "sci": "Protonotaria citrea",
+  "size": "sparrow",
+  "colors": [
+   "yellow",
+   "blue",
+   "white",
+   "black"
+  ],
+  "habitat": [
+   "marsh",
+   "woods",
+   "water"
+  ],
+  "behavior": [
+   "perching"
+  ],
+  "months": [
+   5,
+   6,
+   7,
+   8
+  ],
+  "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/191080234/medium.jpg",
+  "credit": "(c) bwood708, some rights reserved (CC BY-NC), uploaded by bwood708",
+  "family": "Warblers"
+ },
+ {
+  "name": "Tennessee Warbler",
+  "sci": "Leiothlypis peregrina",
+  "size": "sparrow",
+  "colors": [
+   "green",
+   "gray",
+   "white",
+   "yellow"
+  ],
+  "habitat": [
+   "woods"
+  ],
+  "behavior": [
+   "perching"
+  ],
+  "months": [
+   5,
+   8,
+   9,
+   10
+  ],
+  "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/7756/medium.jpg",
+  "credit": "(c) Jerry Oldenettel, some rights reserved (CC BY-SA)",
+  "family": "Warblers"
+ },
+ {
+  "name": "Orange-crowned Warbler",
+  "sci": "Leiothlypis celata",
+  "size": "sparrow",
+  "colors": [
+   "green",
+   "yellow",
+   "gray",
+   "orange"
+  ],
+  "habitat": [
+   "woods",
+   "field"
+  ],
+  "behavior": [
+   "perching"
+  ],
+  "months": [
+   9,
+   10,
+   11
+  ],
+  "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/601117741/medium.jpg",
+  "credit": "(c) Ad Konings, some rights reserved (CC BY-NC), uploaded by Ad Konings",
+  "family": "Warblers"
+ },
+ {
+  "name": "Nashville Warbler",
+  "sci": "Leiothlypis ruficapilla",
+  "size": "sparrow",
+  "colors": [
+   "yellow",
+   "gray",
+   "green",
+   "white"
+  ],
+  "habitat": [
+   "woods",
+   "marsh"
+  ],
+  "behavior": [
+   "perching"
+  ],
+  "months": [
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/380203094/medium.jpg",
+  "credit": "(c) Susan Elliott, some rights reserved (CC BY-NC), uploaded by Susan Elliott",
+  "family": "Warblers"
+ },
+ {
+  "name": "Connecticut Warbler",
+  "sci": "Oporornis agilis",
+  "size": "sparrow",
+  "colors": [
+   "gray",
+   "yellow",
+   "green",
+   "white"
+  ],
+  "habitat": [
+   "woods",
+   "marsh"
+  ],
+  "behavior": [
+   "ground",
+   "perching"
+  ],
+  "months": [
+   5,
+   9
+  ],
+  "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/324755565/medium.jpg",
+  "credit": "(c) Pedro Genaro Rodriguez, some rights reserved (CC BY-NC), uploaded by Pedro Genaro Rodriguez",
+  "family": "Warblers"
+ },
+ {
+  "name": "Mourning Warbler",
+  "sci": "Geothlypis philadelphia",
+  "size": "sparrow",
+  "colors": [
+   "gray",
+   "yellow",
+   "green",
+   "black"
+  ],
+  "habitat": [
+   "woods",
+   "field"
+  ],
+  "behavior": [
+   "ground",
+   "perching"
+  ],
+  "months": [
+   5,
+   6,
+   7,
+   8
+  ],
+  "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/565840/medium.jpg",
+  "credit": "(c) Tom Benson, some rights reserved (CC BY-NC-ND)",
+  "family": "Warblers"
+ },
+ {
+  "name": "Common Yellowthroat",
+  "sci": "Geothlypis trichas",
+  "size": "sparrow",
+  "colors": [
+   "yellow",
+   "green",
+   "black",
+   "brown"
+  ],
+  "habitat": [
+   "marsh",
+   "field",
+   "woods"
+  ],
+  "behavior": [
+   "perching",
+   "ground"
+  ],
+  "months": [
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "photo": "https://static.inaturalist.org/photos/524820442/medium.jpg",
+  "credit": "(c) Dan LaVorgna, all rights reserved, uploaded by Dan LaVorgna",
+  "family": "Warblers"
+ },
+ {
+  "name": "Hooded Warbler",
+  "sci": "Setophaga citrina",
+  "size": "sparrow",
+  "colors": [
+   "yellow",
+   "black",
+   "green"
+  ],
+  "habitat": [
+   "woods"
+  ],
+  "behavior": [
+   "perching"
+  ],
+  "months": [
+   5,
+   6,
+   7,
+   8
+  ],
+  "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/309846331/medium.jpg",
+  "credit": "(c) jtajax, some rights reserved (CC BY-NC)",
+  "family": "Warblers"
+ },
+ {
+  "name": "American Redstart",
+  "sci": "Setophaga ruticilla",
+  "size": "sparrow",
+  "colors": [
+   "black",
+   "orange",
+   "yellow",
+   "white",
+   "gray"
+  ],
+  "habitat": [
+   "woods"
+  ],
+  "behavior": [
+   "perching",
+   "hovering"
+  ],
+  "months": [
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/509780593/medium.jpg",
+  "credit": "(c) Leo Weiskittel, some rights reserved (CC BY-NC), uploaded by Leo Weiskittel",
+  "family": "Warblers"
+ },
+ {
+  "name": "Cape May Warbler",
+  "sci": "Setophaga tigrina",
+  "size": "sparrow",
+  "colors": [
+   "yellow",
+   "brown",
+   "black",
+   "white"
+  ],
+  "habitat": [
+   "woods"
+  ],
+  "behavior": [
+   "perching"
+  ],
+  "months": [
+   5,
+   8,
+   9,
+   10
+  ],
+  "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/128439622/medium.jpg",
+  "credit": "(c) Zane Shantz, some rights reserved (CC BY-NC-ND), uploaded by Zane Shantz",
+  "family": "Warblers"
+ },
+ {
+  "name": "Cerulean Warbler",
+  "sci": "Setophaga cerulea",
+  "size": "sparrow",
+  "colors": [
+   "blue",
+   "white",
+   "black"
+  ],
+  "habitat": [
+   "woods"
+  ],
+  "behavior": [
+   "perching"
+  ],
+  "months": [
+   5,
+   6,
+   7,
+   8
+  ],
+  "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/196225341/medium.jpeg",
+  "credit": "(c) Matt Schenck, some rights reserved (CC BY), uploaded by Matt Schenck",
+  "family": "Warblers"
+ },
+ {
+  "name": "Northern Parula",
+  "sci": "Setophaga americana",
+  "size": "sparrow",
+  "colors": [
+   "blue",
+   "yellow",
+   "white",
+   "green",
+   "black"
+  ],
+  "habitat": [
+   "woods"
+  ],
+  "behavior": [
+   "perching"
+  ],
+  "months": [
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/135474901/medium.jpg",
+  "credit": "(c) bwood708, some rights reserved (CC BY-NC), uploaded by bwood708",
+  "family": "Warblers"
+ },
+ {
+  "name": "Magnolia Warbler",
+  "sci": "Setophaga magnolia",
+  "size": "sparrow",
+  "colors": [
+   "yellow",
+   "black",
+   "gray",
+   "white"
+  ],
+  "habitat": [
+   "woods"
+  ],
+  "behavior": [
+   "perching"
+  ],
+  "months": [
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/323550530/medium.jpg",
+  "credit": "(c) Andrew C, some rights reserved (CC BY)",
+  "family": "Warblers"
+ },
+ {
+  "name": "Bay-breasted Warbler",
+  "sci": "Setophaga castanea",
+  "size": "sparrow",
+  "colors": [
+   "brown",
+   "red",
+   "black",
+   "white",
+   "green"
+  ],
+  "habitat": [
+   "woods"
+  ],
+  "behavior": [
+   "perching"
+  ],
+  "months": [
+   5,
+   8,
+   9
+  ],
+  "photo": "https://static.inaturalist.org/photos/84348/medium.jpg",
+  "credit": "(c) Irv, all rights reserved",
+  "family": "Warblers"
+ },
+ {
+  "name": "Blackburnian Warbler",
+  "sci": "Setophaga fusca",
+  "size": "sparrow",
+  "colors": [
+   "orange",
+   "black",
+   "white",
+   "yellow"
+  ],
+  "habitat": [
+   "woods"
+  ],
+  "behavior": [
+   "perching"
+  ],
+  "months": [
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/135287597/medium.jpg",
+  "credit": "(c) Matt Felperin, some rights reserved (CC BY), uploaded by Matt Felperin",
+  "family": "Warblers"
+ },
+ {
+  "name": "Yellow Warbler",
+  "sci": "Setophaga petechia",
+  "size": "sparrow",
+  "colors": [
+   "yellow",
+   "green",
+   "red"
+  ],
+  "habitat": [
+   "woods",
+   "marsh",
+   "field"
+  ],
+  "behavior": [
+   "perching"
+  ],
+  "months": [
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "photo": "https://static.inaturalist.org/photos/592586627/medium.jpg",
+  "credit": "(c) Ernesto P. Montes, all rights reserved, uploaded by Ernesto P. Montes",
+  "family": "Warblers"
+ },
+ {
+  "name": "Chestnut-sided Warbler",
+  "sci": "Setophaga pensylvanica",
+  "size": "sparrow",
+  "colors": [
+   "yellow",
+   "white",
+   "black",
+   "brown",
+   "green"
+  ],
+  "habitat": [
+   "woods",
+   "field"
+  ],
+  "behavior": [
+   "perching"
+  ],
+  "months": [
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/131621127/medium.jpg",
+  "credit": "(c) Weston Barker, some rights reserved (CC BY-NC), uploaded by Weston Barker",
+  "family": "Warblers"
+ },
+ {
+  "name": "Blackpoll Warbler",
+  "sci": "Setophaga striata",
+  "size": "sparrow",
+  "colors": [
+   "black",
+   "white",
+   "gray",
+   "yellow",
+   "green"
+  ],
+  "habitat": [
+   "woods"
+  ],
+  "behavior": [
+   "perching"
+  ],
+  "months": [
+   5,
+   6,
+   9,
+   10
+  ],
+  "photo": "https://static.inaturalist.org/photos/40556924/medium.jpg",
+  "credit": "(c) Marc Faucher, all rights reserved, uploaded by Marc Faucher",
+  "family": "Warblers"
+ },
+ {
+  "name": "Black-throated Blue Warbler",
+  "sci": "Setophaga caerulescens",
+  "size": "sparrow",
+  "colors": [
+   "blue",
+   "black",
+   "white",
+   "green",
+   "yellow"
+  ],
+  "habitat": [
+   "woods"
+  ],
+  "behavior": [
+   "perching"
+  ],
+  "months": [
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/101579504/medium.jpg",
+  "credit": "(c) Edward Perry IV, some rights reserved (CC BY-NC), uploaded by Edward Perry IV",
+  "family": "Warblers"
+ },
+ {
+  "name": "Palm Warbler",
+  "sci": "Setophaga palmarum",
+  "size": "sparrow",
+  "colors": [
+   "brown",
+   "yellow",
+   "red",
+   "white"
+  ],
+  "habitat": [
+   "field",
+   "marsh",
+   "woods"
+  ],
+  "behavior": [
+   "ground",
+   "perching"
+  ],
+  "months": [
+   4,
+   5,
+   9,
+   10,
+   11
+  ],
+  "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/496238324/medium.jpeg",
+  "credit": "(c) burkh4rt, some rights reserved (CC BY-NC)",
+  "family": "Warblers"
+ },
+ {
+  "name": "Pine Warbler",
+  "sci": "Setophaga pinus",
+  "size": "sparrow",
+  "colors": [
+   "yellow",
+   "green",
+   "gray",
+   "white"
+  ],
+  "habitat": [
+   "woods",
+   "feeder"
+  ],
+  "behavior": [
+   "perching"
+  ],
+  "months": [
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/235938/medium.jpg",
+  "credit": "(c) Greg Lasley, some rights reserved (CC BY-NC), uploaded by Greg Lasley",
+  "family": "Warblers"
+ },
+ {
+  "name": "Yellow-rumped Warbler",
+  "sci": "Setophaga coronata",
+  "size": "sparrow",
+  "colors": [
+   "gray",
+   "yellow",
+   "black",
+   "white",
+   "brown"
+  ],
+  "habitat": [
+   "woods",
+   "field",
+   "feeder"
+  ],
+  "behavior": [
+   "perching",
+   "ground"
+  ],
+  "months": [
+   1,
+   4,
+   5,
+   9,
+   10,
+   11,
+   12
+  ],
+  "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/128439522/medium.jpg",
+  "credit": "(c) Zane Shantz, some rights reserved (CC BY-NC-ND), uploaded by Zane Shantz",
+  "family": "Warblers"
+ },
+ {
+  "name": "Yellow-throated Warbler",
+  "sci": "Setophaga dominica",
+  "size": "sparrow",
+  "colors": [
+   "gray",
+   "yellow",
+   "black",
+   "white"
+  ],
+  "habitat": [
+   "woods"
+  ],
+  "behavior": [
+   "perching",
+   "climbing"
+  ],
+  "months": [
+   5,
+   6,
+   7,
+   8
+  ],
+  "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/542751103/medium.jpg",
+  "credit": "(c) Peter May, some rights reserved (CC BY-NC), uploaded by Peter May",
+  "family": "Warblers"
+ },
+ {
+  "name": "Prairie Warbler",
+  "sci": "Setophaga discolor",
+  "size": "sparrow",
+  "colors": [
+   "yellow",
+   "green",
+   "black",
+   "brown"
+  ],
+  "habitat": [
+   "field",
+   "woods"
+  ],
+  "behavior": [
+   "perching"
+  ],
+  "months": [
+   5,
+   6,
+   7,
+   8
+  ],
+  "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/4836789/medium.jpg",
+  "credit": "(c) Fyn Kynd, some rights reserved (CC BY-SA), uploaded by Fyn Kynd",
+  "family": "Warblers"
+ },
+ {
+  "name": "Black-throated Green Warbler",
+  "sci": "Setophaga virens",
+  "size": "sparrow",
+  "colors": [
+   "green",
+   "yellow",
+   "black",
+   "white"
+  ],
+  "habitat": [
+   "woods"
+  ],
+  "behavior": [
+   "perching"
+  ],
+  "months": [
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/506673183/medium.jpg",
+  "credit": "(c) pinemartyn, some rights reserved (CC BY-NC), uploaded by pinemartyn",
+  "family": "Warblers"
+ },
+ {
+  "name": "Canada Warbler",
+  "sci": "Cardellina canadensis",
+  "size": "sparrow",
+  "colors": [
+   "gray",
+   "yellow",
+   "black",
+   "white"
+  ],
+  "habitat": [
+   "woods",
+   "marsh"
+  ],
+  "behavior": [
+   "perching",
+   "ground"
+  ],
+  "months": [
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/135286276/medium.jpg",
+  "credit": "(c) Matt Felperin, some rights reserved (CC BY), uploaded by Matt Felperin",
+  "family": "Warblers"
+ },
+ {
+  "name": "Wilson's Warbler",
+  "sci": "Cardellina pusilla",
+  "size": "sparrow",
+  "colors": [
+   "yellow",
+   "green",
+   "black"
+  ],
+  "habitat": [
+   "woods",
+   "marsh"
+  ],
+  "behavior": [
+   "perching"
+  ],
+  "months": [
+   5,
+   8,
+   9
+  ],
+  "photo": "https://static.inaturalist.org/photos/164653214/medium.jpeg",
+  "credit": "(c) Juan Miguel Artigas Azas, all rights reserved, uploaded by Juan Miguel Artigas Azas",
+  "family": "Warblers"
+ },
+ {
+  "name": "Yellow-breasted Chat",
+  "sci": "Icteria virens",
+  "size": "robin",
+  "colors": [
+   "yellow",
+   "green",
+   "gray",
+   "white"
+  ],
+  "habitat": [
+   "field",
+   "woods"
+  ],
+  "behavior": [
+   "perching"
+  ],
+  "months": [
+   5,
+   6,
+   7,
+   8
+  ],
+  "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/191991168/medium.jpg",
+  "credit": "(c) Ad Konings, some rights reserved (CC BY-NC), uploaded by Ad Konings",
+  "family": "Chats"
+ },
+ {
+  "name": "Eastern Towhee",
+  "sci": "Pipilo erythrophthalmus",
+  "size": "robin",
+  "colors": [
+   "black",
+   "brown",
+   "orange",
+   "white",
+   "red"
+  ],
+  "habitat": [
+   "woods",
+   "field",
+   "feeder"
+  ],
+  "behavior": [
+   "ground",
+   "perching"
+  ],
+  "months": [
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11
+  ],
+  "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/45584021/medium.jpg",
+  "credit": "(c) Terry Sohl, some rights reserved (CC BY-NC), uploaded by Terry Sohl",
+  "family": "Sparrows"
+ },
+ {
+  "name": "American Tree Sparrow",
+  "sci": "Spizelloides arborea",
+  "size": "sparrow",
+  "colors": [
+   "brown",
+   "gray",
+   "red",
+   "white",
+   "black"
+  ],
+  "habitat": [
+   "field",
+   "feeder",
+   "woods"
+  ],
+  "behavior": [
+   "ground",
+   "perching"
+  ],
+  "months": [
+   1,
+   2,
+   3,
+   11,
+   12
+  ],
+  "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/121958198/medium.jpg",
+  "credit": "(c) Cameron Eckert, some rights reserved (CC BY-NC), uploaded by Cameron Eckert",
+  "family": "Sparrows"
+ },
+ {
+  "name": "Chipping Sparrow",
+  "sci": "Spizella passerina",
+  "size": "sparrow",
+  "colors": [
+   "brown",
+   "gray",
+   "red",
+   "white",
+   "black"
+  ],
+  "habitat": [
+   "field",
+   "city",
+   "feeder",
+   "woods"
+  ],
+  "behavior": [
+   "ground",
+   "perching"
+  ],
+  "months": [
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/273251789/medium.jpg",
+  "credit": "(c) Weston Barker, some rights reserved (CC BY-NC), uploaded by Weston Barker",
+  "family": "Sparrows",
+  "lookalikes": [
+   "American Tree Sparrow",
+   "Field Sparrow"
+  ]
+ },
+ {
+  "name": "Clay-colored Sparrow",
+  "sci": "Spizella pallida",
+  "size": "sparrow",
+  "colors": [
+   "brown",
+   "gray",
+   "white"
+  ],
+  "habitat": [
+   "field"
+  ],
+  "behavior": [
+   "ground",
+   "perching"
+  ],
+  "months": [
+   9,
+   10,
+   11
+  ],
+  "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/229994/medium.jpg",
+  "credit": "(c) Greg Lasley, some rights reserved (CC BY-NC), uploaded by Greg Lasley",
+  "family": "Sparrows"
+ },
+ {
+  "name": "Field Sparrow",
+  "sci": "Spizella pusilla",
+  "size": "sparrow",
+  "colors": [
+   "brown",
+   "gray",
+   "white",
+   "pink"
+  ],
+  "habitat": [
+   "field"
+  ],
+  "behavior": [
+   "ground",
+   "perching"
+  ],
+  "months": [
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11
+  ],
+  "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/30570693/medium.jpg",
+  "credit": "(c) Greg Lasley, some rights reserved (CC BY-NC), uploaded by Greg Lasley",
+  "family": "Sparrows"
+ },
+ {
+  "name": "Vesper Sparrow",
+  "sci": "Pooecetes gramineus",
+  "size": "sparrow",
+  "colors": [
+   "brown",
+   "gray",
+   "white"
+  ],
+  "habitat": [
+   "field"
+  ],
+  "behavior": [
+   "ground",
+   "perching"
+  ],
+  "months": [
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/228361/medium.jpg",
+  "credit": "(c) Greg Lasley, some rights reserved (CC BY-NC), uploaded by Greg Lasley",
+  "family": "Sparrows"
+ },
+ {
+  "name": "Lark Sparrow",
+  "sci": "Chondestes grammacus",
+  "size": "sparrow",
+  "colors": [
+   "brown",
+   "white",
+   "black",
+   "red"
+  ],
+  "habitat": [
+   "field"
+  ],
+  "behavior": [
+   "ground",
+   "perching"
+  ],
+  "months": [
+   9,
+   10,
+   11
+  ],
+  "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/94637053/medium.jpeg",
+  "credit": "(c) guyincognito, some rights reserved (CC BY-NC), uploaded by guyincognito",
+  "family": "Sparrows"
+ },
+ {
+  "name": "Savannah Sparrow",
+  "sci": "Passerculus sandwichensis",
+  "size": "sparrow",
+  "colors": [
+   "brown",
+   "white",
+   "yellow",
+   "black"
+  ],
+  "habitat": [
+   "field",
+   "shore",
+   "marsh"
+  ],
+  "behavior": [
+   "ground",
+   "perching"
+  ],
+  "months": [
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11
+  ],
+  "photo": "https://static.inaturalist.org/photos/110795333/medium.jpg",
+  "credit": "(c) Juan Miguel Artigas Azas, all rights reserved, uploaded by Juan Miguel Artigas Azas",
+  "family": "Sparrows"
+ },
+ {
+  "name": "Grasshopper Sparrow",
+  "sci": "Centronyx savannarum",
+  "size": "sparrow",
+  "colors": [
+   "brown",
+   "yellow",
+   "white",
+   "black"
+  ],
+  "habitat": [
+   "field"
+  ],
+  "behavior": [
+   "ground",
+   "perching"
+  ],
+  "months": [
+   5,
+   6,
+   7,
+   8
+  ],
+  "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/369160597/medium.jpeg",
+  "credit": "(c) Mike Stewart, some rights reserved (CC BY-NC), uploaded by Mike Stewart",
+  "family": "Sparrows"
+ },
+ {
+  "name": "Henslow's Sparrow",
+  "sci": "Centronyx henslowii",
+  "size": "sparrow",
+  "colors": [
+   "brown",
+   "green",
+   "white",
+   "black"
+  ],
+  "habitat": [
+   "field",
+   "marsh"
+  ],
+  "behavior": [
+   "ground",
+   "perching"
+  ],
+  "months": [
+   5,
+   6,
+   7,
+   8
+  ],
+  "photo": "https://static.inaturalist.org/photos/2254085/medium.JPG",
+  "credit": "(c) ltoth, all rights reserved",
+  "family": "Sparrows"
+ },
+ {
+  "name": "Nelson's Sparrow",
+  "sci": "Ammospiza nelsoni",
+  "size": "sparrow",
+  "colors": [
+   "orange",
+   "brown",
+   "gray",
+   "white"
+  ],
+  "habitat": [
+   "marsh",
+   "shore"
+  ],
+  "behavior": [
+   "ground",
+   "perching"
+  ],
+  "months": [
+   9,
+   10,
+   11
+  ],
+  "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/66683/medium.jpg",
+  "credit": "(c) Bill Bouton, some rights reserved (CC BY-NC-SA)",
+  "family": "Sparrows",
+  "lookalikes": [
+   "Saltmarsh Sparrow"
+  ]
+ },
+ {
+  "name": "Saltmarsh Sparrow",
+  "sci": "Ammospiza caudacuta",
+  "size": "sparrow",
+  "colors": [
+   "orange",
+   "brown",
+   "gray",
+   "white"
+  ],
+  "habitat": [
+   "marsh",
+   "shore"
+  ],
+  "behavior": [
+   "ground",
+   "perching"
+  ],
+  "months": [
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "photo": "https://static.inaturalist.org/photos/43917067/medium.jpg",
+  "credit": "(c) Will Sweet, all rights reserved, uploaded by Will Sweet",
+  "family": "Sparrows",
+  "lookalikes": [
+   "Nelson's Sparrow"
+  ]
+ },
+ {
+  "name": "Seaside Sparrow",
+  "sci": "Ammospiza maritima",
+  "size": "sparrow",
+  "colors": [
+   "gray",
+   "brown",
+   "yellow",
+   "white"
+  ],
+  "habitat": [
+   "marsh",
+   "shore"
+  ],
+  "behavior": [
+   "perching",
+   "ground"
+  ],
+  "months": [
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/338551/medium.jpg",
+  "credit": "(c) Greg Lasley, some rights reserved (CC BY-NC), uploaded by Greg Lasley",
+  "family": "Sparrows"
+ },
+ {
+  "name": "Fox Sparrow",
+  "sci": "Passerella iliaca",
+  "size": "robin",
+  "colors": [
+   "red",
+   "brown",
+   "gray",
+   "white"
+  ],
+  "habitat": [
+   "woods",
+   "feeder",
+   "field"
+  ],
+  "behavior": [
+   "ground",
+   "perching"
+  ],
+  "months": [
+   3,
+   4,
+   10,
+   11
+  ],
+  "photo": "https://static.inaturalist.org/photos/177760469/medium.jpg",
+  "credit": "(c) Cody Bassindale, all rights reserved, uploaded by Cody Bassindale",
+  "family": "Sparrows"
+ },
+ {
+  "name": "Song Sparrow",
+  "sci": "Melospiza melodia",
+  "size": "sparrow",
+  "colors": [
+   "brown",
+   "gray",
+   "white",
+   "black"
+  ],
+  "habitat": [
+   "field",
+   "marsh",
+   "city",
+   "feeder",
+   "woods"
+  ],
+  "behavior": [
+   "ground",
+   "perching"
+  ],
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/104749271/medium.jpg",
+  "credit": "(c) Ad Konings, some rights reserved (CC BY-NC), uploaded by Ad Konings",
+  "family": "Sparrows",
+  "lookalikes": [
+   "Lincoln's Sparrow",
+   "Swamp Sparrow"
+  ]
+ },
+ {
+  "name": "Lincoln's Sparrow",
+  "sci": "Melospiza lincolnii",
+  "size": "sparrow",
+  "colors": [
+   "brown",
+   "gray",
+   "white",
+   "black"
+  ],
+  "habitat": [
+   "marsh",
+   "woods",
+   "field"
+  ],
+  "behavior": [
+   "ground",
+   "perching"
+  ],
+  "months": [
+   5,
+   9,
+   10
+  ],
+  "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/1645880/medium.jpg",
+  "credit": "(c) Kelly Colgan Azar, some rights reserved (CC BY-ND)",
+  "family": "Sparrows"
+ },
+ {
+  "name": "Swamp Sparrow",
+  "sci": "Melospiza georgiana",
+  "size": "sparrow",
+  "colors": [
+   "brown",
+   "gray",
+   "red",
+   "white"
+  ],
+  "habitat": [
+   "marsh"
+  ],
+  "behavior": [
+   "ground",
+   "perching"
+  ],
+  "months": [
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11
+  ],
+  "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/174194997/medium.jpg",
+  "credit": "(c) Ad Konings, some rights reserved (CC BY-NC), uploaded by Ad Konings",
+  "family": "Sparrows"
+ },
+ {
+  "name": "White-throated Sparrow",
+  "sci": "Zonotrichia albicollis",
+  "size": "sparrow",
+  "colors": [
+   "brown",
+   "gray",
+   "white",
+   "yellow",
+   "black"
+  ],
+  "habitat": [
+   "woods",
+   "feeder",
+   "city"
+  ],
+  "behavior": [
+   "ground",
+   "perching"
+  ],
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   10,
+   11,
+   12
+  ],
+  "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/359148504/medium.jpg",
+  "credit": "(c) Judy Gallagher, some rights reserved (CC BY)",
+  "family": "Sparrows"
+ },
+ {
+  "name": "White-crowned Sparrow",
+  "sci": "Zonotrichia leucophrys",
+  "size": "sparrow",
+  "colors": [
+   "gray",
+   "brown",
+   "white",
+   "black",
+   "pink"
+  ],
+  "habitat": [
+   "field",
+   "feeder",
+   "woods"
+  ],
+  "behavior": [
+   "ground",
+   "perching"
+  ],
+  "months": [
+   4,
+   5,
+   10,
+   11
+  ],
+  "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/27928/medium.jpg",
+  "credit": "(c) Mike Baird, some rights reserved (CC BY)",
+  "family": "Sparrows"
+ },
+ {
+  "name": "Dark-eyed Junco",
+  "sci": "Junco hyemalis",
+  "size": "sparrow",
+  "colors": [
+   "gray",
+   "black",
+   "white",
+   "pink",
+   "brown"
+  ],
+  "habitat": [
+   "woods",
+   "feeder",
+   "city",
+   "field"
+  ],
+  "behavior": [
+   "ground",
+   "perching"
+  ],
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   10,
+   11,
+   12
+  ],
+  "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/111714701/medium.jpeg",
+  "credit": "(c) Craig K. Hunt, some rights reserved (CC BY-NC), uploaded by Craig K. Hunt",
+  "family": "Sparrows"
+ },
+ {
+  "name": "Scarlet Tanager",
+  "sci": "Piranga olivacea",
+  "size": "robin",
+  "colors": [
+   "red",
+   "black",
+   "yellow",
+   "green"
+  ],
+  "habitat": [
+   "woods"
+  ],
+  "behavior": [
+   "perching"
+  ],
+  "months": [
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "photo": "https://static.inaturalist.org/photos/199674966/medium.jpeg",
+  "credit": "(c) samzhang, all rights reserved",
+  "family": "Tanagers"
+ },
+ {
+  "name": "Summer Tanager",
+  "sci": "Piranga rubra",
+  "size": "robin",
+  "colors": [
+   "red",
+   "yellow",
+   "green"
+  ],
+  "habitat": [
+   "woods"
+  ],
+  "behavior": [
+   "perching"
+  ],
+  "months": [
+   5,
+   6,
+   7,
+   8
+  ],
+  "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/21089917/medium.jpg",
+  "credit": "(c) Josh van der Meulen, some rights reserved (CC BY-NC-ND), uploaded by Josh van der Meulen",
+  "family": "Tanagers"
+ },
+ {
+  "name": "Northern Cardinal",
+  "sci": "Cardinalis cardinalis",
+  "size": "robin",
+  "colors": [
+   "red",
+   "brown",
+   "black",
+   "orange"
+  ],
+  "habitat": [
+   "feeder",
+   "woods",
+   "city",
+   "field"
+  ],
+  "behavior": [
+   "perching",
+   "ground"
+  ],
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/189434971/medium.jpg",
+  "credit": "(c) Laura Keene, some rights reserved (CC BY-NC), uploaded by Laura Keene",
+  "family": "Cardinals & Grosbeaks"
+ },
+ {
+  "name": "Rose-breasted Grosbeak",
+  "sci": "Pheucticus ludovicianus",
+  "size": "robin",
+  "colors": [
+   "black",
+   "white",
+   "red",
+   "brown"
+  ],
+  "habitat": [
+   "woods",
+   "feeder"
+  ],
+  "behavior": [
+   "perching"
+  ],
+  "months": [
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/203617764/medium.jpg",
+  "credit": "(c) Norma Maurice, some rights reserved (CC BY-NC-ND), uploaded by Norma Maurice",
+  "family": "Cardinals & Grosbeaks"
+ },
+ {
+  "name": "Blue Grosbeak",
+  "sci": "Passerina caerulea",
+  "size": "robin",
+  "colors": [
+   "blue",
+   "brown",
+   "black"
+  ],
+  "habitat": [
+   "field",
+   "woods"
+  ],
+  "behavior": [
+   "perching",
+   "ground"
+  ],
+  "months": [
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/651415565/medium.jpg",
+  "credit": "(c) Cyrus Li, some rights reserved (CC BY-NC), uploaded by Cyrus Li",
+  "family": "Cardinals & Grosbeaks"
+ },
+ {
+  "name": "Indigo Bunting",
+  "sci": "Passerina cyanea",
+  "size": "sparrow",
+  "colors": [
+   "blue",
+   "brown",
+   "white"
+  ],
+  "habitat": [
+   "field",
+   "woods"
+  ],
+  "behavior": [
+   "perching",
+   "ground"
+  ],
+  "months": [
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/168808461/medium.jpeg",
+  "credit": "(c) Gareth Rasberry, some rights reserved (CC BY-SA)",
+  "family": "Cardinals & Grosbeaks"
+ },
+ {
+  "name": "Dickcissel",
+  "sci": "Spiza americana",
+  "size": "sparrow",
+  "colors": [
+   "yellow",
+   "brown",
+   "gray",
+   "black",
+   "white"
+  ],
+  "habitat": [
+   "field"
+  ],
+  "behavior": [
+   "perching",
+   "ground"
+  ],
+  "months": [
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/300402982/medium.jpg",
+  "credit": "(c) Brad Imhoff, some rights reserved (CC BY-NC), uploaded by Brad Imhoff",
+  "family": "Cardinals & Grosbeaks"
+ },
+ {
+  "name": "Bobolink",
+  "sci": "Dolichonyx oryzivorus",
+  "size": "sparrow",
+  "colors": [
+   "black",
+   "white",
+   "yellow",
+   "brown"
+  ],
+  "habitat": [
+   "field",
+   "marsh"
+  ],
+  "behavior": [
+   "perching",
+   "ground"
+  ],
+  "months": [
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/4836761/medium.jpg",
+  "credit": "(c) Fyn Kynd, some rights reserved (CC BY-SA), uploaded by Fyn Kynd",
+  "family": "Blackbirds & Orioles"
+ },
+ {
+  "name": "Red-winged Blackbird",
+  "sci": "Agelaius phoeniceus",
+  "size": "robin",
+  "colors": [
+   "black",
+   "red",
+   "yellow",
+   "brown"
+  ],
+  "habitat": [
+   "marsh",
+   "field",
+   "feeder"
+  ],
+  "behavior": [
+   "perching",
+   "ground"
+  ],
+  "months": [
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11
+  ],
+  "photo": "https://static.inaturalist.org/photos/368048127/medium.jpg",
+  "credit": "(c) sdrov, all rights reserved, uploaded by sdrov",
+  "family": "Blackbirds & Orioles"
+ },
+ {
+  "name": "Eastern Meadowlark",
+  "sci": "Sturnella magna",
+  "size": "robin",
+  "colors": [
+   "yellow",
+   "brown",
+   "black",
+   "white"
+  ],
+  "habitat": [
+   "field"
+  ],
+  "behavior": [
+   "ground",
+   "perching"
+  ],
+  "months": [
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11
+  ],
+  "photo": "https://static.inaturalist.org/photos/31461304/medium.jpg",
+  "credit": "(c) Ingrid Macedo, all rights reserved, uploaded by Ingrid Macedo",
+  "family": "Blackbirds & Orioles"
+ },
+ {
+  "name": "Rusty Blackbird",
+  "sci": "Euphagus carolinus",
+  "size": "robin",
+  "colors": [
+   "black",
+   "brown",
+   "yellow"
+  ],
+  "habitat": [
+   "marsh",
+   "woods",
+   "water"
+  ],
+  "behavior": [
+   "ground",
+   "perching"
+  ],
+  "months": [
+   3,
+   4,
+   10,
+   11
+  ],
+  "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/611175464/medium.jpg",
+  "credit": "(c) trisha_s, some rights reserved (CC BY-NC), uploaded by trisha_s",
+  "family": "Blackbirds & Orioles"
+ },
+ {
+  "name": "Common Grackle",
+  "sci": "Quiscalus quiscula",
+  "size": "robin",
+  "colors": [
+   "black",
+   "purple",
+   "blue",
+   "green",
+   "yellow"
+  ],
+  "habitat": [
+   "field",
+   "city",
+   "feeder",
+   "marsh"
+  ],
+  "behavior": [
+   "ground",
+   "perching"
+  ],
+  "months": [
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11
+  ],
+  "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/265296529/medium.jpg",
+  "credit": "(c) brian stahls, some rights reserved (CC BY-NC), uploaded by brian stahls",
+  "family": "Blackbirds & Orioles",
+  "lookalikes": [
+   "Boat-tailed Grackle"
+  ]
+ },
+ {
+  "name": "Boat-tailed Grackle",
+  "sci": "Quiscalus major",
+  "size": "crow",
+  "colors": [
+   "black",
+   "purple",
+   "brown",
+   "yellow"
+  ],
+  "habitat": [
+   "marsh",
+   "shore"
+  ],
+  "behavior": [
+   "ground",
+   "perching"
+  ],
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/109766112/medium.jpeg",
+  "credit": "(c) z7nikon, some rights reserved (CC BY-NC), uploaded by z7nikon",
+  "family": "Blackbirds & Orioles"
+ },
+ {
+  "name": "Brown-headed Cowbird",
+  "sci": "Molothrus ater",
+  "size": "sparrow",
+  "colors": [
+   "black",
+   "brown",
+   "green"
+  ],
+  "habitat": [
+   "field",
+   "feeder",
+   "city"
+  ],
+  "behavior": [
+   "ground",
+   "perching"
+  ],
+  "months": [
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11
+  ],
+  "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/656878277/medium.jpg",
+  "credit": "(c) cello caruso-turiello, some rights reserved (CC BY), uploaded by cello caruso-turiello",
+  "family": "Blackbirds & Orioles"
+ },
+ {
+  "name": "Orchard Oriole",
+  "sci": "Icterus spurius",
+  "size": "sparrow",
+  "colors": [
+   "brown",
+   "orange",
+   "black",
+   "yellow"
+  ],
+  "habitat": [
+   "woods",
+   "field"
+  ],
+  "behavior": [
+   "perching"
+  ],
+  "months": [
+   5,
+   6,
+   7,
+   8
+  ],
+  "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/382798029/medium.jpeg",
+  "credit": "no rights reserved, uploaded by Chrissy McClarren and Andy Reago",
+  "family": "Blackbirds & Orioles"
+ },
+ {
+  "name": "Baltimore Oriole",
+  "sci": "Icterus galbula",
+  "size": "robin",
+  "colors": [
+   "orange",
+   "black",
+   "white",
+   "yellow"
+  ],
+  "habitat": [
+   "woods",
+   "feeder",
+   "city"
+  ],
+  "behavior": [
+   "perching"
+  ],
+  "months": [
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/155708903/medium.jpg",
+  "credit": "(c) Tom Murray, some rights reserved (CC BY-NC)",
+  "family": "Blackbirds & Orioles"
+ },
+ {
+  "name": "Pine Grosbeak",
+  "sci": "Pinicola enucleator",
+  "size": "robin",
+  "colors": [
+   "red",
+   "pink",
+   "gray",
+   "brown",
+   "white"
+  ],
+  "habitat": [
+   "woods",
+   "feeder"
+  ],
+  "behavior": [
+   "perching",
+   "ground"
+  ],
+  "months": [
+   1,
+   2,
+   3,
+   11,
+   12
+  ],
+  "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/605372797/medium.jpg",
+  "credit": "(c) Vasily Kalinichenko, some rights reserved (CC BY-NC), uploaded by Vasily Kalinichenko",
+  "family": "Finches"
+ },
+ {
+  "name": "House Finch",
+  "sci": "Haemorhous mexicanus",
+  "size": "sparrow",
+  "colors": [
+   "red",
+   "brown",
+   "gray",
+   "white"
+  ],
+  "habitat": [
+   "feeder",
+   "city",
+   "field"
+  ],
+  "behavior": [
+   "perching",
+   "ground"
+  ],
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "photo": "https://static.inaturalist.org/photos/178968933/medium.jpg",
+  "credit": "(c) Juan Miguel Artigas Azas, all rights reserved, uploaded by Juan Miguel Artigas Azas",
+  "family": "Finches",
+  "lookalikes": [
+   "Purple Finch"
+  ]
+ },
+ {
+  "name": "Purple Finch",
+  "sci": "Haemorhous purpureus",
+  "size": "sparrow",
+  "colors": [
+   "red",
+   "pink",
+   "brown",
+   "white"
+  ],
+  "habitat": [
+   "woods",
+   "feeder"
+  ],
+  "behavior": [
+   "perching"
+  ],
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   10,
+   11,
+   12
+  ],
+  "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/249715786/medium.jpeg",
+  "credit": "(c) Tom Murray, some rights reserved (CC BY-NC), uploaded by Tom Murray",
+  "family": "Finches",
+  "lookalikes": [
+   "House Finch"
+  ]
+ },
+ {
+  "name": "Red Crossbill",
+  "sci": "Loxia curvirostra",
+  "size": "sparrow",
+  "colors": [
+   "red",
+   "brown",
+   "green",
+   "yellow",
+   "gray"
+  ],
+  "habitat": [
+   "woods",
+   "feeder"
+  ],
+  "behavior": [
+   "perching",
+   "climbing"
+  ],
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/332346026/medium.jpeg",
+  "credit": "(c) Пакалнис Дэниел, some rights reserved (CC BY-NC), uploaded by Пакалнис Дэниел",
+  "family": "Finches"
+ },
+ {
+  "name": "White-winged Crossbill",
+  "sci": "Loxia leucoptera",
+  "size": "sparrow",
+  "colors": [
+   "pink",
+   "red",
+   "black",
+   "white"
+  ],
+  "habitat": [
+   "woods"
+  ],
+  "behavior": [
+   "perching",
+   "climbing"
+  ],
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   11,
+   12
+  ],
+  "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/353039022/medium.jpeg",
+  "credit": "(c) edporopat, some rights reserved (CC BY-NC), uploaded by edporopat",
+  "family": "Finches"
+ },
+ {
+  "name": "Common Redpoll",
+  "sci": "Acanthis flammea",
+  "size": "sparrow",
+  "colors": [
+   "brown",
+   "white",
+   "red",
+   "pink",
+   "black"
+  ],
+  "habitat": [
+   "field",
+   "feeder",
+   "woods"
+  ],
+  "behavior": [
+   "perching",
+   "ground"
+  ],
+  "months": [
+   1,
+   2,
+   3,
+   11,
+   12
+  ],
+  "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/226173/medium.jpg",
+  "credit": "(c) Bill Bouton, some rights reserved (CC BY-NC)",
+  "family": "Finches"
+ },
+ {
+  "name": "Pine Siskin",
+  "sci": "Spinus pinus",
+  "size": "sparrow",
+  "colors": [
+   "brown",
+   "yellow",
+   "white",
+   "black"
+  ],
+  "habitat": [
+   "woods",
+   "feeder"
+  ],
+  "behavior": [
+   "perching"
+  ],
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   10,
+   11,
+   12
+  ],
+  "photo": "https://static.inaturalist.org/photos/67716306/medium.jpg",
+  "credit": "(c) Mason Maron, all rights reserved, uploaded by Mason Maron",
+  "family": "Finches"
+ },
+ {
+  "name": "American Goldfinch",
+  "sci": "Spinus tristis",
+  "size": "sparrow",
+  "colors": [
+   "yellow",
+   "black",
+   "white",
+   "brown",
+   "green"
+  ],
+  "habitat": [
+   "field",
+   "feeder",
+   "woods",
+   "city"
+  ],
+  "behavior": [
+   "perching",
+   "ground"
+  ],
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/384965723/medium.jpg",
+  "credit": "(c) Chris Fisher, some rights reserved (CC BY-NC), uploaded by Chris Fisher",
+  "family": "Finches"
+ },
+ {
+  "name": "Evening Grosbeak",
+  "sci": "Coccothraustes vespertinus",
+  "size": "robin",
+  "colors": [
+   "yellow",
+   "black",
+   "white",
+   "brown"
+  ],
+  "habitat": [
+   "woods",
+   "feeder"
+  ],
+  "behavior": [
+   "perching",
+   "ground"
+  ],
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   11,
+   12
+  ],
+  "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/152070165/medium.jpg",
+  "credit": "(c) jrheinen, some rights reserved (CC BY-NC), uploaded by jrheinen",
+  "family": "Finches"
+ },
+ {
+  "name": "House Sparrow",
+  "sci": "Passer domesticus",
+  "size": "sparrow",
+  "colors": [
+   "brown",
+   "gray",
+   "black",
+   "white"
+  ],
+  "habitat": [
+   "city",
+   "feeder",
+   "field"
+  ],
+  "behavior": [
+   "ground",
+   "perching"
+  ],
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/4608133/medium.jpg",
+  "credit": "(c) Ximo Galarza, some rights reserved (CC BY-NC-SA)",
+  "family": "Old World Sparrows"
+ }
+]
