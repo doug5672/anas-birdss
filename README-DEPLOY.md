@@ -7,6 +7,7 @@ Upload all files keeping folders, then click **Commit changes** — Vercel deplo
 - `vercel.json` — rewrites + cache headers
 - `api/ebird.js` — eBird proxy (key stays server-side)
 - `api/geocode.js` — Enter Location search (Nominatim, keyless)
+- `api/xeno.js` — bird call playback (xeno-canto proxy)
 - `public/index.html` — the app
 - `public/species.json` — bundled Northeast species pack (description ID + seasonality)
 - `public/sw.js`, manifests, icons, favicon
@@ -19,12 +20,13 @@ eBird counts, and live hotspots need the key:
 3. Vercel project → Settings → Environment Variables → add `EBIRD_API_KEY` = your key
 4. Redeploy (Deployments → ⋯ → Redeploy)
 
-## Later (optional)
-- `XENO_CANTO_KEY` — bird song playback on species cards (free key from xeno-canto.org)
+## Bird call playback (optional)
+Free account at xeno-canto.org → API key → Vercel env var `XENO_CANTO_KEY` → redeploy.
+Without it, species cards link out to xeno-canto search instead.
 - BirdNET Listen: mic + spectrogram ship in v1; the model has no stable public CDN
   yet, so the app says so honestly instead of faking IDs.
 
 ## Notes
 - Region pack: NY/NJ/CT/PA/New England. Travel works anywhere via eBird/iNaturalist.
-- Photos: iNaturalist species photos, attribution shown on species cards.
+- Photos: Wikipedia/Wikimedia lead images preferred, iNaturalist fallback; attribution on species cards.
 - Life list is per-device (localStorage).
