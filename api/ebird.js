@@ -10,10 +10,10 @@ module.exports = async (req, res) => {
   const back = Math.min(30, Math.max(1, parseInt(q.back) || 14));
   const kind = q.kind || 'recent';
   let url;
-  if (kind === 'notable') url = `https://api.ebird.org/v2/data/obs/geo/recent/notable?lat=${lat}&lng=${lng}&dist=${dist}&back=${back}&detail=simple`;
-  else if (kind === 'hotspotRecent' && q.locId) url = `https://api.ebird.org/v2/data/obs/${encodeURIComponent(q.locId)}/recent?back=${back}`;
+  if (kind === 'notable') url = `https://api.ebird.org/v2/data/obs/geo/recent/notable?lat=${lat}&lng=${lng}&dist=${dist}&back=${back}&detail=simple&maxResults=10000`;
+  else if (kind === 'hotspotRecent' && q.locId) url = `https://api.ebird.org/v2/data/obs/${encodeURIComponent(q.locId)}/recent?back=${back}&maxResults=10000`;
   else if (kind === 'hotspots') url = `https://api.ebird.org/v2/ref/hotspot/geo?lat=${lat}&lng=${lng}&dist=${dist}&fmt=json`;
-  else url = `https://api.ebird.org/v2/data/obs/geo/recent?lat=${lat}&lng=${lng}&dist=${dist}&back=${back}`;
+  else url = `https://api.ebird.org/v2/data/obs/geo/recent?lat=${lat}&lng=${lng}&dist=${dist}&back=${back}&maxResults=10000`;
   try {
     const r = await fetch(url, { headers: { 'X-eBirdApiToken': key, 'User-Agent': 'anas-birds/1.0 (personal)' } });
     if (!r.ok) throw new Error('upstream ' + r.status);
