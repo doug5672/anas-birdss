@@ -4,9 +4,9 @@
 <title>Anas Birds</title>
 <link rel="manifest" href="manifest.webmanifest">
 <meta name="theme-color" content="#0b2e23">
-<link rel="apple-touch-icon" href="apple-touch-icon.png?v=14">
-<link rel="icon" href="favicon.ico?v=14">
-<link rel="preload" as="image" href="icon-maskable-512.png?v=14" fetchpriority="high">
+<link rel="apple-touch-icon" href="apple-touch-icon.png?v=15">
+<link rel="icon" href="favicon.ico?v=15">
+<link rel="preload" as="image" href="icon-maskable-512-v2.png" fetchpriority="high">
 <link rel="preload" as="font" type="font/woff2" href="fonts/inter-var-latin.woff2" crossorigin>
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
 <link rel="stylesheet" href="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.css">
@@ -92,7 +92,7 @@ details.fold[open]>summary::after{content:" ▾"}
 /* Single splash, matched to the Android OS splash so there is no icon swap:
    Android shows ONE centered circular maskable icon (128dp) + app name near the
    bottom on the manifest background_color. This repeats exactly that — same
-   icon-maskable-512.png file the manifest gives Android, same 128px size,
+   icon-maskable-512-v2.png file the manifest gives Android, same 128px size,
    same circular mask, same solid #0b2e23 (no blurred second copy, no white
    sides) — and only adds the loading bar + status under the icon. Icon is
    absolutely centered so the bar appearing never shifts it. */
@@ -108,7 +108,8 @@ details.fold[open]>summary::after{content:" ▾"}
 .row.picked{background:var(--panel2);border-radius:9px}
 .row .season{flex:none}
 .hero{min-height:300px;background:radial-gradient(circle at 50% 40%,#17493a,#041f15 75%)}
-.idBox{background:var(--panel);border:1px solid #2b7a5c;border-radius:14px;padding:6px 8px 4px;margin-top:6px;text-align:center}.idBoxLabel{font-weight:800;font-size:14px;color:var(--acc);letter-spacing:.02em}
+.idBox{background:var(--panel);border:1.5px solid #2b7a5c;border-radius:14px;padding:8px 8px 4px;margin-top:8px;text-align:center}.idBoxLabel{font-weight:800;font-size:14px;color:var(--acc);letter-spacing:.02em}.idBoxLabel .idBoxSub{color:var(--dim)}
+.showAllBtn{width:100%;margin:6px 0 2px;font-weight:750}
 
 .badge.new{background:#ff8fab;color:#3d0a18}
 #toast button{margin-left:10px;background:#17301f;color:var(--acc);border:none;border-radius:99px;padding:6px 14px;font-weight:850;min-height:36px}
@@ -135,7 +136,7 @@ details.fold[open]>summary::after{content:" ▾"}
 .idBoxSub{font-size:11.5px;color:var(--dim);font-weight:600}
 .sortRow{flex-wrap:nowrap}.sortRow .chip{font-size:12.5px;flex:1 1 0;min-width:0;padding:7px 3px;overflow:hidden;text-overflow:ellipsis}
 </style></head><body>
-<div id="splash" role="status" aria-label="Anas Birds loading"><img src="icon-maskable-512.png?v=14" alt="" fetchpriority="high"><div class="t">Anas Birds</div><div class="bar" aria-hidden="true"><i></i></div><div class="s" id="splashMsg">Locating…</div></div>
+<div id="splash" role="status" aria-label="Anas Birds loading"><img src="icon-maskable-512-v2.png" alt="" fetchpriority="high"><div class="t">Anas Birds</div><div class="bar" aria-hidden="true"><i></i></div><div class="s" id="splashMsg"></div></div>
 <div id="ptr">Release to refresh</div>
 <header id="topbar">
  <div id="placeLine"><b id="place">Locating…</b><span class="dim" id="count"></span><span class="dim" id="remoteMeta"></span><span class="dim" id="topFact"></span></div>
@@ -176,7 +177,8 @@ let loc={lat:40.7652,lon:-73.92417,name:"Astoria"};
 try{const s=JSON.parse(localStorage.getItem("anasBirdsLoc")||"null");if(s&&isFinite(s.lat))loc=s;}catch(e){}
 let rangeKm=25,view="id",species=[],sightings=[],notable=[],hotspots=[],ebirdKey=true,map=null,mapStyle="streets",userPickedLoc=false;
 let remote=false,remoteMeta=null,remoteSeq=0,locating=true,heroPick=null,heroShown=null,heroPhotoShown=null,fetching=false,cacheLoc=null;
-let staleAt=null,lastGoodAt=null,sortMode="fresh",newOnly=false,cardSeq=0,modalPushed=false,searchSeq=0,refreshAbort=null; // staleAt: last refresh failed, showing last-good sightings // heroPick: Nearby bird Doug tapped — stays hero across refresh // locating: top line shows Locating… only, never the fallback place // remote = searched/chosen place (shows its local time + °C); GPS place shows neither
+let staleAt=null,lastGoodAt=null,sortMode="fresh",newOnly=false,cardSeq=0,modalPushed=false,searchSeq=0,refreshAbort=null;
+let idShowAll=false,nbShowAll=false,hotShowN=30,logShowAll=false,hotspotOpenedAt=0; // staleAt: last refresh failed, showing last-good sightings // heroPick: Nearby bird Doug tapped — stays hero across refresh // locating: top line shows Locating… only, never the fallback place // remote = searched/chosen place (shows its local time + °C); GPS place shows neither
 const RANGES=[5,10,25,50];
 try{const st=JSON.parse(localStorage.getItem("anasBirdsState")||"null");if(st){if(RANGES.includes(st.rangeKm))rangeKm=st.rangeKm;if(["id","nearby","map","migration","log"].includes(st.view))view=st.view;if(st.mapStyle==="sat"||st.mapStyle==="streets")mapStyle=st.mapStyle;}}catch(e){}
 try{const c=JSON.parse(localStorage.getItem("anasBirdsCache")||"null");if(c){sightings=c.sightings||[];notable=c.notable||[];hotspots=c.hotspots||[];ebirdKey=c.ebirdKey!==false;cacheLoc=c.loc||null;lastGoodAt=c.at||null;}}catch(e){}
@@ -216,7 +218,7 @@ function dawnLine(){if(locating)return"";const now=new Date();let sr=sunrise(now
 // (Dawn chorus lives in the Nearby dawn card with its countdown — not repeated here.)
 function expectedNow(){const m=new Date().getMonth()+1;return species.filter(x=>(x.months||[]).includes(m)).length;}
 function topFact(){if(locating)return"";
- if(notable.length)return" · 🚨 "+notable.length+" rare";
+ if(notable.length)return" · 🚨 "+new Set(notable.map(x=>(x.sci||x.name||"").toLowerCase())).size+" rare";
  const m=new Date().getMonth()+1,h=locHour();
  if(((m>=3&&m<=6)||(m>=8&&m<=11))&&h>=16&&h<23)return" · 🧭 migration tonight";
  if(!remote&&species.length)return" · "+expectedNow()+" expected now"; // fallback count fills the top line (searched place already shows time+°C)
@@ -235,29 +237,42 @@ async function taxonPhotoFetch(name,sci,k){const c=photoCache();
   const j=await r.json(),p=j.results&&j.results[0]&&j.results[0].default_photo;
   if(p){const url=p.medium_url||p.square_url;c[k]=url;try{localStorage.setItem("anasBirdsPhotos",JSON.stringify(c));}catch(e){}return url;}}catch(e){}
  return null;}
-async function loadSpecies(){try{species=await(await fetch("species.json")).json();}catch(e){species=[];}}
+async function loadSpecies(){for(let i=0;i<3;i++){try{const r=await fetch("species.json");if(!r.ok)throw new Error(r.status);
+  const j=await r.json();if(Array.isArray(j)&&j.length){species=j;return;}}catch(e){}
+  await new Promise(r=>setTimeout(r,600*(i+1)));}}
+// Bundled thumb missing/failed (e.g. a photo file not uploaded yet): fall back to the
+// full Wikimedia photo so every bird still shows a picture — never a broken tile.
+document.addEventListener("error",e=>{const img=e.target;
+ if(!img||img.tagName!=="IMG"||img.dataset.fb)return;img.dataset.fb="1";
+ const src=img.getAttribute("src")||"";
+ const sp=species.find(x=>x.photo&&src.endsWith(x.photo))||species.find(x=>x.photoFull&&src===x.photoFull);
+ if(sp&&sp.photoFull&&src!==sp.photoFull)img.src=sp.photoFull;
+ else if(sp&&sp.photo&&!src.endsWith(sp.photo))img.src=sp.photo;},true);
 async function fetchSightings(seq,signal){
  const atLat=loc.lat,atLon=loc.lon,atRange=rangeKm; // snapshot: a place/range change mid-fetch must not mix data
  let newSightings=null,newNotable=[],newHotspots=null,newKey=ebirdKey;
- try{const[r1,r2,r3]=await Promise.all([
-  fetch(`/api/ebird?kind=recent&lat=${atLat}&lng=${atLon}&dist=${atRange}&back=14`,{signal}),
-  fetch(`/api/ebird?kind=notable&lat=${atLat}&lng=${atLon}&dist=${atRange}&back=14`,{signal}),
-  fetch(`/api/ebird?kind=hotspots&lat=${atLat}&lng=${atLon}&dist=${atRange}`,{signal})]);
-  const j1=await r1.json();
+ const getJson=async url=>{try{const r=await fetch(url,{signal});if(!r.ok)return null;return await r.json();}
+  catch(e){if(e&&e.name==="AbortError")throw e;return null;}};
+ try{const[j1,j2,j3]=await Promise.all([
+  getJson(`/api/ebird?kind=recent&lat=${atLat}&lng=${atLon}&dist=${atRange}&back=14`),
+  getJson(`/api/ebird?kind=notable&lat=${atLat}&lng=${atLon}&dist=${atRange}&back=14`),
+  getJson(`/api/ebird?kind=hotspots&lat=${atLat}&lng=${atLon}&dist=${atRange}`)]);
   if(j1&&j1.error==="ebird_key_missing")newKey=false;
   else if(Array.isArray(j1)){newKey=true;
-   newSightings=j1.map(o=>({name:o.comName,sci:o.sciName,count:o.howMany||null,place:o.locName,lat:o.lat,lon:o.lng,date:o.obsDt,src:"eBird"}));
-   const j2=await r2.json();if(Array.isArray(j2))newNotable=j2.map(o=>({name:o.comName,sci:o.sciName,count:o.howMany||null,place:o.locName,lat:o.lat,lon:o.lng,date:o.obsDt,rare:true,src:"eBird"}));
-   const j3=await r3.json();if(Array.isArray(j3))newHotspots=j3.map(h=>({name:h.locName,lat:h.lat,lon:h.lng,id:h.locId}));}
+   newSightings=j1.map(o=>({name:o.comName,sci:o.sciName,count:o.howMany||null,place:o.locName,lat:o.lat,lon:o.lng,date:o.obsDt,src:"eBird"}));}
+  if(Array.isArray(j2))newNotable=j2.map(o=>({name:o.comName,sci:o.sciName,count:o.howMany||null,place:o.locName,lat:o.lat,lon:o.lng,date:o.obsDt,rare:true,src:"eBird"}));
+  if(Array.isArray(j3))newHotspots=j3.map(h=>({name:h.locName,lat:h.lat,lon:h.lng,id:h.locId}));
  }catch(e){if(e&&e.name==="AbortError")return;}
  if(newSightings===null){try{ // eBird unavailable: iNaturalist fallback
-  const r=await fetch(`https://api.inaturalist.org/v1/observations?lat=${atLat}&lng=${atLon}&radius=${atRange}&iconic_taxa=Aves&photos=true&per_page=60&order_by=observed_on&quality_grade=research,needs_id`,{signal});
+  const r=await fetch(`https://api.inaturalist.org/v1/observations?lat=${atLat}&lng=${atLon}&radius=${atRange}&iconic_taxa=Aves&photos=true&per_page=200&order_by=observed_on&quality_grade=research,needs_id`,{signal});
   const j=await r.json();
   if(Array.isArray(j.results))newSightings=j.results.filter(o=>o.taxon).map(o=>({name:o.taxon.preferred_common_name||o.taxon.name,sci:o.taxon.name,count:null,place:o.place_guess||"",lat:o.geojson?o.geojson.coordinates[1]:null,lon:o.geojson?o.geojson.coordinates[0]:null,date:o.observed_on,photo:o.photos&&o.photos[0]?o.photos[0].url.replace("square","medium"):null,src:"iNaturalist"}));
  }catch(e){if(e&&e.name==="AbortError")return;}}
  if(seq!=null&&seq!==refreshSeq)return; // a newer refresh superseded this one
- if(newSightings===null){ // both sources failed: keep last-good, flag it stale instead of blanking
-  if(sightings.length||notable.length)staleAt=Date.now();
+ if(newSightings===null){ // both sources failed: keep last-good sightings (no stale message shown)
+  if(newNotable.length)notable=newNotable;
+  if(newHotspots&&newHotspots.length){newHotspots.forEach(h=>h.d=distKm(atLat,atLon,h.lat,h.lon));
+   newHotspots.sort((a,b)=>a.d-b.d);hotspots=newHotspots;}
   return;}
  staleAt=null;lastGoodAt=Date.now();
  if(!newHotspots||!newHotspots.length)newHotspots=hotspots.length?hotspots:HOTSPOT_FALLBACK.slice();
@@ -329,7 +344,7 @@ async function speciesCard(name,sci,photo,sighting){
  ${last?`<div class="dim" style="margin-top:5px">Last near you: ${esc(last.place||"")} · ${esc(ago(last.date))}${last.count?" · "+last.count+" counted":""}</div>`:""}
  <div id="wikiBlurb" class="dim" style="margin-top:7px"></div>
  ${lookCells}
- <div id="callBox"><span class="dim" id="callStatus">Loading call…</span></div>
+ <div id="callBox"><span class="dim" id="callStatus"></span></div>
  <div class="bigBtns"><button class="listen" id="addLifeBtn">${inLife(name)?"Remove from Log":"＋ Add to Log"}</button></div></div>`;
  const wasOpen=$("modal").classList.contains("on");
  $("modal").classList.add("on");
@@ -357,7 +372,7 @@ addEventListener("popstate",()=>{if($("modal").classList.contains("on")){
  modalPushed=false;cardSeq++;stopCardAudio();$("modal").classList.remove("on");
  if(view==="log")renderLog();}});
 addEventListener("keydown",e=>{if(e.key==="Escape"&&$("modal").classList.contains("on"))closeModal();});
-$("modal").addEventListener("click",e=>{if(e.target.id==="modal")closeModal();});
+$("modal").addEventListener("click",e=>{if(!e.target.closest(".sheet"))closeModal();});
 window.speciesCard=speciesCard;window.closeModal=closeModal;
 
 function sightDim(s,opts){const parts=[];
@@ -414,8 +429,7 @@ function heroDimText(h){const parts=[];
 async function updateNearbyHero(){const card=$("heroCard");if(!card)return;
  const hero=currentHero(),empty=$("nbEmptyHero");
  if(!hero){heroShown=null;heroPhotoShown=null;card.style.display="none";
-  if(empty){empty.style.display="";empty.textContent=fetching?"Loading sightings near "+displayPlace()+"…"
-   :"No sightings loaded yet"+(species.length?" · "+expectedNow()+" species expected here now":"")+" — pull to refresh.";}return;}
+  if(empty){empty.style.display="";empty.textContent=species.length?expectedNow()+" species expected here now":"";}return;}
  if(empty)empty.style.display="none";card.style.display="";
  const photo=knownPhoto(hero),img=$("heroImg");
  if(heroShown&&heroKey(heroShown)===heroKey(hero)){
@@ -441,12 +455,12 @@ async function renderNearby(){const el=$("view-nearby");
   <div class="empty" id="nbEmptyHero"></div>
   <div class="card" id="nbDawn" style="padding:7px 10px;display:none"><div class="dawn" id="nbDawnTxt"></div></div>
   <h2 class="sec" id="nbHead"></h2>
-  <div class="chipRow sortRow" id="nbSort"></div>
+  <section class="idBox" id="nbSortBox"><div class="idBoxLabel">Sort</div><div class="chipRow sortRow" id="nbSort"></div></section>
   <div class="card" id="nbList"></div>
+  <button class="showAllBtn" id="nbShowAll" style="display:none"></button>
   ${foundBirdFold()}`;
   $("heroCard").onclick=()=>{if(heroShown)speciesCard(heroShown.name,heroShown.sci,heroPhotoShown,heroShown);};}
- const staleNote=staleAt?`<div class="note">⚠️ Couldn't refresh — showing last sightings${lastGoodAt?" from "+hhmm(new Date(lastGoodAt)):""}. Pull to retry.</div>`:"";
- const notes=staleNote+(!ebirdKey?'<div class="note">Showing iNaturalist sightings. Add a free eBird API key (see README) for full eBird nearby + rare-bird alerts.</div>':"");
+ const notes=""; // no stale/loading messages (Doug, Dec 18) — last-good data just stays
  if(el._notes!==notes){$("nbNotes").innerHTML=notes;el._notes=notes;}
  await updateNearbyHero();
  const dawn=dawnLine()||(species.length?"🐦 "+expectedNow()+" species expected here now"+(lifeList().length?" · 📖 "+lifeList().length+" in your Log":""):"");
@@ -458,8 +472,8 @@ async function renderNearby(){const el=$("view-nearby");
   // "New" sort dropped: redundant with the New-for-you filter; 4 chips fit one row, no orphan wrap.
   sortEl.innerHTML=chip("near","Nearest")+chip("fresh","Freshest")+chip("rare","Rare")+
    (lifeList().length?`<button class="chip${newOnly?" active":""}" id="nbNewOnly" aria-pressed="${newOnly}">New for you</button>`:"");
-  sortEl.querySelectorAll("[data-sort]").forEach(b=>b.onclick=()=>{sortMode=b.dataset.sort;renderNearby();});
-  const nb=$("nbNewOnly");if(nb)nb.onclick=()=>{newOnly=!newOnly;renderNearby();};}
+  sortEl.querySelectorAll("[data-sort]").forEach(b=>b.onclick=()=>{sortMode=b.dataset.sort;nbShowAll=false;renderNearby();});
+  const nb=$("nbNewOnly");if(nb)nb.onclick=()=>{newOnly=!newOnly;nbShowAll=false;renderNearby();};}
  const rareNames=new Set(notable.map(x=>(x.sci||x.name||"").toLowerCase()));
  let pool=sightings.map(x=>rareNames.has((x.sci||x.name||"").toLowerCase())?{...x,rare:true}:x);
  if(newOnly)pool=pool.filter(x=>isNewForYou(x.name));
@@ -468,13 +482,16 @@ async function renderNearby(){const el=$("view-nearby");
   :sortMode==="rare"?((b.rare?1:0)-(a.rare?1:0))||tOf(b)-tOf(a)
   :sortMode==="new"?((isNewForYou(b.name)?1:0)-(isNewForYou(a.name)?1:0))||tOf(b)-tOf(a)
   :tOf(b)-tOf(a));
- $("nbHead").textContent="Recent near "+displayPlace()+" ("+pool.length+(pool.length>40?" · showing 40":"")+")";
+ $("nbHead").textContent="Recent near "+displayPlace()+" ("+pool.length+(pool.length>40&&!nbShowAll?" · showing 40":"")+")";
  // Keyed list: reuse row nodes across refreshes, update numbers in place, reorder by moving nodes.
- const shown=pool.slice(0,40),listEl=$("nbList");
+ const shown=nbShowAll?pool:pool.slice(0,40),listEl=$("nbList");
  // No hero + no rows = the single empty-hero message above says it; don't repeat it in head/sort/list.
  const bareEmpty=!shown.length&&!heroShown;
- $("nbHead").style.display=bareEmpty?"none":"";$("nbSort").style.display=bareEmpty?"none":"";listEl.style.display=bareEmpty?"none":"";
- if(!shown.length){const msg=fetching?"Loading sightings near "+displayPlace()+"…":newOnly?"No new-for-you birds in range — tap New for you to clear.":"Nothing yet — pull to refresh.";
+ $("nbHead").style.display=bareEmpty?"none":"";$("nbSortBox").style.display=bareEmpty?"none":"";listEl.style.display=bareEmpty?"none":"";
+ const nbBtn=$("nbShowAll");if(nbBtn){const more=pool.length>40&&!nbShowAll;
+  nbBtn.style.display=more?"":"none";if(more){nbBtn.textContent="Show all "+pool.length+" sightings";
+   nbBtn.onclick=()=>{nbShowAll=true;renderNearby();};}}
+ if(!shown.length){const msg=newOnly?"No new-for-you birds in range — tap New for you to clear.":"";
   if(listEl._emptyMsg!==msg){listEl.innerHTML=`<div class="empty">${esc(msg)}</div>`;listEl._emptyMsg=msg;listEl._rows=new Map();}}
  else{listEl._emptyMsg=null;const rows=listEl._rows||(listEl._rows=new Map()),seen=new Set(),occ={};
   shown.forEach((s,i)=>{const base=heroKey(s);occ[base]=(occ[base]||0)+1;const k=base+"#"+occ[base];
@@ -530,19 +547,23 @@ function renderID(){const el=$("view-id");const res=idResults();
   ${chipGroup("Colors",["red","orange","yellow","green","blue","purple","brown","black","pink"],"colors",true,"cols5","— must have all picked")}
   ${chipGroup("Where",["feeder","field","water","shore","marsh","sky","city"],"habitat",true,false,"— any of these")}
   <div class="idHead"><span class="count" id="idCount"></span><button class="chip" id="idClear">Clear all</button></div>
-  <div class="grid" id="idGrid"></div></div>`;
+  <div class="grid" id="idGrid"></div>
+  <button class="showAllBtn" id="idShowAll" style="display:none"></button></div>`;
   el.querySelectorAll("[data-idk]").forEach(b=>b.onclick=()=>{const k=b.dataset.idk,v=b.dataset.idv;
    if(b.dataset.multi==="1"){idState[k].has(v)?idState[k].delete(v):idState[k].add(v);}
-   else idState[k]=idState[k]===v?null:v;renderID();});
-  $("idClear").onclick=()=>{idState.size=null;idState.colors.clear();idState.habitat.clear();idState.q="";const iq=$("idSearch");if(iq)iq.value="";renderID();};
-  $("idSearch").addEventListener("input",e=>{idState.q=e.target.value;renderID();});
+   else idState[k]=idState[k]===v?null:v;idShowAll=false;renderID();});
+  $("idClear").onclick=()=>{idState.size=null;idState.colors.clear();idState.habitat.clear();idState.q="";idShowAll=false;const iq=$("idSearch");if(iq)iq.value="";renderID();};
+  $("idSearch").addEventListener("input",e=>{idState.q=e.target.value;idShowAll=false;renderID();});
   $("listenBtn").onclick=startListen;}
  el.querySelectorAll("[data-idk]").forEach(b=>{const k=b.dataset.idk,v=b.dataset.idv;
   const on=b.dataset.multi==="1"?idState[k].has(v):idState[k]===v;
   b.classList.toggle("active",on);b.setAttribute("aria-pressed",on);
   const ck=b.querySelector(".ck");if(ck)ck.textContent=on?"✓":"";});
- $("idCount").textContent=res.length+" matches"+(res.length>60?" · showing 60":"")+(idHasFilters()?" · likeliest first":"");
- const grid=$("idGrid"),top=res.slice(0,60);
+ $("idCount").textContent=res.length+" matches"+(res.length>60&&!idShowAll?" · showing 60":"")+(idHasFilters()?" · likeliest first":"");
+ const grid=$("idGrid"),top=idShowAll?res:res.slice(0,60);
+ const idBtn=$("idShowAll");if(idBtn){const more=res.length>60&&!idShowAll;
+  idBtn.style.display=more?"":"none";if(more){idBtn.textContent="Show all "+res.length+" species";
+   idBtn.onclick=()=>{idShowAll=true;renderID();};}}
  if(!top.length){if(grid._empty!==true){grid.innerHTML='<div class="empty">No matches — clear a filter.</div>';grid._empty=true;grid._cells=new Map();}return;}
  grid._empty=false;const cells=grid._cells||(grid._cells=new Map()),seen=new Set();
  top.forEach((sp,i)=>{seen.add(sp.name);let cell=cells.get(sp.name);
@@ -678,17 +699,18 @@ function renderMap(){renderHotspotList();
    if(view==="map")renderMap();}); // re-cluster at the new zoom
   document.querySelectorAll("[data-ms]").forEach(b=>b.onclick=()=>{mapStyle=b.dataset.ms;saveState();renderMap();});
   $("mapMe").onclick=()=>navigator.geolocation&&navigator.geolocation.getCurrentPosition(
-   p=>map.setView([p.coords.latitude,p.coords.longitude],15),()=>map.setView([loc.lat,loc.lon],14));}
+   p=>map.setView([p.coords.latitude,p.coords.longitude],14),()=>map.setView([loc.lat,loc.lon],14));} // neighborhood zoom 14
  document.querySelectorAll("[data-ms]").forEach(b=>b.classList.toggle("active",b.dataset.ms===mapStyle));
  const ck=loc.lat+","+loc.lon;if(ck!==mapPlaceKey){mapPlaceKey=ck;map.setView([loc.lat,loc.lon],14);} // new place: neighborhood zoom; same place: keep user's pan
  if(mapTileStyle!==mapStyle)setMapTiles(mapStyle); // clean Positron (OpenFreeMap) / satellite; see setMapTiles
  const rareKeys=new Set(notable.map(x=>heroKey(x)));
  const allPins=[...sightings,...notable.filter(n=>!sightings.some(x=>heroKey(x)===heroKey(n)))]
-  .filter(x=>isFinite(x.lat)).map(x=>rareKeys.has(heroKey(x))?{...x,rare:true}:x);
+  .filter(x=>isFinite(x.lat)).map(x=>rareKeys.has(heroKey(x))?{...x,rare:true}:x)
+  .sort((a,b)=>((a.d??1e9)-(b.d??1e9))); // nearest pins first, so the 120 cap never hides nearby birds
  const zoom=map.getZoom();
  const pinsSig=loc.lat+","+loc.lon+"|z"+zoom+"|"+allPins.slice(0,120).map(x=>x.name+"@"+x.lat+","+x.lon+(x.rare?"!":"")).join(";")+"|"+hotspots.slice(0,30).map(h=>h.name+"@"+h.lat+","+h.lon).join(";");
  const capEl=$("mapCap");
- if(capEl)capEl.textContent=(allPins.length>120?allPins.length+" sightings · showing 120 pins · ":"")+
+ if(capEl)capEl.textContent=(allPins.length>120?allPins.length+" sightings · nearest 120 pins · ":"")+
   (hotspots.length>30?hotspots.length+" hotspots · showing 30 · ":"")+"red pin = rare · numbered = cluster, tap to zoom";
  if(pinsSig===mapPinsSig){setTimeout(()=>{if(map)map.invalidateSize();},80);renderHotspotList();return;}
  mapPinsSig=pinsSig;mapPins.clearLayers();
@@ -720,22 +742,24 @@ function renderMap(){renderHotspotList();
 }
 function renderHotspotList(){const el=$("hotspotList");if(!el)return;
  const best=bestHotspot();
- const sig=displayPlace()+"|"+ebirdKey+"|"+(best?best.h.name+best.spp:"")+"|"+hotspots.slice(0,30).map(h=>h.name+"@"+(h.d!=null?h.d.toFixed(1):"")).join(";");
+ const sig=displayPlace()+"|"+ebirdKey+"|"+hotShowN+"|"+hotspots.length+"|"+(best?best.h.name+best.spp:"")+"|"+hotspots.slice(0,30).map(h=>h.name+"@"+(h.d!=null?h.d.toFixed(1):"")).join(";");
  if(el._sig===sig)return;el._sig=sig;
- const rows=hotspots.slice(0,30).filter(h=>!best||h!==best.h); // best card above is not repeated as a row
- el.innerHTML=`<h2 class="sec">Hotspots near ${esc(displayPlace())}${hotspots.length>30?" ("+hotspots.length+" · showing 30)":" ("+hotspots.length+")"}</h2>
+ const rows=hotspots.slice(0,hotShowN).filter(h=>!best||h!==best.h); // best card above is not repeated as a row
+ el.innerHTML=`<h2 class="sec">Hotspots near ${esc(displayPlace())}${hotspots.length>hotShowN?" ("+hotspots.length+" · showing "+hotShowN+")":" ("+hotspots.length+")"}</h2>
  ${!ebirdKey?'<div class="note">Curated Northeast hotspots. eBird key adds live hotspots.</div>':""}
  ${best?`<div class="card" id="bestHot" style="cursor:pointer;border-color:var(--acc)"><div class="hotHead"><b>⭐ Best hotspot now: ${esc(best.h.name)}</b><span class="chev" aria-hidden="true">›</span></div>
   <div class="dim">${best.spp} species reported near it recently${best.rare?" · "+best.rare+" rare":""} · ${fmtDist(best.h.d)} ${bearing(best.h.lat,best.h.lon)} · tap for what's there</div></div>`:""}
  <div class="card">${rows.map((h,i)=>`<div class="row" data-hot="${i}" title="What's there"><div class="grow">
  <div class="nm"><span class="birdName">${esc(h.name)}</span></div><div class="dim">${fmtDist(h.d)} ${bearing(h.lat,h.lon)} away</div></div>
- <span class="chev" aria-hidden="true">›</span></div>`).join("")}</div>`;
+ <span class="chev" aria-hidden="true">›</span></div>`).join("")}</div>
+ ${hotspots.length>hotShowN?`<button class="showAllBtn" id="hotMore">Show more hotspots (${hotspots.length-hotShowN} more)</button>`:""}`;
  el.querySelectorAll("[data-hot]").forEach(r=>r.onclick=()=>showHotspot(rows[+r.dataset.hot]));
+ const hm=$("hotMore");if(hm)hm.onclick=()=>{hotShowN+=30;el._sig=null;renderHotspotList();};
  const bh=$("bestHot");if(bh&&best)bh.onclick=()=>showHotspot(best.h);}
 function bindHotClose(card){const b=card.querySelector("[data-hotclose]");if(b)b.onclick=()=>{hotspotSeq++;card.innerHTML="";};}
-async function showHotspot(h){if(map)map.setView([h.lat,h.lon],14);
+async function showHotspot(h){hotspotOpenedAt=Date.now();if(map)map.setView([h.lat,h.lon],14);
  const seq=++hotspotSeq,card=$("hotspotCard");
- card.innerHTML=`<div class="card"><div class="hotHead"><b>📍 ${esc(h.name)}</b><button class="chip" data-hotclose aria-label="Close">✕</button></div><div class="dim">${fmtDist(h.d)} ${bearing(h.lat,h.lon)} · loading recent species…</div></div>`;bindHotClose(card);
+ card.innerHTML=`<div class="card"><div class="hotHead"><b>📍 ${esc(h.name)}</b><button class="chip" data-hotclose aria-label="Close">✕</button></div><div class="dim">${fmtDist(h.d)} ${bearing(h.lat,h.lon)}</div></div>`;bindHotClose(card);
  let rows=[];
  try{const url=h.id?`/api/ebird?kind=hotspotRecent&locId=${encodeURIComponent(h.id)}&lat=${h.lat}&lng=${h.lon}&back=14`
    :`/api/ebird?kind=recent&lat=${h.lat}&lng=${h.lon}&dist=3&back=14`;
@@ -745,9 +769,12 @@ async function showHotspot(h){if(map)map.setView([h.lat,h.lon],14);
  if(seq!==hotspotSeq)return; // closed (or superseded) while loading
  if(!rows.length)rows=sightings.filter(x=>isFinite(x.lat)&&distKm(h.lat,h.lon,x.lat,x.lon)<=3);
  const seen=new Set();rows=rows.filter(r=>!seen.has(r.name)&&seen.add(r.name));
- card.innerHTML=`<div class="card"><div class="hotHead"><b>📍 ${esc(h.name)}</b><button class="chip" data-hotclose aria-label="Close">✕</button></div><div class="dim">${fmtDist(h.d)} ${bearing(h.lat,h.lon)} · recent species (${rows.length}${rows.length>25?" · showing 25":""})</div>
- ${rows.length?rows.slice(0,25).map((r,i)=>sightRow({...r,d:distKm(loc.lat,loc.lon,r.lat??h.lat,r.lon??h.lon)},i,{hidePlace:(r.place||"").toLowerCase()===h.name.toLowerCase()})).join(""):'<div class="empty">No recent species found here.</div>'}</div>`;
- bindHotClose(card);bindRows(card,rows);}
+ const paintHot=n=>{card.innerHTML=`<div class="card"><div class="hotHead"><b>📍 ${esc(h.name)}</b><button class="chip" data-hotclose aria-label="Close">✕</button></div><div class="dim">${fmtDist(h.d)} ${bearing(h.lat,h.lon)} · recent species (${rows.length}${rows.length>n?" · showing "+n:""})</div>
+ ${rows.length?rows.slice(0,n).map((r,i)=>sightRow({...r,d:distKm(loc.lat,loc.lon,r.lat??h.lat,r.lon??h.lon)},i,{hidePlace:(r.place||"").toLowerCase()===h.name.toLowerCase()})).join(""):'<div class="empty">No recent species found here.</div>'}
+ ${rows.length>n?`<button class="showAllBtn" data-hotall>Show all ${rows.length} species</button>`:""}</div>`;
+  bindHotClose(card);bindRows(card,rows);
+  const ha=card.querySelector("[data-hotall]");if(ha)ha.onclick=()=>paintHot(rows.length);};
+ paintHot(25);}
 let migRegionCache={};
 try{migRegionCache=JSON.parse(localStorage.getItem("anasBirdsMigRegion")||"{}");}catch(e){}
 async function migRegion(){ // BirdCast region for the watched place (state level), cached by rounded coords
@@ -813,7 +840,7 @@ function renderLog(){const el=$("view-log");const life=lifeList();const yr=new D
   .map(sp=>({name:sp.name,sci:sp.sci}));
  const fillTitle=nearPool.length?"Near you, not logged":"Expected now, not logged";
  const sig=yr+"|"+species.length+"|"+loc.name+"|"+life.map(x=>x.name+"@"+x.at+"@"+(x.place||"")).join(";")
-  +"|"+fillTitle+"|"+fillPool.slice(0,12).map(x=>x.name).join(";")+"|"+fillPool.length;
+  +"|"+fillTitle+"|"+logShowAll+"|"+fillPool.slice(0,12).map(x=>x.name).join(";")+"|"+fillPool.length;
  if(el._sig===sig)return;el._sig=sig;
  const yearList=life.filter(x=>new Date(x.at).getFullYear()===yr);
  const pct=species.length?Math.round(life.length/species.length*100):0;
@@ -827,11 +854,13 @@ function renderLog(){const el=$("view-log");const life=lifeList();const yr=new D
   ${ph?`<img loading="lazy" src="${esc(ph)}" alt="">`:'<img alt="">'}
   <button class="lifeX" data-del="${esc(x.name)}" aria-label="Remove ${esc(x.name)} from Log">✕</button>
   <div>${esc(x.name)}<br><span class="dim">${new Date(x.at).toLocaleDateString([],{month:"short",day:"numeric",year:"numeric"})}${x.place?" · "+esc(x.place):""}</span></div></div>`;}).join("")}</div>`:""}
- ${fillPool.length?`<h2 class="sec">${fillTitle} (${fillPool.length}${fillPool.length>12?" · showing 12":""})</h2>
- <div class="grid">${fillPool.slice(0,12).map(x=>{const sp=spByName(x.name);const ph=x.photo||(sp&&sp.photo);
+ ${fillPool.length?`<h2 class="sec">${fillTitle} (${fillPool.length}${fillPool.length>12&&!logShowAll?" · showing 12":""})</h2>
+ <div class="grid">${(logShowAll?fillPool:fillPool.slice(0,12)).map(x=>{const sp=spByName(x.name);const ph=x.photo||(sp&&sp.photo);
   return `<div class="cell" data-sp="${esc(x.name)}">${ph?`<img loading="lazy" src="${esc(ph)}" alt="">`:'<img alt="">'}
-  <div>${esc(x.name)}${x.rare?'<br><span class="badge rare">Rare</span>':""}${x.date?`<br><span class="dim">${esc(ago(x.date))}${x.d!=null?" · "+fmtDist(x.d)+" "+bearing(x.lat,x.lon):""}</span>`:""}</div></div>`;}).join("")}</div>`:""}`;
+  <div>${esc(x.name)}${x.rare?'<br><span class="badge rare">Rare</span>':""}${x.date?`<br><span class="dim">${esc(ago(x.date))}${x.d!=null?" · "+fmtDist(x.d)+" "+bearing(x.lat,x.lon):""}</span>`:""}</div></div>`;}).join("")}</div>
+ ${fillPool.length>12&&!logShowAll?`<button class="showAllBtn" id="logShowAll">Show all ${fillPool.length}</button>`:""}`:""}`;
  el.querySelectorAll("[data-sp]").forEach(c=>c.onclick=()=>speciesCard(c.dataset.sp));
+ const lb=$("logShowAll");if(lb)lb.onclick=()=>{logShowAll=true;el._sig=null;renderLog();};
  el.querySelectorAll("[data-del]").forEach(b=>b.onclick=e=>{e.stopPropagation();removeFromLife(b.dataset.del);});
  $("lifeExport").onclick=exportLife;
  $("lifeImportBtn").onclick=()=>$("lifeImport").click();
@@ -845,7 +874,7 @@ function hideSplash(){const sp=$("splash");if(!sp||sp.dataset.off)return;sp.data
 function splashMsg(t){const m=$("splashMsg");if(m)m.textContent=t;}
 function gpsOnLoad(done){let settled=false;
  const finish=note=>{if(settled)return;settled=true;locating=false;
-  if(note){if(!userPickedLoc)showLocNote(note);splashMsg(note);}else splashMsg("Loading birds near you…");
+  if(note&&!userPickedLoc)showLocNote(note);
   done();};
  if(!navigator.geolocation){finish("GPS unavailable — showing "+loc.name+" · tap 📍 or 🔍");return;}
  const timer=setTimeout(()=>finish("GPS timed out — showing "+loc.name+" · tap 📍 or 🔍"),7000);
@@ -881,13 +910,14 @@ function setView(v){if(v!=="id"&&listenStream)stopListen("Stopped. Spectrogram o
 document.querySelectorAll("#tabs button").forEach(b=>b.onclick=()=>setView(b.dataset.v));
 let refreshSeq=0;
 async function refresh(){const seq=++refreshSeq;fetching=true;
+ if(!species.length)loadSpecies().then(()=>{if(species.length)render();});
  if(refreshAbort)refreshAbort.abort();
  refreshAbort=("AbortController" in window)?new AbortController():null;
  try{await fetchSightings(seq,refreshAbort?refreshAbort.signal:undefined);}
  finally{if(seq===refreshSeq){fetching=false;render();preloadThumbs();}}}
 function preloadThumbs(){ // warm the SW photo cache with nearby species (bundled thumbs, cache-first)
  const run=()=>{const seen=new Set();
-  for(const x of [...notable,...sightings]){if(seen.size>=30)break;
+  for(const x of [...notable,...sightings]){if(seen.size>=60)break;
    const sp=spByName(x.name);if(sp&&sp.photo&&!seen.has(sp.photo)){seen.add(sp.photo);
     const im=new Image();im.src=sp.photo;}}};
  if(window.requestIdleCallback)requestIdleCallback(run,{timeout:4000});else setTimeout(run,1500);}
@@ -903,6 +933,18 @@ function closeSearch(){$("topbar").classList.remove("searching");$("locResults")
 $("searchBtn").onclick=()=>{const bar=$("topbar");if(bar.classList.contains("searching")){closeSearch();return;}
  bar.classList.add("searching");$("locSearch").focus();};
 $("locSearch").addEventListener("keydown",e=>{if(e.key==="Escape")closeSearch();});
+document.addEventListener("click",e=>{
+ // composedPath, not closest: a click that re-renders its own card (Show all)
+ // detaches the clicked node before this handler runs, and closest would miss.
+ const path=e.composedPath?e.composedPath():[e.target];
+ const inPath=sel=>path.some(n=>n&&n.matches&&n.matches(sel));
+ if($("topbar").classList.contains("searching")&&!inPath("#topbar")&&!inPath("#locResults"))closeSearch();
+ const hc=$("hotspotCard");
+ if(hc&&hc.innerHTML&&Date.now()-hotspotOpenedAt>400&&!inPath("#hotspotCard")
+  &&!inPath("[data-hot]")&&!inPath("#bestHot")&&!inPath("#map")
+  &&!inPath("#modal")){hotspotSeq++;hc.innerHTML="";}});
+addEventListener("keydown",e=>{if(e.key!=="Escape")return;closeSearch();
+ const hc=$("hotspotCard");if(hc&&hc.innerHTML){hotspotSeq++;hc.innerHTML="";}});
 let searchTimer=null;
 $("locSearch").addEventListener("input",e=>{clearTimeout(searchTimer);const q=e.target.value.trim();
  if(q.length<2){$("locResults").innerHTML="";return;}
@@ -923,7 +965,8 @@ if("serviceWorker" in navigator)navigator.serviceWorker.register("sw.js").catch(
 (async()=>{document.querySelectorAll("section.view").forEach(x=>x.classList.toggle("on",x.id==="view-"+view));
  document.querySelectorAll("#tabs button").forEach(b=>b.classList.toggle("active",b.dataset.v===view));
  renderHeader(); // splash covers the app; nothing from a wrong place is shown
- setTimeout(()=>{render();hideSplash();},4000); // hard cap: never sit on splash (top line says Locating…)
+ setTimeout(()=>{if(species.length){render();hideSplash();}},4000);
+ setTimeout(()=>{render();hideSplash();},9000); // hard cap: never sit on splash
  const gpsDone=new Promise(r=>gpsOnLoad(r));
  await Promise.all([loadSpecies(),gpsDone]);
  // Cached sightings from another place never flash under the GPS/fallback place.
