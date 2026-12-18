@@ -1,4 +1,4 @@
-const CACHE="anas-birds-v17";
+const CACHE="anas-birds-v18";
 const PHOTOS="anas-birds-photos-v1";
 const STATIC=["./","index.html","icon-512.png?v=15","icon-192.png?v=15","icon-maskable-512-v2.png","apple-touch-icon.png?v=15","favicon.ico?v=15","logo.png","manifest.webmanifest","manifest.json","species.json","fonts/inter-var-latin.woff2"];
 self.addEventListener("install",e=>{e.waitUntil(caches.open(CACHE)

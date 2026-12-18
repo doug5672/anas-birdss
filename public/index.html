@@ -240,17 +240,32 @@ async function taxonPhotoFetch(name,sci,k){const c=photoCache();
   const j=await r.json(),p=j.results&&j.results[0]&&j.results[0].default_photo;
   if(p){const url=p.medium_url||p.square_url;c[k]=url;try{localStorage.setItem("anasBirdsPhotos",JSON.stringify(c));}catch(e){}return url;}}catch(e){}
  return null;}
+// Every bird tile gets a photo: bundled thumb, else cached/iNaturalist taxon photo.
+// Rare vagrants outside the 291 Northeast species have no bundled file — tiles used
+// to render a blank green <img> for them because only the card/hero fetched a photo.
+function pimg(ph,name,sci){const src=ph||photoCache()[(sci||name||"").toLowerCase()]||"";
+ return `<img loading="lazy" ${src?`src="${esc(src)}"`:""} data-pn="${esc(name||"")}" data-ps="${esc(sci||"")}" alt="">`;}
+function hydratePhoto(img){if(!img||img.getAttribute("src")||img.dataset.hydrating)return;
+ const name=img.dataset.pn,sci=img.dataset.ps;if(!name&&!sci)return;img.dataset.hydrating="1";
+ taxonPhoto(name,sci).then(u=>{if(u&&!img.getAttribute("src"))img.src=u;}).catch(()=>{});}
+new MutationObserver(ms=>{for(const m of ms)for(const n of m.addedNodes){
+ if(n.nodeType!==1)continue;
+ if(n.tagName==="IMG")hydratePhoto(n);
+ else if(n.querySelectorAll)n.querySelectorAll("img[data-pn]").forEach(hydratePhoto);}})
+ .observe(document.documentElement,{childList:true,subtree:true});
 async function loadSpecies(){for(let i=0;i<3;i++){try{const r=await fetch("species.json");if(!r.ok)throw new Error(r.status);
   const j=await r.json();if(Array.isArray(j)&&j.length){species=j;return;}}catch(e){}
   await new Promise(r=>setTimeout(r,600*(i+1)));}}
 // Bundled thumb missing/failed (e.g. a photo file not uploaded yet): fall back to the
 // full Wikimedia photo so every bird still shows a picture — never a broken tile.
 document.addEventListener("error",e=>{const img=e.target;
- if(!img||img.tagName!=="IMG"||img.dataset.fb)return;img.dataset.fb="1";
+ if(!img||img.tagName!=="IMG"||img.dataset.fb==="2")return;
  const src=img.getAttribute("src")||"";
  const sp=species.find(x=>x.photo&&src.endsWith(x.photo))||species.find(x=>x.photoFull&&src===x.photoFull);
- if(sp&&sp.photoFull&&src!==sp.photoFull)img.src=sp.photoFull;
- else if(sp&&sp.photo&&!src.endsWith(sp.photo))img.src=sp.photo;},true);
+ if(!img.dataset.fb&&sp&&sp.photoFull&&src!==sp.photoFull){img.dataset.fb="1";img.src=sp.photoFull;return;}
+ if(!img.dataset.fb&&sp&&sp.photo&&!src.endsWith(sp.photo)){img.dataset.fb="1";img.src=sp.photo;return;}
+ img.dataset.fb="2";const name=img.dataset.pn,sci=img.dataset.ps;
+ if(name||sci)taxonPhoto(name,sci).then(u=>{if(u&&u!==src)img.src=u;}).catch(()=>{});},true);
 async function fetchSightings(seq,signal){
  const atLat=loc.lat,atLon=loc.lon,atRange=rangeKm; // snapshot: a place/range change mid-fetch must not mix data
  let newSightings=null,newNotable=[],newHotspots=null,newKey=ebirdKey;
@@ -333,7 +348,7 @@ async function speciesCard(name,sci,photo,sighting){
  const lookCells=sp&&sp.lookalikes&&sp.lookalikes.length?(()=>{
   const cell=(n,cur)=>{const l=spByName(n);const lp=l&&l.photo;
    return `<div class="cell${cur?" cur":""}" ${cur?"":`data-look="${esc(n)}"`}>
-   ${lp?`<img loading="lazy" src="${esc(lp)}" alt="">`:'<img alt="">'}
+   ${pimg(lp,n,l&&l.sci)}
    <div>${cur?"This bird · ":""}${esc(n)}${l?`<br><span class="dim">${esc(l.size)} · ${esc((l.colors||[]).join(", "))}</span>`:""}</div></div>`;};
   return `<h2 class="sec">Lookalikes — side by side</h2><div class="compare${sp.lookalikes.length===2?" cols3":""}">${cell(name,true)}${sp.lookalikes.map(n=>cell(n,false)).join("")}</div>`;})():"";
  stopCardAudio();
@@ -383,13 +398,14 @@ function sightDim(s,opts){const parts=[];
  if(!(opts&&opts.hidePlace)&&s.place&&!placeRedundant)parts.push(s.place);
  if(s.d!=null)parts.push(fmtDist(s.d)+" "+bearing(s.lat,s.lon));
  const a=ago(s.date);if(a)parts.push(a);return parts.join(" · ");}
-function sightRow(s,i,opts){const sp=spByName(s.name);const ph=s.photo||(sp&&sp.photo);
- return `<div class="row" data-sight="${i}">${ph?`<img loading="lazy" src="${esc(ph)}" alt="">`:'<img alt="">'}
+function sightRow(s,i,opts){const sp=spByName(s.name);const ph=knownPhoto(s);
+ return `<div class="row" data-sight="${i}">${pimg(ph,s.name,s.sci)}
  <div class="grow"><div class="nm"><span class="birdName">${esc(s.name)}${s.count?` <span class="dim">(${s.count})</span>`:""}</span>${s.rare?'<span class="badge rare">Rare</span>':""}${isNewForYou(s.name)?'<span class="badge new">New for you</span>':""}</div>
  <div class="dim">${esc(sightDim(s,opts))}</div></div><span class="season">${seasonBadge(sp)}</span></div>`;}
 // Update a row's numbers in place — the <img> node (and its loaded photo) is never recreated.
-function updateSightRow(row,s,opts){const sp=spByName(s.name);const ph=s.photo||(sp&&sp.photo);
- const img=row.querySelector("img");if(ph&&img&&img.getAttribute("src")!==ph)img.src=ph;
+function updateSightRow(row,s,opts){const sp=spByName(s.name);const ph=knownPhoto(s);
+ const img=row.querySelector("img");if(img){img.dataset.pn=s.name||"";img.dataset.ps=s.sci||"";
+  if(ph&&img.getAttribute("src")!==ph)img.src=ph;else hydratePhoto(img);}
  row.querySelector(".nm").innerHTML=`<span class="birdName">${esc(s.name)}${s.count?` <span class="dim">(${s.count})</span>`:""}</span>${s.rare?'<span class="badge rare">Rare</span>':""}${isNewForYou(s.name)?'<span class="badge new">New for you</span>':""}`;
  row.querySelector(".grow>.dim").textContent=sightDim(s,opts);
  const badge=seasonBadge(sp),slot=row.querySelector(".season");
@@ -571,7 +587,7 @@ function renderID(){const el=$("view-id");const res=idResults();
  grid._empty=false;const cells=grid._cells||(grid._cells=new Map()),seen=new Set();
  top.forEach((sp,i)=>{seen.add(sp.name);let cell=cells.get(sp.name);
   if(!cell){const t=document.createElement("template");
-   t.innerHTML=`<div class="cell">${sp.photo?`<img loading="lazy" src="${esc(sp.photo)}" alt="">`:'<img alt="">'}<div></div></div>`;
+   t.innerHTML=`<div class="cell">${pimg(sp.photo,sp.name,sp.sci)}<div></div></div>`;
    cell=t.content.firstElementChild;cell._sp=sp.name;
    cell.onclick=()=>speciesCard(cell._sp);cells.set(sp.name,cell);}
   const isTop=i===0&&idHasFilters();
@@ -726,7 +742,7 @@ function renderMap(){renderHotspotList();
   const icon=x.rare?L.divIcon({className:"",html:'<div class="pinRare">🐦</div>',iconSize:[32,32],iconAnchor:[16,16]})
    :L.divIcon({className:"",html:"<div style='font-size:20px;line-height:1'>🐦</div>",iconSize:[22,22],iconAnchor:[11,11]});
   const m=L.marker([x.lat,x.lon],{icon}).addTo(mapPins);
-  const sp=spByName(x.name),ph=x.photo||(sp&&sp.photo);
+  const ph=knownPhoto(x);
   m.bindPopup(`${ph?`<img src="${esc(ph)}" style="width:130px;height:84px;object-fit:cover;border-radius:8px"><br>`:""}<b>${esc(x.name)}</b>${x.rare?' <span class="badge rare">Rare</span>':""}<br>${esc(x.place||"")}<br>${esc(ago(x.date))}<br><a href="#" data-pin="1">Species card</a>`);
   m.on("popupopen",e=>{const a=e.popup.getElement().querySelector("[data-pin]");
    if(a)a.onclick=ev=>{ev.preventDefault();speciesCard(x.name,x.sci,x.photo,x);};});};
@@ -799,7 +815,7 @@ function renderMigration(){const el=$("view-migration");const now=new Date(),m=n
  const inSeason=(m>=3&&m<=6)||(m>=8&&m<=11);
  const sig=m+"|"+species.length+"|"+loc.name+"|"+loc.lat.toFixed(2)+","+loc.lon.toFixed(2)+"|"+arriving.length+"|"+leaving.length+"|"+expected.length;
  if(el._sig===sig)return;el._sig=sig;
- const cellHtml=sp=>`<div class="cell" data-sp="${esc(sp.name)}">${sp.photo?`<img loading="lazy" src="${esc(sp.photo)}" alt="">`:'<img alt="">'}<div>${esc(sp.name)}${isNewForYou(sp.name)?'<br><span class="badge new">New for you</span>':""}</div></div>`;
+ const cellHtml=sp=>`<div class="cell" data-sp="${esc(sp.name)}">${pimg(sp.photo,sp.name,sp.sci)}<div>${esc(sp.name)}${isNewForYou(sp.name)?'<br><span class="badge new">New for you</span>':""}</div></div>`;
  const list=(title,arr,open)=>`<details class="fold" ${open?"open":""}><summary>${title} (${arr.length}${arr.length>36?" · showing 36":""})</summary><div class="grid" data-miggrid>${
   arr.slice(0,36).map(cellHtml).join("")||'<div class="empty">None this month.</div>'}</div>${
   arr.length>36?`<div class="bigBtns"><button data-showall>Show all ${arr.length}</button></div>`:""}</details>`;
@@ -852,14 +868,14 @@ function renderLog(){const el=$("view-log");const life=lifeList();const yr=new D
  <input type="file" id="lifeImport" accept=".json,application/json" style="display:none"></div>
  <div class="dim" style="margin-top:4px">${life.length} of ${species.length||291} Northeast species (${pct}%)${life.length?"":" — open any species and tap ＋ Add to Log"}</div>
  <div class="progress"><i style="width:${species.length?Math.min(100,life.length/species.length*100):0}%"></i></div></div>
- ${life.length?`<div class="grid">${life.map(x=>{const sp=spByName(x.name);const ph=(sp&&sp.photo)||x.photo;
+ ${life.length?`<div class="grid">${life.map(x=>{const sp=spByName(x.name);const ph=(sp&&sp.photo)||x.photo||photoCache()[(x.sci||x.name||"").toLowerCase()];
   return `<div class="cell" data-sp="${esc(x.name)}">
-  ${ph?`<img loading="lazy" src="${esc(ph)}" alt="">`:'<img alt="">'}
+  ${pimg(ph,x.name,x.sci)}
   <button class="lifeX" data-del="${esc(x.name)}" aria-label="Remove ${esc(x.name)} from Log">✕</button>
   <div>${esc(x.name)}<br><span class="dim">${new Date(x.at).toLocaleDateString([],{month:"short",day:"numeric",year:"numeric"})}${x.place?" · "+esc(x.place):""}</span></div></div>`;}).join("")}</div>`:""}
  ${fillPool.length?`<h2 class="sec">${fillTitle} (${fillPool.length}${fillPool.length>12&&!logShowAll?" · showing 12":""})</h2>
- <div class="grid">${(logShowAll?fillPool:fillPool.slice(0,12)).map(x=>{const sp=spByName(x.name);const ph=x.photo||(sp&&sp.photo);
-  return `<div class="cell" data-sp="${esc(x.name)}">${ph?`<img loading="lazy" src="${esc(ph)}" alt="">`:'<img alt="">'}
+ <div class="grid">${(logShowAll?fillPool:fillPool.slice(0,12)).map(x=>{const ph=knownPhoto(x);
+  return `<div class="cell" data-sp="${esc(x.name)}">${pimg(ph,x.name,x.sci)}
   <div>${esc(x.name)}${x.rare?'<br><span class="badge rare">Rare</span>':""}${x.date?`<br><span class="dim">${esc(ago(x.date))}${x.d!=null?" · "+fmtDist(x.d)+" "+bearing(x.lat,x.lon):""}</span>`:""}</div></div>`;}).join("")}</div>
  ${fillPool.length>12&&!logShowAll?`<button class="showAllBtn" id="logShowAll">Show all ${fillPool.length}</button>`:""}`:""}`;
  el.querySelectorAll("[data-sp]").forEach(c=>c.onclick=()=>speciesCard(c.dataset.sp));
